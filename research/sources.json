@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Awwwards",
+    "url": "https://www.awwwards.com/"
+  },
+  {
+    "name": "CSS Design Awards",
+    "url": "https://www.cssdesignawards.com/"
+  },
+  {
+    "name": "Webby Awards",
+    "url": "https://www.webbyawards.com/"
+  },
+  {
+    "name": "Siteinspire",
+    "url": "https://www.siteinspire.com/"
+  },
+  {
+    "name": "Our World in Data",
+    "url": "https://ourworldindata.org/"
+  },
+  {
+    "name": "NASA",
+    "url": "https://www.nasa.gov/"
+  },
+  {
+    "name": "GOV.UK Design System",
+    "url": "https://design-system.service.gov.uk/"
+  }
+]

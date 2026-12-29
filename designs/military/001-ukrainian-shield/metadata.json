@@ -1,0 +1,46 @@
+{
+  "id": "001",
+  "slug": "ukrainian-shield",
+  "name": "Ukrainian Shield",
+  "nameUk": "Український щит",
+  "category": "military",
+  "subcategory": "academic",
+  "country": "UA",
+  "style": "Military Editorial",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "MIT (original code; proposed, pending owner approval)",
+  "description": {
+    "uk": "Військово-академічний портал: асиметрична композиція, оливкові й латунні акценти, інтерактивні освітні напрями.",
+    "en": "A military academic portal with asymmetric editorial layout, olive and brass accents, and interactive education sections."
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "responsive",
+    "theme-toggle",
+    "language-toggle",
+    "interactive-tabs"
+  ],
+  "entry": "designs/military/001-ukrainian-shield/index.html",
+  "preview": "designs/military/001-ukrainian-shield/preview.svg",
+  "passport": "designs/military/001-ukrainian-shield/DESIGN.md",
+  "palette": [
+    "#111A16",
+    "#26392D",
+    "#BFA36B",
+    "#E8E4D9",
+    "#4776A8"
+  ],
+  "uniqueness": {
+    "composition": "Asymmetric hero + editorial columns",
+    "typography": "Editorial serif headlines and system sans body",
+    "navigation": "Sticky section navigation",
+    "components": "Program tabs, research list, heritage strip",
+    "interaction": "Anchor navigation and keyboard-accessible program buttons",
+    "status": "Pending independent review"
+  }
+}

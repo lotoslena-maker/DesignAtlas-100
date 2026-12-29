@@ -1,0 +1,2 @@
+# Inspiration and attribution
+General inspiration: editorial institutional design, geometric heraldic abstraction, public academic websites. No assets, marks or source code copied from external sites. All SVG illustrations in this folder are original conceptual artwork. System fonts are supplied by the user's operating system. No external network dependency. Independent licensing and originality review pending.

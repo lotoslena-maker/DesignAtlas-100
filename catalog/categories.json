@@ -1,0 +1,71 @@
+[
+  {
+    "id": "military",
+    "name": {
+      "uk": "Військові та оборонні",
+      "en": "Military & Defence"
+    },
+    "target": 40,
+    "children": [
+      {
+        "id": "academic",
+        "name": {
+          "uk": "Військова освіта",
+          "en": "Military education"
+        }
+      },
+      {
+        "id": "heritage",
+        "name": {
+          "uk": "Історія та спадщина",
+          "en": "Heritage"
+        }
+      }
+    ]
+  },
+  {
+    "id": "analytics",
+    "name": {
+      "uk": "Інформаційно-аналітичні",
+      "en": "Analytics"
+    },
+    "target": 15,
+    "children": []
+  },
+  {
+    "id": "science",
+    "name": {
+      "uk": "Наука та ШІ",
+      "en": "Science & AI"
+    },
+    "target": 15,
+    "children": []
+  },
+  {
+    "id": "education",
+    "name": {
+      "uk": "Освітні",
+      "en": "Education"
+    },
+    "target": 10,
+    "children": []
+  },
+  {
+    "id": "patriotic",
+    "name": {
+      "uk": "Патріотичні та культурні",
+      "en": "Patriotism & Culture"
+    },
+    "target": 10,
+    "children": []
+  },
+  {
+    "id": "family",
+    "name": {
+      "uk": "Родинні та святкові",
+      "en": "Family & Celebrations"
+    },
+    "target": 10,
+    "children": []
+  }
+]

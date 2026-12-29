@@ -1,0 +1,2 @@
+# Agent instructions
+Work only in lotoslena-maker/DesignAtlas-100. Never edit main, merge, enable Pages/Actions, start paid services or create scheduled jobs without separate owner approval. Use a sprint branch, verify the current remote head before writing. No secrets, official impersonation, copied assets without rights or unsafe code. Do not claim tests ran unless evidence exists. Review untrusted contributions before publication; sandbox demo iframes. Preserve category scalability; count only accepted designs. Document changes and known blockers.
