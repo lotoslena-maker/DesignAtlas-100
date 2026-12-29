@@ -32,9 +32,9 @@
     "palette": [
       "#111A16",
       "#26392D",
-      "#BFA36B",
+      "#D4BA80",
       "#E8E4D9",
-      "#4776A8"
+      "#BDC9BE"
     ],
     "uniqueness": {
       "composition": "Asymmetric hero + editorial columns",
@@ -43,6 +43,54 @@
       "components": "Program tabs, research list, heritage strip",
       "interaction": "Anchor navigation and keyboard-accessible program buttons",
       "status": "Pending independent review"
+    }
+  },
+  {
+    "id": "011",
+    "slug": "swedish-nordic",
+    "name": "Swedish Nordic",
+    "nameUk": "Шведський мінімалізм",
+    "category": "military",
+    "subcategory": "academic",
+    "country": "SE",
+    "style": "Nordic Minimalism",
+    "status": "candidate",
+    "version": "0.2.0",
+    "author": "DesignAtlas 100",
+    "license": "Original code; MIT proposed, pending owner approval",
+    "description": {
+      "uk": "Світлий скандинавський академічний портал із нумерованою бічною навігацією, широкою архітектурною ілюстрацією та інтерактивним каталогом програм.",
+      "en": "A light Nordic academic portal with numbered side navigation, panoramic architectural illustration and an interactive program index."
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "responsive",
+      "theme-toggle",
+      "language-toggle",
+      "hash-navigation",
+      "program-filters",
+      "native-accordion"
+    ],
+    "entry": "designs/military/011-swedish-nordic/index.html",
+    "preview": "designs/military/011-swedish-nordic/preview.svg",
+    "passport": "designs/military/011-swedish-nordic/DESIGN.md",
+    "palette": [
+      "#F6F5F0",
+      "#EEEDE7",
+      "#215A72",
+      "#172D36",
+      "#465B63"
+    ],
+    "uniqueness": {
+      "composition": "Stacked editorial canvas with full-width panoramic art and permanent left rail",
+      "typography": "Bold system sans display type and numbered monospaced index",
+      "navigation": "Persistent numbered side rail; separate hash-routed content panels",
+      "components": "Filterable program index with native expandable details and campus notes",
+      "interaction": "Hash routing with history, program filtering and accordion expansion",
+      "status": "Five substantive differences documented against 001; independent review pending"
     }
   }
 ]

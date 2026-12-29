@@ -1,0 +1,2 @@
+# Provenance / Джерела
+General visual inspiration: Scandinavian modernism, architecture, restrained Nordic editorial systems. All illustration paths, HTML, CSS, JavaScript and text in this design are original authored examples. No photos, third-party icons, official marks, external fonts, trackers or remote scripts. Fictional campus illustration. MIT is proposed and not yet approved; no claim of third-party licensing or permission to redistribute until owner confirms.

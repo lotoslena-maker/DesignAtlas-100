@@ -14,4 +14,4 @@
 - S13 global audit, v1.0
 - S14 DesignScout research
 - S15 biweekly reviewed design pipeline
-Current: S00/S01 implementation, one unaccepted candidate for integration testing. Further work: browser QA, independent review, second design Swedish Nordic, full compare/studio, contribution workflow. No deployment/automation enabled.
+Current: S02 in progress; candidates 001 and 011 implemented, browser/independent acceptance pending. Further work: remaining 10 reference designs, full compare/studio, contribution workflow. No deployment/automation enabled.
