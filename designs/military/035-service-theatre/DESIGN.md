@@ -1,14 +1,12 @@
-# 035 · Театр служби / Service Theatre
+# 035 · Service Theatre
 
-Service Theatre · Drama / Comedy / Mime
+Candidate. Independent review and licensing pending. No reservation, account or payment.
 
-- composition: Ledger
-- typography: system-ui font-weight:300
-- navigation: Shuffle
-- interaction: Progress
-- illustration: 0
-- components: Leaderboard
-- responsive: Summary
-- style: Observatorium
-
-Shared collection runtime. Independent review pending.
+- composition — Full-width curtain proscenium above a playbill and auditorium
+- typography — Large roman Georgia title with italic section names
+- navigation — Native role picker and direct seat buttons
+- interaction — Explore fictional cast and toggle a group of seats
+- components — Cast dropdown, stage arc, numbered chair matrix and seat counter
+- responsive — Stacked playbill with six chairs across and compact spacing
+- style — Velvet and gold nocturnal stage
+- architecture — Performance to cast exploration and independent seat simulation

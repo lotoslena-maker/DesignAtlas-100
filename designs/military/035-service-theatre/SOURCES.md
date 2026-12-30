@@ -1,1 +1,1 @@
-035 · DesignAtlas original procedural SVG and code from scripts/collection. Fictional events counts. No external assets. Rights pending owner confirmation.
+Original inline SVG proscenium, HTML, CSS, JS and fictional play and character descriptions for DesignAtlas 100. System fonts. No external assets. License pending owner approval.

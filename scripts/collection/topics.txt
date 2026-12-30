@@ -28,7 +28,6 @@
 31 Heritage Trust|Фонд спадщини|Archives Архіви Buildings Будівлі Exhibitions Виставки
 33 Public Ethics|Публічна етика|Integrity Доброчесність Trust Довіра Respect Повага
 34 Aviation History|Історія авіації|Balloons Аеростати Gliders Планери Airships Дирижаблі
-35 Service Theatre|Театр служби|Drama Драма Comedy Комедія Mime Пантоміма
 36 Student Council|Курсантська рада|Grants Гранти Elections Вибори Meetings Зустрічі
 37 Archive Studio|Архівна студія|Scanning Сканування Indexing Індексація Storage Зберігання
 38 Museum Guides|Гіди музею|Children Діти Adults Дорослі Groups Групи
@@ -55,7 +54,6 @@
 62 AI Bench|Тести ШІ|Accuracy Точність Speed Швидкість Cost Вартість
 63 Cloud Types|Типи хмар|Cirrus Перисті Cumulus Купчасті Stratus Шаруваті
 64 Sound Lab|Лабораторія звуку|Pitch Висота Rhythm Ритм Timbre Тембр
-65 Logic Garden|Сад логіки|Sets Множини Graphs Графи Trees Дерева
 66 Glacier Log|Журнал льодовиків|Ice Лід Water Вода Rock Скелі
 67 Robot Studio|Студія роботів|Sensors Сенсори Motors Двигуни Frames Каркаси
 68 Lunar Notes|Місячні нотатки|Craters Кратери Plains Рівнини Peaks Вершини

@@ -1574,42 +1574,42 @@
     "category": "military",
     "subcategory": "",
     "country": "International",
-    "style": "Ledger",
+    "style": "Moonlit proscenium",
     "status": "candidate",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
-      "uk": "Театр служби · Драма / Комедія / Пантоміма",
-      "en": "Service Theatre · Drama / Comedy / Mime"
+      "uk": "Афіша вистави «Після опівночі» з інтерактивним складом трупи та схемою зали.",
+      "en": "After Midnight theatre poster with cast profiles and a simulated seating plan."
     },
     "languages": [
       "uk",
       "en"
     ],
     "features": [
-      "Progress",
-      "Shuffle",
-      "theme-toggle",
-      "language-toggle"
+      "cast-selector",
+      "seat-map",
+      "language-toggle",
+      "theme-toggle"
     ],
     "entry": "designs/military/035-service-theatre/index.html",
     "preview": "designs/military/035-service-theatre/screen.png",
     "passport": "designs/military/035-service-theatre/DESIGN.md",
     "palette": [
-      "#def9fa",
-      "#181921",
-      "#035464"
+      "#200f28",
+      "#fff2df",
+      "#edc979"
     ],
     "uniqueness": {
-      "composition": "Ledger",
-      "typography": "system-ui font-weight:300",
-      "navigation": "Shuffle",
-      "interaction": "Progress",
-      "illustration": 0,
-      "components": "Leaderboard",
-      "responsive": "Summary",
-      "style": "Observatorium"
+      "composition": "Full-width curtain proscenium above a playbill and auditorium",
+      "typography": "Large roman Georgia title with italic section names",
+      "navigation": "Native role picker and direct seat buttons",
+      "interaction": "Explore fictional cast and toggle a group of seats",
+      "components": "Cast dropdown, stage arc, numbered chair matrix and seat counter",
+      "responsive": "Stacked playbill with six chairs across and compact spacing",
+      "style": "Velvet and gold nocturnal stage",
+      "architecture": "Performance to cast exploration and independent seat simulation"
     }
   },
   {
@@ -2957,22 +2957,22 @@
     "category": "science",
     "subcategory": "",
     "country": "International",
-    "style": "Folio",
+    "style": "Botanical Venn",
     "status": "candidate",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
-      "uk": "Сад логіки · Множини / Графи / Дерева",
-      "en": "Logic Garden · Sets / Graphs / Trees"
+      "uk": "Оберіть дію над множинами та простежте, які квітки розкриються на діаграмі Венна.",
+      "en": "Explore four set operations through numbered flowers on a Venn diagram."
     },
     "languages": [
       "uk",
       "en"
     ],
     "features": [
-      "Notebook",
-      "Index",
+      "venn-diagram",
+      "set-operations",
       "theme-toggle",
       "language-toggle"
     ],
@@ -2980,19 +2980,20 @@
     "preview": "designs/science/065-logic-garden/screen.png",
     "passport": "designs/science/065-logic-garden/DESIGN.md",
     "palette": [
-      "#f6ffcd",
-      "#181921",
-      "#364908"
+      "#fff9ed",
+      "#39234a",
+      "#63319a",
+      "#efe4ff"
     ],
     "uniqueness": {
-      "composition": "Folio",
-      "typography": "system-ui font-style:italic",
-      "navigation": "Index",
-      "interaction": "Notebook",
-      "illustration": 3,
-      "components": "Leaderboard",
-      "responsive": "Reading order",
-      "style": "Ribbon"
+      "composition": "Paired rule pad and two circular garden beds over an equation strip",
+      "typography": "Heavy italic Georgia titles with large mathematical operators",
+      "navigation": "Four mutually exclusive algebraic predicates",
+      "components": "Numbered flower sprites positioned by binary membership",
+      "interaction": "Boolean set operations turn seeds into flowers",
+      "responsive": "Stacked diagram with horizontal glyph and label controls",
+      "style": "Pastel botanical math primer",
+      "architecture": "Inputs, predicate, then symbolic and verbal result"
     }
   },
   {

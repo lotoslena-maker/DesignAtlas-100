@@ -1,56 +1,7 @@
 "use strict";
-const title=[
-  "Сад логіки",
-  "Logic Garden"
-];
-const labels=[
-  [
-    "Множини",
-    "Sets"
-  ],
-  [
-    "Графи",
-    "Graphs"
-  ],
-  [
-    "Дерева",
-    "Trees"
-  ]
-];
-const points=[
-  81,
-  30,
-  59
-];
-const unit=[
-  " зразків",
-  " samples"
-];
-function navigation(nav){
- function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-const index=element('input');index.type='number';index.min=1;index.max=3;index.value=1;const label=element('label',local('Розділ 1–3 ','Section 1–3 '));label.append(index);const go=()=>{if(index.value && index.reportValidity())choose(+index.value-1)};index.onkeydown=e=>{if(e.key==='Enter')go()};nav.append(button(local('Далі →','Next →'),()=>choose(current+1)),label,button(local('Перейти','Go'),go))
-}
-function paintPanel(area,days,total){
-const table=element('table');const row=table.insertRow();[local('Тема','Topic'),local('Значення','Value'),'%'].forEach(x=>row.append(element('th',x)));names().forEach((name,k)=>{const r=table.insertRow();r.append(element('th',name),element('td',points[k]),element('td',Math.round(100*points[k]/total)+'%'))});area.append(table);
-}
-const byId = id => document.getElementById(id);
-const root = document.documentElement;
-let lang = 0, current = 0;
-const saved = new Set();
-const values = [1,1,1];
-const local = (uk,en) => lang ? en : uk;
-const item = i => labels[i][lang];
-const names = () => [0,1,2].map(item);
-function amount(n){
-  const forms={
-    ' подій':['подія','події','event'], ' балів':['бал','бали','pt'],
-    ' зразків':['зразок','зразки','sample'], ' занять':['заняття','заняття','class'],
-    ' робіт':['робота','роботи','work'], ' фото':['фото','фото','photo']
-  }[unit[0]];
-  const rule=new Intl.PluralRules(root.lang).select(n);
-  if(lang)return n+(rule==='one'?' '+forms[2]:unit[1]);
-  return n+(rule==='one'?' '+forms[0]:rule==='few'?' '+forms[1]:unit[0]);
-}
+const root=document.documentElement;
+const byId=id=>document.getElementById(id);
+const local=(uk,en)=>root.lang==="uk"?uk:en;
 function theme(value){
   root.dataset.theme = value === 'dark' ? 'dark' : 'light';
   byId('theme').textContent = root.dataset.theme === 'dark' ? local('Світла','Light') : local('Темна','Dark');
@@ -63,55 +14,44 @@ window.addEventListener('message',e=>{
   if(e.data?.type==='designatlas:theme-query')theme(root.dataset.theme);
 });
 byId('theme').onclick=()=>theme(root.dataset.theme==='dark'?'light':'dark');
-byId('language').onclick=()=>{lang=1-lang;render()};
-function button(label,fn,pressed){
-  const b=document.createElement('button');
-  b.textContent=label;
-  b.onclick=fn;
-  if(pressed!==undefined)b.setAttribute('aria-pressed',pressed);
-  return b;
-}
-function element(tag,text){
-  const node=document.createElement(tag);
-  if(text!==undefined)node.textContent=text;
+const a=new Set([1,2,3,5]), b=new Set([3,4,5,6]);
+const rules={
+  intersection:[(x,y)=>x&&y,"В обох множинах.","In both sets."],
+  union:[(x,y)=>x||y,"Хоча б в одній множині.","In at least one set."],
+  difference:[(x,y)=>x&&!y,"У множині A, але поза B.","In A but outside B."],
+  xor:[(x,y)=>x!==y,"Рівно в одній із двох множин.","In exactly one of the sets."]
+};
+const positions=[[132,163],[150,273],[300,151],[468,163],[300,269],[450,273]];
+const labels=[...document.querySelectorAll("[data-en]")];
+labels.forEach(el=>el.dataset.uk=el.textContent);
+let selected="intersection";
+function svg(tag,attrs){
+  const node=document.createElementNS("http://www.w3.org/2000/svg",tag);
+  for(const [k,v] of Object.entries(attrs)) node.setAttribute(k,v);
   return node;
 }
-function choose(i){
-  current=(i+3)%3;
-  byId('subject').textContent=item(current);
-  byId('score').textContent=amount(points[current]);
-  byId('art').style.transform='rotate('+current*120+'deg)';
-  byId('meter').style.width=points[current]+'%';
-  document.querySelectorAll('[data-index]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.index===current));
-  const control=byId('selector');
-  if(control)control.value=current;
-  const jump=document.querySelector('#nav input[type=number]');
-  if(jump)jump.value=current+1;
-  const area=byId('panel');
-  const active=area.contains(document.activeElement);
-  area.replaceChildren();
-  paintPanel(area,local(['Пн','Ср','Пт'],['Mon','Wed','Fri']),points.reduce((a,b)=>a+b));
-  if(active)(area.querySelector('button[aria-pressed=true]') || area.querySelector('button,input'))?.focus({preventScroll:true});
-  action();
-}
 function render(){
-  root.lang=local('uk','en');
-  document.title=byId('title').textContent=title[lang];
-  byId('language').textContent=local('EN','UA');
-  byId('note').textContent=local('Демо · умовні дані','Demo · illustrative data');
+  labels.forEach(el=>el.textContent=el.dataset[root.lang]);
+  byId("language").textContent=local("EN","UA");
+  document.title=local("Сад логіки","Logic Garden");
+  for(const key of Object.keys(rules))byId(key).setAttribute("aria-pressed",key===selected);
+  const [test,uk,en]=rules[selected];
+  const answer=[];
+  byId("garden").replaceChildren(...positions.map(([x,y],index)=>{
+    const n=index+1, active=test(a.has(n),b.has(n));
+    if(active)answer.push(n);
+    const group=svg("g",{transform:"translate("+x+" "+y+")"});
+    group.append(active?svg("use",{href:"#flower"}):svg("circle",{r:19,fill:"#39234a"}));
+    const label=svg("text",{y:9});
+    label.textContent=n;
+    group.append(label);
+    return group;
+  }));
+  byId("formula").textContent="A "+byId(selected).querySelector("b").textContent+" B";
+  byId("answer").textContent="{"+answer.join(", ")+"}";
+  byId("explanation").textContent=local(uk,en);
   theme(root.dataset.theme);
-  const nav=byId('nav');
-  nav.replaceChildren();
-  navigation(nav);
-  choose(current);
 }
-function action(){
-  const box=byId('task'), out=byId('result');
-  const focus=[...box.querySelectorAll('button,input,summary')].indexOf(document.activeElement);
-  box.replaceChildren();
-  out.textContent='';
-  const i=current, n=points[i];
-  const note=document.createElement('input');note.maxLength=80;note.value=typeof values[i]==='string'?values[i]:'';const l=document.createElement('label');l.append(local('Нотатка до закриття сторінки ','Session note '),note);box.append(l,button(local('Записати','Record'),()=>{values[i]=note.value;out.textContent=item(i)+' · '+note.value}));out.textContent=note.value;
-  if(focus>=0)box.querySelectorAll('button,input,summary')[focus]?.focus({preventScroll:true});
-}
+for(const key of Object.keys(rules))byId(key).onclick=()=>{selected=key;render()};
+byId("language").onclick=()=>{root.lang=local("en","uk");render()};
 render();

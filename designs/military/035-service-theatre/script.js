@@ -1,56 +1,8 @@
 "use strict";
-const title=[
-  "Театр служби",
-  "Service Theatre"
-];
-const labels=[
-  [
-    "Драма",
-    "Drama"
-  ],
-  [
-    "Комедія",
-    "Comedy"
-  ],
-  [
-    "Пантоміма",
-    "Mime"
-  ]
-];
-const points=[
-  51,
-  80,
-  29
-];
-const unit=[
-  " подій",
-  " events"
-];
-function navigation(nav){
- function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-nav.append(button(local('Інша тема ↗','Surprise me ↗'),()=>choose(current+1+Math.floor(Math.random()*2))))
-}
-function paintPanel(area,days,total){
-const table=element('table');const row=table.insertRow();[local('Тема','Topic'),local('Значення','Value'),'%'].forEach(x=>row.append(element('th',x)));names().forEach((name,k)=>{const r=table.insertRow();r.append(element('th',name),element('td',points[k]),element('td',Math.round(100*points[k]/total)+'%'))});area.append(table);
-}
-const byId = id => document.getElementById(id);
-const root = document.documentElement;
-let lang = 0, current = 0;
-const saved = new Set();
-const values = [1,1,1];
-const local = (uk,en) => lang ? en : uk;
-const item = i => labels[i][lang];
-const names = () => [0,1,2].map(item);
-function amount(n){
-  const forms={
-    ' подій':['подія','події','event'], ' балів':['бал','бали','pt'],
-    ' зразків':['зразок','зразки','sample'], ' занять':['заняття','заняття','class'],
-    ' робіт':['робота','роботи','work'], ' фото':['фото','фото','photo']
-  }[unit[0]];
-  const rule=new Intl.PluralRules(root.lang).select(n);
-  if(lang)return n+(rule==='one'?' '+forms[2]:unit[1]);
-  return n+(rule==='one'?' '+forms[0]:rule==='few'?' '+forms[1]:unit[0]);
-}
+const root=document.documentElement;
+const byId=id=>document.getElementById(id);
+let lang=0;
+const local=(uk,en)=>lang?en:uk;
 function theme(value){
   root.dataset.theme = value === 'dark' ? 'dark' : 'light';
   byId('theme').textContent = root.dataset.theme === 'dark' ? local('Світла','Light') : local('Темна','Dark');
@@ -64,54 +16,46 @@ window.addEventListener('message',e=>{
 });
 byId('theme').onclick=()=>theme(root.dataset.theme==='dark'?'light':'dark');
 byId('language').onclick=()=>{lang=1-lang;render()};
-function button(label,fn,pressed){
-  const b=document.createElement('button');
-  b.textContent=label;
-  b.onclick=fn;
-  if(pressed!==undefined)b.setAttribute('aria-pressed',pressed);
-  return b;
+const cast=[
+ ["Сторож","Watchman","Лев Орлик · Зберігає ключі від театру і пам’ятає кожну прем’єру.","Lev Orlyk · Keeper of the theatre keys who remembers every opening night."],
+ ["Балерина","Dancer","Лада Вежа · Повернулася за листом, загубленим десять років тому.","Lada Vezha · Returns for a letter lost ten years ago."],
+ ["Суфлер","Prompter","Іван Сад · Знає всі репліки, крім останньої.","Ivan Sad · Knows every line except the last."]
+];
+const role=byId("role");
+role.onchange=()=>byId("actor").textContent=cast[role.selectedIndex][lang+2];
+const selected=new Set();
+const seats=Array.from({length:18},(_,i)=>{
+  const button=document.createElement("button");
+  button.id="seat-"+(i+1);
+  button.textContent="ABC"[Math.floor(i/6)]+(1+i%6);
+  button.onclick=()=>{
+    if(selected.has(i))selected.delete(i);else selected.add(i);
+    update();
+  };
+  byId("map").append(button);
+  return button;
+});
+function update(){
+  seats.forEach((b,i)=>b.setAttribute("aria-pressed",selected.has(i)));
+  byId("total").textContent=selected.size;
 }
-function element(tag,text){
-  const node=document.createElement(tag);
-  if(text!==undefined)node.textContent=text;
-  return node;
-}
-function choose(i){
-  current=(i+3)%3;
-  byId('subject').textContent=item(current);
-  byId('score').textContent=amount(points[current]);
-  byId('art').style.transform='rotate('+current*120+'deg)';
-  byId('meter').style.width=points[current]+'%';
-  document.querySelectorAll('[data-index]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.index===current));
-  const control=byId('selector');
-  if(control)control.value=current;
-  const jump=document.querySelector('#nav input[type=number]');
-  if(jump)jump.value=current+1;
-  const area=byId('panel');
-  const active=area.contains(document.activeElement);
-  area.replaceChildren();
-  paintPanel(area,local(['Пн','Ср','Пт'],['Mon','Wed','Fri']),points.reduce((a,b)=>a+b));
-  if(active)(area.querySelector('button[aria-pressed=true]') || area.querySelector('button,input'))?.focus({preventScroll:true});
-  action();
-}
+byId("clear").onclick=()=>{selected.clear();update()};
 function render(){
-  root.lang=local('uk','en');
-  document.title=byId('title').textContent=title[lang];
-  byId('language').textContent=local('EN','UA');
-  byId('note').textContent=local('Демо · умовні дані','Demo · illustrative data');
+  root.lang=local("uk","en");
+  byId("language").textContent=local("EN","UA");
   theme(root.dataset.theme);
-  const nav=byId('nav');
-  nav.replaceChildren();
-  navigation(nav);
-  choose(current);
-}
-function action(){
-  const box=byId('task'), out=byId('result');
-  const focus=[...box.querySelectorAll('button,input,summary')].indexOf(document.activeElement);
-  box.replaceChildren();
-  out.textContent='';
-  const i=current, n=points[i];
-  const l=document.createElement('label'),c=document.createElement('input');c.type='checkbox';c.checked=saved.has(i);c.onchange=()=>{if(c.checked)saved.add(i);else saved.delete(i);out.textContent=saved.size+' / 3'};l.append(c,local('Переглянуто','Reviewed'));box.append(l);c.onchange();
-  if(focus>=0)box.querySelectorAll('button,input,summary')[focus]?.focus({preventScroll:true});
+  document.title=byId("house").textContent=local("Театр служби","Service Theatre");
+  document.querySelector("h1").textContent=local("Після опівночі","After Midnight");
+  byId("when").textContent=local("СУБОТА · 19:00 · 85 ХВ","SATURDAY · 19:00 · 85 MIN");
+  byId("plot").textContent=local("Старий театр зачиняється назавжди. Опівночі троє людей виходять на сцену, щоб зіграти невідомий фінал.","An old theatre closes for good. At midnight three people step on stage to perform an unknown ending.");
+  byId("cast").textContent=local("Ролі та виконавці","Cast and characters");
+  cast.forEach((entry,i)=>role.options[i].textContent=entry[lang]);
+  role.onchange();
+  byId("seats").textContent=local("Виберіть місця","Choose seats");
+  byId("stage").textContent=local("СЦЕНА","STAGE");
+  byId("count").textContent=local("Вибрано місць","Seats selected");
+  byId("clear").textContent=local("Очистити","Clear");
+  byId("note").textContent=local("Вигадана вистава · демонстрація без бронювання чи оплати","Fictional performance · demonstration only, no booking or payment");
+  update();
 }
 render();

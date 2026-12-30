@@ -1,1 +1,1 @@
-Explore Logic Garden with Folio composition, Index navigation and a Notebook tool. Use original artwork and fictional data.
+Teach four set operations through a botanical Venn diagram with numbered flower sprites and a text equivalent for every result. Support Ukrainian and English and keyboard navigation.

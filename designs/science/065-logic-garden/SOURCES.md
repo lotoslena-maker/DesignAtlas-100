@@ -1,1 +1,1 @@
-065 · DesignAtlas original procedural SVG and code from scripts/collection. Fictional samples counts. No external assets. Rights pending owner confirmation.
+DesignAtlas original SVG and code. Elementary set mathematics. System fonts. License pending owner approval.

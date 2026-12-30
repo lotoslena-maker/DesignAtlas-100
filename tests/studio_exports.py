@@ -57,6 +57,12 @@ async def inspect(page, url, design):
         await expect(page.locator("#show-title")).to_have_text("Field recordings")
         await page.press("#save", "Enter")
         await expect(page.locator("#bookmarks")).to_contain_text("Field recordings")
+    elif design == "035":
+        await page.press("#seat-1", "Enter")
+        await expect(page.locator("#total")).to_have_text("1")
+    elif design == "065":
+        await page.press("#union", "Enter")
+        await expect(page.locator("#answer")).to_have_text("{1, 2, 3, 4, 5, 6}")
     elif design == "046":
         await page.press("#s3", "Enter")
         await expect(page.locator("#station")).to_have_text("Delta")

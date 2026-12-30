@@ -134,6 +134,20 @@ async function inspectWidths(browser, width) {
         await key('#save');
         assert.equal(await page.getAttribute('#save','aria-pressed'),'true');
       }
+      if (id === '035') {
+        await key('#seat-1');
+        await key('#language');
+        assert.equal(await page.textContent('#total'),'1');
+        await key('#seat-1');
+        assert.equal(await page.textContent('#total'),'0');
+      }
+      if (id === '065') {
+        await key('#union');
+        await key('#language');
+        assert.equal(await page.textContent('#answer'),'{1, 2, 3, 4, 5, 6}');
+        await key('#intersection');
+        assert.equal(await page.textContent('#answer'),'{3, 5}');
+      }
       if (id === '046') {
         await key('#s3');
         await key('#language');
@@ -151,7 +165,7 @@ async function inspectWidths(browser, width) {
         await key('#reset');
         assert.equal(await page.textContent('#orders'),'600');
       }
-      if (!['catalog','001','002','011','032','041','046','055'].includes(id)) {
+      if (!['catalog','001','002','011','032','035','041','046','055','065'].includes(id)) {
         const subject = await page.textContent('#subject');
         if (await page.isVisible('select#selector')) await page.selectOption('#selector', {index:1});
         else if (await page.isVisible('input#selector')) await page.press('#selector', 'End');

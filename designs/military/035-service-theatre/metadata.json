@@ -6,41 +6,41 @@
   "category": "military",
   "subcategory": "",
   "country": "International",
-  "style": "Ledger",
+  "style": "Moonlit proscenium",
   "status": "candidate",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": "DesignAtlas 100",
   "license": "Original, owner approval pending",
   "description": {
-    "uk": "Театр служби · Драма / Комедія / Пантоміма",
-    "en": "Service Theatre · Drama / Comedy / Mime"
+    "uk": "Афіша вистави «Після опівночі» з інтерактивним складом трупи та схемою зали.",
+    "en": "After Midnight theatre poster with cast profiles and a simulated seating plan."
   },
   "languages": [
     "uk",
     "en"
   ],
   "features": [
-    "Progress",
-    "Shuffle",
-    "theme-toggle",
-    "language-toggle"
+    "cast-selector",
+    "seat-map",
+    "language-toggle",
+    "theme-toggle"
   ],
   "entry": "designs/military/035-service-theatre/index.html",
   "preview": "designs/military/035-service-theatre/screen.png",
   "passport": "designs/military/035-service-theatre/DESIGN.md",
   "palette": [
-    "#def9fa",
-    "#181921",
-    "#035464"
+    "#200f28",
+    "#fff2df",
+    "#edc979"
   ],
   "uniqueness": {
-    "composition": "Ledger",
-    "typography": "system-ui font-weight:300",
-    "navigation": "Shuffle",
-    "interaction": "Progress",
-    "illustration": 0,
-    "components": "Leaderboard",
-    "responsive": "Summary",
-    "style": "Observatorium"
+    "composition": "Full-width curtain proscenium above a playbill and auditorium",
+    "typography": "Large roman Georgia title with italic section names",
+    "navigation": "Native role picker and direct seat buttons",
+    "interaction": "Explore fictional cast and toggle a group of seats",
+    "components": "Cast dropdown, stage arc, numbered chair matrix and seat counter",
+    "responsive": "Stacked playbill with six chairs across and compact spacing",
+    "style": "Velvet and gold nocturnal stage",
+    "architecture": "Performance to cast exploration and independent seat simulation"
   }
 }

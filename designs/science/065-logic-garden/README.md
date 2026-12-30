@@ -1,3 +1,1 @@
-# Logic Garden
-
-Serve index.html over local HTTP. Try Index and Notebook in both languages. State resets on reload.
+Open index.html. Use Tab and Enter to switch set operations. Verify the four outputs against DESIGN.md, then switch theme and language without losing selection.
