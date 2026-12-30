@@ -12,3 +12,13 @@ python3 scripts/designscout.py research/example-notes.json --end 2025-05-30 --de
 ```
 
 Unit checks reject incomplete reviews and unsupported acceptance actions. The CLI outputs JSON only. There is no scheduled task, automated publishing or owner approval in this example. A real fortnightly cycle remains unverified.
+
+## Retaining the observation under review
+
+Use the worksheet switch to preserve the original observation alongside each decision. For the NASA sample, the next review window ends 2027-01-13 according to the date recorded by the collection environment.
+
+```sh
+python3 scripts/designscout.py research/nasa-2026-12-30.json --end 2026-12-30 --worksheet > /tmp/decisions.json
+```
+
+Fill reviewer, reason and action in the local copy after independent inspection. Do not edit observation fields. The CLI rejects a proposal whose text, pattern, date, source or category changed after the worksheet was prepared. This detects stale records. It cannot prevent a reviewer from forging their identity or changing both files. No real vote has been recorded.

@@ -1,6 +1,6 @@
 import unittest
 from datetime import date
-from scripts.designscout import ROOT, read, review, scan, vectors
+from scripts.designscout import ROOT, read, review, scan, vectors, worksheet
 
 
 class ScoutTest(unittest.TestCase):
@@ -34,7 +34,21 @@ class ScoutTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             review(batch, decisions)
         decisions["items"]["example-2"] = {**vote, "action":"reject"}
+        for key, blank in worksheet(batch)["items"].items():
+            decisions["items"][key]["observation"] = blank["observation"]
         self.assertEqual([b["status"] for b in review(batch, decisions)["briefs"]], ["prototype-only"])
         vote["action"] = "accepted"
         with self.assertRaises(ValueError):
             review(batch, decisions)
+
+    def test_changed_proposal_needs_review(self):
+        batch = scan(self.notes,self.end)
+        decisions = worksheet(batch)
+        with self.assertRaises(ValueError):
+            review(batch,decisions)
+        for vote in decisions["items"].values():
+            vote.update(reviewer="Fixture",reason="Check later")
+        self.assertFalse(review(batch,decisions)["briefs"])
+        batch["queue"][0]["proposal"] = "Unreviewed replacement"
+        with self.assertRaises(ValueError):
+            review(batch,decisions)

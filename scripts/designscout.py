@@ -70,6 +70,13 @@ def scan(notes, end, root=ROOT):
             "queue": queue}
 
 
+def worksheet(report):
+    return {"end":report["end"],"items":{
+        item["id"]:{"observation":{k:item[k] for k in ("url","category","observed","pattern","proposal")},
+                    "reviewer":"","reason":"","action":"hold"}
+        for item in report["queue"]}}
+
+
 def review(report, decisions):
     rows = {row["id"]: row for row in report["queue"]}
     if not isinstance(decisions, dict) or decisions.get("end") != report["end"]:
@@ -77,11 +84,14 @@ def review(report, decisions):
     verdicts = decisions.get("items")
     if not isinstance(verdicts, dict) or verdicts.keys() != rows.keys():
         raise ValueError("Review every item exactly once")
+    observed = worksheet(report)["items"]
     briefs = []
     for key, row in rows.items():
         decision = verdicts[key]
         if not isinstance(decision, dict) or decision.get("action") not in ("prototype", "hold", "reject"):
             raise ValueError("Invalid review action")
+        if decision.get("observation") != observed[key]["observation"]:
+            raise ValueError("Review does not match observation")
         for field in ("reviewer", "reason"):
             if not isinstance(decision.get(field), str) or not decision[field].strip():
                 raise ValueError("Missing " + field)
@@ -98,7 +108,10 @@ if __name__ == "__main__":
                         help="Fetch public homepage structure into a notes array")
     parser.add_argument("--end", type=date.fromisoformat, default=date.today())
     parser.add_argument("--decisions", type=Path)
+    parser.add_argument("--worksheet", action="store_true", help="Create a blank review worksheet")
     args = parser.parse_args()
+    if args.worksheet and (args.observe or args.decisions):
+        parser.error("Generate the worksheet separately from collection and review")
     try:
         if args.observe:
             if args.notes or args.decisions:
@@ -110,6 +123,8 @@ if __name__ == "__main__":
         if not args.notes:
             parser.error("Supply notes or --observe")
         result = scan(read(args.notes), args.end)
+        if args.worksheet:
+            result = worksheet(result)
         if args.decisions:
             result = review(result, read(args.decisions))
         print(json.dumps(result, indent=2, ensure_ascii=False))

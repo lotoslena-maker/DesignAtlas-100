@@ -1,7 +1,29 @@
 {
   "end": "2025-05-30",
   "items": {
-    "example-1": {"action":"prototype","reviewer":"Test fixture","reason":"Explore keyboard reordering."},
-    "example-2": {"action":"hold","reviewer":"Test fixture","reason":"Check overlap with dashboard concepts."}
+    "example-1": {
+      "action": "prototype",
+      "reviewer": "Test fixture",
+      "reason": "Explore keyboard reordering.",
+      "observation": {
+        "url": "https://design-system.service.gov.uk/",
+        "observed": "2025-05-17",
+        "category": "education",
+        "pattern": "Synthetic example for testing only. A checklist links to separate task pages and shows progress.",
+        "proposal": "Sketch a field school journal where students reorder learning goals and inspect unfinished exercises."
+      }
+    },
+    "example-2": {
+      "action": "hold",
+      "reviewer": "Test fixture",
+      "reason": "Check overlap with dashboard concepts.",
+      "observation": {
+        "url": "https://ourworldindata.org/",
+        "observed": "2025-05-30",
+        "category": "analytics",
+        "pattern": "Synthetic example for testing only. A chart and table expose equivalent monthly data.",
+        "proposal": "Compare seasonal changes in fictional garden counts using a calendar grid and accessible text."
+      }
+    }
   }
 }
