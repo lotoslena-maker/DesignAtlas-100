@@ -7,6 +7,7 @@ Film Academy · Script / Camera / Editing
 - navigation: Scale
 - interaction: Breakdown
 - illustration: 1
-- components: 0 32px
+- components: Folds
+- responsive: Index
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

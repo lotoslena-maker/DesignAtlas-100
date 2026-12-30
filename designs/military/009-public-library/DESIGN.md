@@ -7,6 +7,7 @@ Public Library · Biographies / Essays / Poetry
 - navigation: Scale
 - interaction: Notebook
 - illustration: 9
-- components: 15%
+- components: Calendar
+- responsive: Chapter
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

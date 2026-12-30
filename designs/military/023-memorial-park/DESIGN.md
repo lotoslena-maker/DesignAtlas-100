@@ -7,6 +7,7 @@ Memorial Park · Oaks / Fountains / Arches
 - navigation: Scrubber
 - interaction: Breakdown
 - illustration: 7
-- components: 0
+- components: Search
+- responsive: Reading order
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

@@ -7,6 +7,7 @@ Art School · Drawing / Painting / Sculpture
 - navigation: Select
 - interaction: Progress
 - illustration: 3
-- components: 0 32px
+- components: Ratio
+- responsive: Compact banner
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

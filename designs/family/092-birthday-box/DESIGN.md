@@ -7,6 +7,7 @@ Birthday Box · Cake / Games / Gifts
 - navigation: Stepper
 - interaction: Notebook
 - illustration: 6
-- components: 0
+- components: Ratio
+- responsive: Cover
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

@@ -7,6 +7,7 @@ Memory Trail · Chapel / Monument / Grove
 - navigation: Index
 - interaction: Breakdown
 - illustration: 6
-- components: 40px 5px
+- components: Timeline
+- responsive: Compact banner
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

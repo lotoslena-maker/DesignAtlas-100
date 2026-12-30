@@ -7,6 +7,7 @@ Service Voices · Interviews / Podcasts / Readings
 - navigation: Legend
 - interaction: Notebook
 - illustration: 10
-- components: 6px
+- components: Carousel
+- responsive: Summary
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

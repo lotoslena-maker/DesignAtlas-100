@@ -7,6 +7,7 @@ Mineral Desk · Quartz / Topaz / Opal
 - navigation: Legend
 - interaction: Ranking
 - illustration: 7
-- components: 3px
+- components: Ratio
+- responsive: Journal
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

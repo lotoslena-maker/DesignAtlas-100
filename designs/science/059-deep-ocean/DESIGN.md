@@ -7,6 +7,7 @@ Deep Ocean · Reefs / Trenches / Islands
 - navigation: Scale
 - interaction: Threshold
 - illustration: 8
-- components: 10px 30px
+- components: Compare
+- responsive: Compact banner
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

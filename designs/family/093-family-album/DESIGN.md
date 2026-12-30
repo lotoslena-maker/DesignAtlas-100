@@ -7,6 +7,7 @@ Family Album · Childhood / School / Holidays
 - navigation: Select
 - interaction: Proportion
 - illustration: 7
-- components: 6px
+- components: Compare
+- responsive: Index
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

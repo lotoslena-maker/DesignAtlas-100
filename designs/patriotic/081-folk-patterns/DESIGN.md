@@ -7,6 +7,7 @@ Folk Patterns · Stars / Flowers / Birds
 - navigation: Tabs
 - interaction: Allocation
 - illustration: 3
-- components: 3px
+- components: Calendar
+- responsive: Split toolbar
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

@@ -7,6 +7,7 @@ Campus Choir · Folk / Opera / Choral
 - navigation: Alphabet
 - interaction: Share
 - illustration: 3
-- components: 10px 30px
+- components: Schedule
+- responsive: Cover
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

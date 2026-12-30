@@ -7,6 +7,7 @@ Family Centre · Counselling / Leisure / Support
 - navigation: Cycle
 - interaction: Notebook
 - illustration: 0
-- components: 0 32px
+- components: Abacus
+- responsive: Journal
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

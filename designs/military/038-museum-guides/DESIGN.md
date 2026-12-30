@@ -7,6 +7,7 @@ Museum Guides · Children / Adults / Groups
 - navigation: Legend
 - interaction: Shortlist
 - illustration: 3
-- components: 15%
+- components: Search
+- responsive: Poster
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

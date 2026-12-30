@@ -7,6 +7,7 @@ Garden Party · Roses / Tulips / Lilies
 - navigation: Shuffle
 - interaction: Ranking
 - illustration: 10
-- components: 0 32px
+- components: Calendar
+- responsive: Reading order
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

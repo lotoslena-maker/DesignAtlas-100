@@ -7,6 +7,7 @@ Peace Studies · Dialogue / Diplomacy / Mediation
 - navigation: Tabs
 - interaction: Share
 - illustration: 2
-- components: 0 32px
+- components: Compare
+- responsive: Poster
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

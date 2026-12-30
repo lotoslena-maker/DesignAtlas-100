@@ -7,6 +7,7 @@ Restoration Lab · Paper / Bronze / Wood
 - navigation: Cycle
 - interaction: Progress
 - illustration: 9
-- components: 0
+- components: Histogram
+- responsive: Index
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

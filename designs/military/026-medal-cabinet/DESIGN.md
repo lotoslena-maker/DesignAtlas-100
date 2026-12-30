@@ -7,6 +7,7 @@ Medal Cabinet · Ribbons / Coins / Badges
 - navigation: Extremes
 - interaction: Progress
 - illustration: 10
-- components: 42px
+- components: Folds
+- responsive: Chapter
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

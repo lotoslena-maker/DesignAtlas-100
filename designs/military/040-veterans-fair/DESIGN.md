@@ -7,6 +7,7 @@ Veterans Fair · Craft / Food / Publishing
 - navigation: Alphabet
 - interaction: Ranking
 - illustration: 5
-- components: 0
+- components: Compare
+- responsive: Chapter
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

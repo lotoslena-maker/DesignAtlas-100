@@ -7,6 +7,7 @@ Skills Survey · Writing / Coding / Design
 - navigation: Scrubber
 - interaction: Allocation
 - illustration: 0
-- components: 40px 5px
+- components: Ratio
+- responsive: Chapter
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

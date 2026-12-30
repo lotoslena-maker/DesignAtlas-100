@@ -7,6 +7,7 @@ Museum Night · Tours / Workshops / Concerts
 - navigation: Legend
 - interaction: Proportion
 - illustration: 1
-- components: 20px 0
+- components: Calendar
+- responsive: Compact banner
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

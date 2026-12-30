@@ -7,6 +7,7 @@ Light Spectrum · Red / Green / Blue
 - navigation: Tabs
 - interaction: Breakdown
 - illustration: 10
-- components: 15%
+- components: Abacus
+- responsive: Cover
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

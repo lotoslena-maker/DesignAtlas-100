@@ -7,6 +7,7 @@ Picnic Basket · Snacks / Drinks / Desserts
 - navigation: Index
 - interaction: Share
 - illustration: 9
-- components: 42px
+- components: Abacus
+- responsive: Split toolbar
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

@@ -7,6 +7,7 @@ Cadet Week · Ethics / History / Languages
 - navigation: Index
 - interaction: Pairing
 - illustration: 4
-- components: 0 32px
+- components: Schedule
+- responsive: Summary
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

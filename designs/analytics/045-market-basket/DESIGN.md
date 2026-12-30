@@ -7,6 +7,7 @@ Market Basket · Fruit / Bread / Dairy
 - navigation: Shuffle
 - interaction: Notebook
 - illustration: 2
-- components: 12px
+- components: Folds
+- responsive: Compact banner
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

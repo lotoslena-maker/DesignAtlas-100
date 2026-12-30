@@ -7,6 +7,7 @@ Language Club · Spanish / Polish / French
 - navigation: Tabs
 - interaction: Quiz
 - illustration: 1
-- components: 18px
+- components: Carousel
+- responsive: Chapter
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

@@ -7,6 +7,7 @@ Alumni Circle · Reunions / Clubs / Projects
 - navigation: Select
 - interaction: Threshold
 - illustration: 4
-- components: 3px
+- components: Abacus
+- responsive: Chapter
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

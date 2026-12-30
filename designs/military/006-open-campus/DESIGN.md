@@ -7,6 +7,7 @@ Open Campus · Library / Hall / Garden
 - navigation: Extremes
 - interaction: Quiz
 - illustration: 6
-- components: 3px
+- components: Compare
+- responsive: Reading order
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

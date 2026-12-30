@@ -7,6 +7,7 @@ Anniversary Trip · Hotel / Beach / Museum
 - navigation: Scale
 - interaction: Allocation
 - illustration: 5
-- components: 6px
+- components: Abacus
+- responsive: Reading order
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

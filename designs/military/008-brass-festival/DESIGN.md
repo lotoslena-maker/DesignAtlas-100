@@ -7,6 +7,7 @@ Brass Festival · Jazz / March / Waltz
 - navigation: Legend
 - interaction: Progress
 - illustration: 8
-- components: 40px 5px
+- components: Abacus
+- responsive: Scoreboard
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

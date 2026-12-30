@@ -7,6 +7,7 @@ Logic Garden · Sets / Graphs / Trees
 - navigation: Index
 - interaction: Notebook
 - illustration: 3
-- components: 18px
+- components: Leaderboard
+- responsive: Reading order
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

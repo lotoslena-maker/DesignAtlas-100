@@ -55,7 +55,7 @@
     "country": "International",
     "style": "Ledger",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -86,7 +86,8 @@
       "navigation": "Select",
       "interaction": "Ranking",
       "illustration": 2,
-      "components": "18px"
+      "components": "Histogram",
+      "responsive": "Cover"
     }
   },
   {
@@ -99,7 +100,7 @@
     "country": "International",
     "style": "Panorama",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -130,7 +131,8 @@
       "navigation": "Scrubber",
       "interaction": "Threshold",
       "illustration": 3,
-      "components": "42px"
+      "components": "Carousel",
+      "responsive": "Index"
     }
   },
   {
@@ -143,7 +145,7 @@
     "country": "International",
     "style": "Column",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -174,7 +176,8 @@
       "navigation": "Index",
       "interaction": "Pairing",
       "illustration": 4,
-      "components": "0 32px"
+      "components": "Schedule",
+      "responsive": "Summary"
     }
   },
   {
@@ -187,7 +190,7 @@
     "country": "International",
     "style": "Rail",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -218,7 +221,8 @@
       "navigation": "Shuffle",
       "interaction": "Breakdown",
       "illustration": 5,
-      "components": "20px 0"
+      "components": "Ratio",
+      "responsive": "Split toolbar"
     }
   },
   {
@@ -231,7 +235,7 @@
     "country": "International",
     "style": "Billboard",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -262,7 +266,8 @@
       "navigation": "Extremes",
       "interaction": "Quiz",
       "illustration": 6,
-      "components": "3px"
+      "components": "Compare",
+      "responsive": "Reading order"
     }
   },
   {
@@ -275,7 +280,7 @@
     "country": "International",
     "style": "Dossier",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -306,7 +311,8 @@
       "navigation": "Cycle",
       "interaction": "Allocation",
       "illustration": 7,
-      "components": "10px 30px"
+      "components": "Folds",
+      "responsive": "Poster"
     }
   },
   {
@@ -319,7 +325,7 @@
     "country": "International",
     "style": "Badge",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -350,7 +356,8 @@
       "navigation": "Legend",
       "interaction": "Progress",
       "illustration": 8,
-      "components": "40px 5px"
+      "components": "Abacus",
+      "responsive": "Scoreboard"
     }
   },
   {
@@ -363,7 +370,7 @@
     "country": "International",
     "style": "Console",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -394,7 +401,8 @@
       "navigation": "Scale",
       "interaction": "Notebook",
       "illustration": 9,
-      "components": "15%"
+      "components": "Calendar",
+      "responsive": "Chapter"
     }
   },
   {
@@ -407,7 +415,7 @@
     "country": "International",
     "style": "Folio",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -438,7 +446,8 @@
       "navigation": "Alphabet",
       "interaction": "Proportion",
       "illustration": 10,
-      "components": "12px"
+      "components": "Timeline",
+      "responsive": "Journal"
     }
   },
   {
@@ -499,7 +508,7 @@
     "country": "International",
     "style": "Marquee",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -530,7 +539,8 @@
       "navigation": "Select",
       "interaction": "Threshold",
       "illustration": 4,
-      "components": "3px"
+      "components": "Abacus",
+      "responsive": "Chapter"
     }
   },
   {
@@ -543,7 +553,7 @@
     "country": "International",
     "style": "Ledger",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -574,7 +584,8 @@
       "navigation": "Scrubber",
       "interaction": "Pairing",
       "illustration": 5,
-      "components": "10px 30px"
+      "components": "Calendar",
+      "responsive": "Journal"
     }
   },
   {
@@ -587,7 +598,7 @@
     "country": "International",
     "style": "Panorama",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -618,7 +629,8 @@
       "navigation": "Index",
       "interaction": "Breakdown",
       "illustration": 6,
-      "components": "40px 5px"
+      "components": "Timeline",
+      "responsive": "Compact banner"
     }
   },
   {
@@ -631,7 +643,7 @@
     "country": "International",
     "style": "Column",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -662,7 +674,8 @@
       "navigation": "Shuffle",
       "interaction": "Quiz",
       "illustration": 7,
-      "components": "15%"
+      "components": "Schedule",
+      "responsive": "Tool first"
     }
   },
   {
@@ -675,7 +688,7 @@
     "country": "International",
     "style": "Rail",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -706,7 +719,8 @@
       "navigation": "Extremes",
       "interaction": "Allocation",
       "illustration": 8,
-      "components": "12px"
+      "components": "Leaderboard",
+      "responsive": "Cover"
     }
   },
   {
@@ -719,7 +733,7 @@
     "country": "International",
     "style": "Billboard",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -750,7 +764,8 @@
       "navigation": "Cycle",
       "interaction": "Progress",
       "illustration": 9,
-      "components": "0"
+      "components": "Histogram",
+      "responsive": "Index"
     }
   },
   {
@@ -763,7 +778,7 @@
     "country": "International",
     "style": "Dossier",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -794,7 +809,8 @@
       "navigation": "Legend",
       "interaction": "Notebook",
       "illustration": 10,
-      "components": "6px"
+      "components": "Carousel",
+      "responsive": "Summary"
     }
   },
   {
@@ -807,7 +823,7 @@
     "country": "International",
     "style": "Badge",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -838,7 +854,8 @@
       "navigation": "Scale",
       "interaction": "Proportion",
       "illustration": 0,
-      "components": "18px"
+      "components": "Search",
+      "responsive": "Split toolbar"
     }
   },
   {
@@ -851,7 +868,7 @@
     "country": "International",
     "style": "Console",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -882,7 +899,8 @@
       "navigation": "Alphabet",
       "interaction": "Shortlist",
       "illustration": 1,
-      "components": "42px"
+      "components": "Ratio",
+      "responsive": "Reading order"
     }
   },
   {
@@ -895,7 +913,7 @@
     "country": "International",
     "style": "Folio",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -926,7 +944,8 @@
       "navigation": "Tabs",
       "interaction": "Share",
       "illustration": 2,
-      "components": "0 32px"
+      "components": "Compare",
+      "responsive": "Poster"
     }
   },
   {
@@ -939,7 +958,7 @@
     "country": "International",
     "style": "Poster",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -970,7 +989,8 @@
       "navigation": "Select",
       "interaction": "Pairing",
       "illustration": 6,
-      "components": "12px"
+      "components": "Carousel",
+      "responsive": "Split toolbar"
     }
   },
   {
@@ -983,7 +1003,7 @@
     "country": "International",
     "style": "Marquee",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1014,7 +1034,8 @@
       "navigation": "Scrubber",
       "interaction": "Breakdown",
       "illustration": 7,
-      "components": "0"
+      "components": "Search",
+      "responsive": "Reading order"
     }
   },
   {
@@ -1027,7 +1048,7 @@
     "country": "International",
     "style": "Ledger",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1058,7 +1079,8 @@
       "navigation": "Index",
       "interaction": "Quiz",
       "illustration": 8,
-      "components": "6px"
+      "components": "Ratio",
+      "responsive": "Poster"
     }
   },
   {
@@ -1071,7 +1093,7 @@
     "country": "International",
     "style": "Panorama",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1102,7 +1124,8 @@
       "navigation": "Shuffle",
       "interaction": "Allocation",
       "illustration": 9,
-      "components": "18px"
+      "components": "Compare",
+      "responsive": "Scoreboard"
     }
   },
   {
@@ -1115,7 +1138,7 @@
     "country": "International",
     "style": "Column",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1146,7 +1169,8 @@
       "navigation": "Extremes",
       "interaction": "Progress",
       "illustration": 10,
-      "components": "42px"
+      "components": "Folds",
+      "responsive": "Chapter"
     }
   },
   {
@@ -1159,7 +1183,7 @@
     "country": "International",
     "style": "Rail",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1190,7 +1214,8 @@
       "navigation": "Cycle",
       "interaction": "Notebook",
       "illustration": 0,
-      "components": "0 32px"
+      "components": "Abacus",
+      "responsive": "Journal"
     }
   },
   {
@@ -1203,7 +1228,7 @@
     "country": "International",
     "style": "Billboard",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1234,7 +1259,8 @@
       "navigation": "Legend",
       "interaction": "Proportion",
       "illustration": 1,
-      "components": "20px 0"
+      "components": "Calendar",
+      "responsive": "Compact banner"
     }
   },
   {
@@ -1247,7 +1273,7 @@
     "country": "International",
     "style": "Dossier",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1278,7 +1304,8 @@
       "navigation": "Scale",
       "interaction": "Shortlist",
       "illustration": 2,
-      "components": "3px"
+      "components": "Timeline",
+      "responsive": "Tool first"
     }
   },
   {
@@ -1291,7 +1318,7 @@
     "country": "International",
     "style": "Badge",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1322,7 +1349,8 @@
       "navigation": "Alphabet",
       "interaction": "Share",
       "illustration": 3,
-      "components": "10px 30px"
+      "components": "Schedule",
+      "responsive": "Cover"
     }
   },
   {
@@ -1335,7 +1363,7 @@
     "country": "International",
     "style": "Console",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1366,7 +1394,8 @@
       "navigation": "Tabs",
       "interaction": "Ranking",
       "illustration": 4,
-      "components": "40px 5px"
+      "components": "Leaderboard",
+      "responsive": "Index"
     }
   },
   {
@@ -1379,7 +1408,7 @@
     "country": "International",
     "style": "Folio",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1410,7 +1439,8 @@
       "navigation": "Stepper",
       "interaction": "Threshold",
       "illustration": 5,
-      "components": "15%"
+      "components": "Histogram",
+      "responsive": "Summary"
     }
   },
   {
@@ -1423,7 +1453,7 @@
     "country": "International",
     "style": "Poster",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1454,7 +1484,8 @@
       "navigation": "Scrubber",
       "interaction": "Quiz",
       "illustration": 9,
-      "components": "0 32px"
+      "components": "Timeline",
+      "responsive": "Cover"
     }
   },
   {
@@ -1467,7 +1498,7 @@
     "country": "International",
     "style": "Marquee",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1498,7 +1529,8 @@
       "navigation": "Index",
       "interaction": "Allocation",
       "illustration": 10,
-      "components": "20px 0"
+      "components": "Schedule",
+      "responsive": "Index"
     }
   },
   {
@@ -1511,7 +1543,7 @@
     "country": "International",
     "style": "Ledger",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1542,7 +1574,8 @@
       "navigation": "Shuffle",
       "interaction": "Progress",
       "illustration": 0,
-      "components": "3px"
+      "components": "Leaderboard",
+      "responsive": "Summary"
     }
   },
   {
@@ -1555,7 +1588,7 @@
     "country": "International",
     "style": "Panorama",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1586,7 +1619,8 @@
       "navigation": "Extremes",
       "interaction": "Notebook",
       "illustration": 1,
-      "components": "10px 30px"
+      "components": "Histogram",
+      "responsive": "Split toolbar"
     }
   },
   {
@@ -1599,7 +1633,7 @@
     "country": "International",
     "style": "Column",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1630,7 +1664,8 @@
       "navigation": "Cycle",
       "interaction": "Proportion",
       "illustration": 2,
-      "components": "40px 5px"
+      "components": "Carousel",
+      "responsive": "Reading order"
     }
   },
   {
@@ -1643,7 +1678,7 @@
     "country": "International",
     "style": "Rail",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1674,7 +1709,8 @@
       "navigation": "Legend",
       "interaction": "Shortlist",
       "illustration": 3,
-      "components": "15%"
+      "components": "Search",
+      "responsive": "Poster"
     }
   },
   {
@@ -1687,7 +1723,7 @@
     "country": "International",
     "style": "Billboard",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1718,7 +1754,8 @@
       "navigation": "Scale",
       "interaction": "Share",
       "illustration": 4,
-      "components": "12px"
+      "components": "Ratio",
+      "responsive": "Scoreboard"
     }
   },
   {
@@ -1731,7 +1768,7 @@
     "country": "International",
     "style": "Dossier",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1762,7 +1799,8 @@
       "navigation": "Alphabet",
       "interaction": "Ranking",
       "illustration": 5,
-      "components": "0"
+      "components": "Compare",
+      "responsive": "Chapter"
     }
   },
   {
@@ -1823,7 +1861,7 @@
     "country": "International",
     "style": "Console",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1854,7 +1892,8 @@
       "navigation": "Stepper",
       "interaction": "Pairing",
       "illustration": 7,
-      "components": "18px"
+      "components": "Abacus",
+      "responsive": "Compact banner"
     }
   },
   {
@@ -1867,7 +1906,7 @@
     "country": "International",
     "style": "Folio",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1898,7 +1937,8 @@
       "navigation": "Select",
       "interaction": "Breakdown",
       "illustration": 8,
-      "components": "42px"
+      "components": "Calendar",
+      "responsive": "Tool first"
     }
   },
   {
@@ -1911,7 +1951,7 @@
     "country": "International",
     "style": "Poster",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1942,7 +1982,8 @@
       "navigation": "Index",
       "interaction": "Progress",
       "illustration": 1,
-      "components": "15%"
+      "components": "Compare",
+      "responsive": "Journal"
     }
   },
   {
@@ -1955,7 +1996,7 @@
     "country": "International",
     "style": "Marquee",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -1986,7 +2027,8 @@
       "navigation": "Shuffle",
       "interaction": "Notebook",
       "illustration": 2,
-      "components": "12px"
+      "components": "Folds",
+      "responsive": "Compact banner"
     }
   },
   {
@@ -1999,7 +2041,7 @@
     "country": "International",
     "style": "Ledger",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2030,7 +2072,8 @@
       "navigation": "Extremes",
       "interaction": "Proportion",
       "illustration": 3,
-      "components": "0"
+      "components": "Abacus",
+      "responsive": "Tool first"
     }
   },
   {
@@ -2043,7 +2086,7 @@
     "country": "International",
     "style": "Panorama",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2074,7 +2117,8 @@
       "navigation": "Cycle",
       "interaction": "Shortlist",
       "illustration": 4,
-      "components": "6px"
+      "components": "Calendar",
+      "responsive": "Cover"
     }
   },
   {
@@ -2087,7 +2131,7 @@
     "country": "International",
     "style": "Column",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2118,7 +2162,8 @@
       "navigation": "Legend",
       "interaction": "Share",
       "illustration": 5,
-      "components": "18px"
+      "components": "Leaderboard",
+      "responsive": "Index"
     }
   },
   {
@@ -2131,7 +2176,7 @@
     "country": "International",
     "style": "Rail",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2162,7 +2207,8 @@
       "navigation": "Scale",
       "interaction": "Ranking",
       "illustration": 6,
-      "components": "42px"
+      "components": "Schedule",
+      "responsive": "Summary"
     }
   },
   {
@@ -2175,7 +2221,7 @@
     "country": "International",
     "style": "Billboard",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2206,7 +2252,8 @@
       "navigation": "Alphabet",
       "interaction": "Threshold",
       "illustration": 7,
-      "components": "0 32px"
+      "components": "Leaderboard",
+      "responsive": "Split toolbar"
     }
   },
   {
@@ -2219,7 +2266,7 @@
     "country": "International",
     "style": "Dossier",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2250,7 +2297,8 @@
       "navigation": "Tabs",
       "interaction": "Pairing",
       "illustration": 8,
-      "components": "20px 0"
+      "components": "Histogram",
+      "responsive": "Reading order"
     }
   },
   {
@@ -2263,7 +2311,7 @@
     "country": "International",
     "style": "Badge",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2294,7 +2342,8 @@
       "navigation": "Stepper",
       "interaction": "Breakdown",
       "illustration": 9,
-      "components": "3px"
+      "components": "Carousel",
+      "responsive": "Poster"
     }
   },
   {
@@ -2307,7 +2356,7 @@
     "country": "International",
     "style": "Console",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2338,7 +2387,8 @@
       "navigation": "Select",
       "interaction": "Quiz",
       "illustration": 10,
-      "components": "10px 30px"
+      "components": "Search",
+      "responsive": "Scoreboard"
     }
   },
   {
@@ -2351,7 +2401,7 @@
     "country": "International",
     "style": "Folio",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2382,7 +2432,8 @@
       "navigation": "Scrubber",
       "interaction": "Allocation",
       "illustration": 0,
-      "components": "40px 5px"
+      "components": "Ratio",
+      "responsive": "Chapter"
     }
   },
   {
@@ -2395,7 +2446,7 @@
     "country": "International",
     "style": "Poster",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2426,7 +2477,8 @@
       "navigation": "Shuffle",
       "interaction": "Proportion",
       "illustration": 4,
-      "components": "42px"
+      "components": "Histogram",
+      "responsive": "Poster"
     }
   },
   {
@@ -2439,7 +2491,7 @@
     "country": "International",
     "style": "Marquee",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2470,7 +2522,8 @@
       "navigation": "Extremes",
       "interaction": "Shortlist",
       "illustration": 5,
-      "components": "0 32px"
+      "components": "Carousel",
+      "responsive": "Scoreboard"
     }
   },
   {
@@ -2483,7 +2536,7 @@
     "country": "International",
     "style": "Ledger",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2514,7 +2567,8 @@
       "navigation": "Cycle",
       "interaction": "Share",
       "illustration": 6,
-      "components": "20px 0"
+      "components": "Search",
+      "responsive": "Chapter"
     }
   },
   {
@@ -2527,7 +2581,7 @@
     "country": "International",
     "style": "Panorama",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2558,7 +2612,8 @@
       "navigation": "Legend",
       "interaction": "Ranking",
       "illustration": 7,
-      "components": "3px"
+      "components": "Ratio",
+      "responsive": "Journal"
     }
   },
   {
@@ -2571,7 +2626,7 @@
     "country": "International",
     "style": "Column",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2602,7 +2657,8 @@
       "navigation": "Scale",
       "interaction": "Threshold",
       "illustration": 8,
-      "components": "10px 30px"
+      "components": "Compare",
+      "responsive": "Compact banner"
     }
   },
   {
@@ -2615,7 +2671,7 @@
     "country": "International",
     "style": "Rail",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2646,7 +2702,8 @@
       "navigation": "Alphabet",
       "interaction": "Pairing",
       "illustration": 9,
-      "components": "40px 5px"
+      "components": "Folds",
+      "responsive": "Tool first"
     }
   },
   {
@@ -2659,7 +2716,7 @@
     "country": "International",
     "style": "Billboard",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2690,7 +2747,8 @@
       "navigation": "Tabs",
       "interaction": "Breakdown",
       "illustration": 10,
-      "components": "15%"
+      "components": "Abacus",
+      "responsive": "Cover"
     }
   },
   {
@@ -2703,7 +2761,7 @@
     "country": "International",
     "style": "Dossier",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2734,7 +2792,8 @@
       "navigation": "Stepper",
       "interaction": "Quiz",
       "illustration": 0,
-      "components": "12px"
+      "components": "Calendar",
+      "responsive": "Index"
     }
   },
   {
@@ -2747,7 +2806,7 @@
     "country": "International",
     "style": "Badge",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2778,7 +2837,8 @@
       "navigation": "Select",
       "interaction": "Allocation",
       "illustration": 1,
-      "components": "0"
+      "components": "Timeline",
+      "responsive": "Summary"
     }
   },
   {
@@ -2791,7 +2851,7 @@
     "country": "International",
     "style": "Console",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2822,7 +2882,8 @@
       "navigation": "Scrubber",
       "interaction": "Progress",
       "illustration": 2,
-      "components": "6px"
+      "components": "Schedule",
+      "responsive": "Split toolbar"
     }
   },
   {
@@ -2835,7 +2896,7 @@
     "country": "International",
     "style": "Folio",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2866,7 +2927,8 @@
       "navigation": "Index",
       "interaction": "Notebook",
       "illustration": 3,
-      "components": "18px"
+      "components": "Leaderboard",
+      "responsive": "Reading order"
     }
   },
   {
@@ -2879,7 +2941,7 @@
     "country": "International",
     "style": "Poster",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2910,7 +2972,8 @@
       "navigation": "Extremes",
       "interaction": "Share",
       "illustration": 7,
-      "components": "40px 5px"
+      "components": "Calendar",
+      "responsive": "Summary"
     }
   },
   {
@@ -2923,7 +2986,7 @@
     "country": "International",
     "style": "Marquee",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2954,7 +3017,8 @@
       "navigation": "Cycle",
       "interaction": "Ranking",
       "illustration": 8,
-      "components": "15%"
+      "components": "Timeline",
+      "responsive": "Split toolbar"
     }
   },
   {
@@ -2967,7 +3031,7 @@
     "country": "International",
     "style": "Ledger",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -2998,7 +3062,8 @@
       "navigation": "Legend",
       "interaction": "Threshold",
       "illustration": 9,
-      "components": "12px"
+      "components": "Schedule",
+      "responsive": "Reading order"
     }
   },
   {
@@ -3011,7 +3076,7 @@
     "country": "International",
     "style": "Panorama",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3042,7 +3107,8 @@
       "navigation": "Scale",
       "interaction": "Pairing",
       "illustration": 10,
-      "components": "0"
+      "components": "Leaderboard",
+      "responsive": "Poster"
     }
   },
   {
@@ -3055,7 +3121,7 @@
     "country": "International",
     "style": "Column",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3086,7 +3152,8 @@
       "navigation": "Alphabet",
       "interaction": "Breakdown",
       "illustration": 0,
-      "components": "6px"
+      "components": "Histogram",
+      "responsive": "Scoreboard"
     }
   },
   {
@@ -3099,7 +3166,7 @@
     "country": "International",
     "style": "Rail",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3130,7 +3197,8 @@
       "navigation": "Tabs",
       "interaction": "Quiz",
       "illustration": 1,
-      "components": "18px"
+      "components": "Carousel",
+      "responsive": "Chapter"
     }
   },
   {
@@ -3143,7 +3211,7 @@
     "country": "International",
     "style": "Billboard",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3174,7 +3242,8 @@
       "navigation": "Stepper",
       "interaction": "Allocation",
       "illustration": 2,
-      "components": "42px"
+      "components": "Search",
+      "responsive": "Journal"
     }
   },
   {
@@ -3187,7 +3256,7 @@
     "country": "International",
     "style": "Dossier",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3218,7 +3287,8 @@
       "navigation": "Select",
       "interaction": "Progress",
       "illustration": 3,
-      "components": "0 32px"
+      "components": "Ratio",
+      "responsive": "Compact banner"
     }
   },
   {
@@ -3231,7 +3301,7 @@
     "country": "International",
     "style": "Badge",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3262,7 +3332,8 @@
       "navigation": "Scrubber",
       "interaction": "Notebook",
       "illustration": 4,
-      "components": "20px 0"
+      "components": "Compare",
+      "responsive": "Tool first"
     }
   },
   {
@@ -3275,7 +3346,7 @@
     "country": "International",
     "style": "Console",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3306,7 +3377,8 @@
       "navigation": "Index",
       "interaction": "Proportion",
       "illustration": 5,
-      "components": "3px"
+      "components": "Folds",
+      "responsive": "Cover"
     }
   },
   {
@@ -3319,7 +3391,7 @@
     "country": "International",
     "style": "Folio",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3350,7 +3422,8 @@
       "navigation": "Shuffle",
       "interaction": "Shortlist",
       "illustration": 6,
-      "components": "10px 30px"
+      "components": "Abacus",
+      "responsive": "Index"
     }
   },
   {
@@ -3363,7 +3436,7 @@
     "country": "International",
     "style": "Poster",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3394,7 +3467,8 @@
       "navigation": "Cycle",
       "interaction": "Threshold",
       "illustration": 10,
-      "components": "18px"
+      "components": "Ratio",
+      "responsive": "Tool first"
     }
   },
   {
@@ -3407,7 +3481,7 @@
     "country": "International",
     "style": "Marquee",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3438,7 +3512,8 @@
       "navigation": "Legend",
       "interaction": "Pairing",
       "illustration": 0,
-      "components": "42px"
+      "components": "Compare",
+      "responsive": "Cover"
     }
   },
   {
@@ -3451,7 +3526,7 @@
     "country": "International",
     "style": "Ledger",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3482,7 +3557,8 @@
       "navigation": "Scale",
       "interaction": "Breakdown",
       "illustration": 1,
-      "components": "0 32px"
+      "components": "Folds",
+      "responsive": "Index"
     }
   },
   {
@@ -3495,7 +3571,7 @@
     "country": "International",
     "style": "Panorama",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3526,7 +3602,8 @@
       "navigation": "Alphabet",
       "interaction": "Quiz",
       "illustration": 2,
-      "components": "20px 0"
+      "components": "Abacus",
+      "responsive": "Summary"
     }
   },
   {
@@ -3539,7 +3616,7 @@
     "country": "International",
     "style": "Column",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3570,7 +3647,8 @@
       "navigation": "Tabs",
       "interaction": "Allocation",
       "illustration": 3,
-      "components": "3px"
+      "components": "Calendar",
+      "responsive": "Split toolbar"
     }
   },
   {
@@ -3583,7 +3661,7 @@
     "country": "International",
     "style": "Rail",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3614,7 +3692,8 @@
       "navigation": "Stepper",
       "interaction": "Progress",
       "illustration": 4,
-      "components": "10px 30px"
+      "components": "Timeline",
+      "responsive": "Reading order"
     }
   },
   {
@@ -3627,7 +3706,7 @@
     "country": "International",
     "style": "Billboard",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3658,7 +3737,8 @@
       "navigation": "Select",
       "interaction": "Notebook",
       "illustration": 5,
-      "components": "40px 5px"
+      "components": "Schedule",
+      "responsive": "Poster"
     }
   },
   {
@@ -3671,7 +3751,7 @@
     "country": "International",
     "style": "Dossier",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3702,7 +3782,8 @@
       "navigation": "Scrubber",
       "interaction": "Proportion",
       "illustration": 6,
-      "components": "15%"
+      "components": "Leaderboard",
+      "responsive": "Scoreboard"
     }
   },
   {
@@ -3715,7 +3796,7 @@
     "country": "International",
     "style": "Badge",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3746,7 +3827,8 @@
       "navigation": "Index",
       "interaction": "Shortlist",
       "illustration": 7,
-      "components": "12px"
+      "components": "Histogram",
+      "responsive": "Chapter"
     }
   },
   {
@@ -3759,7 +3841,7 @@
     "country": "International",
     "style": "Console",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3790,7 +3872,8 @@
       "navigation": "Shuffle",
       "interaction": "Share",
       "illustration": 8,
-      "components": "0"
+      "components": "Carousel",
+      "responsive": "Journal"
     }
   },
   {
@@ -3803,7 +3886,7 @@
     "country": "International",
     "style": "Folio",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3834,7 +3917,8 @@
       "navigation": "Extremes",
       "interaction": "Ranking",
       "illustration": 9,
-      "components": "6px"
+      "components": "Search",
+      "responsive": "Compact banner"
     }
   },
   {
@@ -3847,7 +3931,7 @@
     "country": "International",
     "style": "Poster",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3878,7 +3962,8 @@
       "navigation": "Legend",
       "interaction": "Breakdown",
       "illustration": 2,
-      "components": "10px 30px"
+      "components": "Leaderboard",
+      "responsive": "Chapter"
     }
   },
   {
@@ -3891,7 +3976,7 @@
     "country": "International",
     "style": "Marquee",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3922,7 +4007,8 @@
       "navigation": "Scale",
       "interaction": "Quiz",
       "illustration": 3,
-      "components": "40px 5px"
+      "components": "Histogram",
+      "responsive": "Journal"
     }
   },
   {
@@ -3935,7 +4021,7 @@
     "country": "International",
     "style": "Ledger",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -3966,7 +4052,8 @@
       "navigation": "Alphabet",
       "interaction": "Allocation",
       "illustration": 4,
-      "components": "15%"
+      "components": "Carousel",
+      "responsive": "Compact banner"
     }
   },
   {
@@ -3979,7 +4066,7 @@
     "country": "International",
     "style": "Panorama",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -4010,7 +4097,8 @@
       "navigation": "Tabs",
       "interaction": "Progress",
       "illustration": 5,
-      "components": "12px"
+      "components": "Search",
+      "responsive": "Tool first"
     }
   },
   {
@@ -4023,7 +4111,7 @@
     "country": "International",
     "style": "Column",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -4054,7 +4142,8 @@
       "navigation": "Stepper",
       "interaction": "Notebook",
       "illustration": 6,
-      "components": "0"
+      "components": "Ratio",
+      "responsive": "Cover"
     }
   },
   {
@@ -4067,7 +4156,7 @@
     "country": "International",
     "style": "Rail",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -4098,7 +4187,8 @@
       "navigation": "Select",
       "interaction": "Proportion",
       "illustration": 7,
-      "components": "6px"
+      "components": "Compare",
+      "responsive": "Index"
     }
   },
   {
@@ -4111,7 +4201,7 @@
     "country": "International",
     "style": "Billboard",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -4142,7 +4232,8 @@
       "navigation": "Scrubber",
       "interaction": "Shortlist",
       "illustration": 8,
-      "components": "18px"
+      "components": "Folds",
+      "responsive": "Summary"
     }
   },
   {
@@ -4155,7 +4246,7 @@
     "country": "International",
     "style": "Dossier",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -4186,7 +4277,8 @@
       "navigation": "Index",
       "interaction": "Share",
       "illustration": 9,
-      "components": "42px"
+      "components": "Abacus",
+      "responsive": "Split toolbar"
     }
   },
   {
@@ -4199,7 +4291,7 @@
     "country": "International",
     "style": "Badge",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -4230,7 +4322,8 @@
       "navigation": "Shuffle",
       "interaction": "Ranking",
       "illustration": 10,
-      "components": "0 32px"
+      "components": "Calendar",
+      "responsive": "Reading order"
     }
   },
   {
@@ -4243,7 +4336,7 @@
     "country": "International",
     "style": "Console",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -4274,7 +4367,8 @@
       "navigation": "Extremes",
       "interaction": "Threshold",
       "illustration": 0,
-      "components": "20px 0"
+      "components": "Timeline",
+      "responsive": "Poster"
     }
   },
   {
@@ -4287,7 +4381,7 @@
     "country": "International",
     "style": "Folio",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -4318,7 +4412,8 @@
       "navigation": "Cycle",
       "interaction": "Pairing",
       "illustration": 1,
-      "components": "3px"
+      "components": "Schedule",
+      "responsive": "Scoreboard"
     }
   },
   {
@@ -4331,7 +4426,7 @@
     "country": "International",
     "style": "Poster",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -4362,7 +4457,8 @@
       "navigation": "Scale",
       "interaction": "Allocation",
       "illustration": 5,
-      "components": "6px"
+      "components": "Abacus",
+      "responsive": "Reading order"
     }
   },
   {
@@ -4375,7 +4471,7 @@
     "country": "International",
     "style": "Marquee",
     "status": "candidate",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
@@ -4406,7 +4502,8 @@
       "navigation": "Alphabet",
       "interaction": "Progress",
       "illustration": 6,
-      "components": "18px"
+      "components": "Calendar",
+      "responsive": "Poster"
     }
   }
 ]

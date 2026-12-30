@@ -7,6 +7,7 @@ Sports Union · Rowing / Running / Swimming
 - navigation: Extremes
 - interaction: Allocation
 - illustration: 8
-- components: 12px
+- components: Leaderboard
+- responsive: Cover
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

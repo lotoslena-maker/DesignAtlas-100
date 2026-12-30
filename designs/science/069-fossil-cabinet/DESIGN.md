@@ -7,6 +7,7 @@ Fossil Cabinet · Shells / Bones / Leaves
 - navigation: Scale
 - interaction: Pairing
 - illustration: 10
-- components: 0
+- components: Leaderboard
+- responsive: Poster
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

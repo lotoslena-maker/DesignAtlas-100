@@ -7,6 +7,7 @@ Winter Lights · Candles / Lanterns / Garlands
 - navigation: Scrubber
 - interaction: Shortlist
 - illustration: 8
-- components: 18px
+- components: Folds
+- responsive: Summary
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

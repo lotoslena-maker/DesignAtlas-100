@@ -7,6 +7,7 @@ Model Cards · Text / Image / Audio
 - navigation: Alphabet
 - interaction: Breakdown
 - illustration: 0
-- components: 6px
+- components: Histogram
+- responsive: Scoreboard
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

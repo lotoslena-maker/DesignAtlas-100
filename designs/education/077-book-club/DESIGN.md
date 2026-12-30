@@ -7,6 +7,7 @@ Book Club · Fantasy / Mystery / Memoirs
 - navigation: Cycle
 - interaction: Threshold
 - illustration: 10
-- components: 18px
+- components: Ratio
+- responsive: Tool first
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

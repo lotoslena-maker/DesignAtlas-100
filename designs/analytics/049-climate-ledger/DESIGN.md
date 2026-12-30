@@ -7,6 +7,7 @@ Climate Ledger · Rain / Snow / Fog
 - navigation: Scale
 - interaction: Ranking
 - illustration: 6
-- components: 42px
+- components: Schedule
+- responsive: Summary
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

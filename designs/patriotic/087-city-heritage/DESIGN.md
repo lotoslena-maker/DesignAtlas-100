@@ -7,6 +7,7 @@ City Heritage · Squares / Streets / Bridges
 - navigation: Extremes
 - interaction: Ranking
 - illustration: 9
-- components: 6px
+- components: Search
+- responsive: Compact banner
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

@@ -7,6 +7,7 @@ Pottery House · Bowls / Jugs / Tiles
 - navigation: Select
 - interaction: Notebook
 - illustration: 5
-- components: 40px 5px
+- components: Schedule
+- responsive: Poster
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

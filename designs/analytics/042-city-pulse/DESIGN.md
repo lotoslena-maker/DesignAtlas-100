@@ -7,6 +7,7 @@ City Pulse · Trams / Buses / Metro
 - navigation: Stepper
 - interaction: Pairing
 - illustration: 7
-- components: 18px
+- components: Abacus
+- responsive: Compact banner
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

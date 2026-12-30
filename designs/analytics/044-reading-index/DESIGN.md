@@ -7,6 +7,7 @@ Reading Index · Fiction / Science / Comics
 - navigation: Index
 - interaction: Progress
 - illustration: 1
-- components: 15%
+- components: Compare
+- responsive: Journal
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

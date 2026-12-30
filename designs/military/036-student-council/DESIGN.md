@@ -7,6 +7,7 @@ Student Council · Grants / Elections / Meetings
 - navigation: Extremes
 - interaction: Notebook
 - illustration: 1
-- components: 10px 30px
+- components: Histogram
+- responsive: Split toolbar
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

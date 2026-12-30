@@ -8,7 +8,7 @@
   "country": "International",
   "style": "Dossier",
   "status": "candidate",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": "DesignAtlas 100",
   "license": "Original, owner approval pending",
   "description": {
@@ -39,6 +39,7 @@
     "navigation": "Alphabet",
     "interaction": "Ranking",
     "illustration": 5,
-    "components": "0"
+    "components": "Compare",
+    "responsive": "Chapter"
   }
 }

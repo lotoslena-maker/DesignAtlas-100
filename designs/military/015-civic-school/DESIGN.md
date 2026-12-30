@@ -7,6 +7,7 @@ Civic School · Law / Debate / Media
 - navigation: Shuffle
 - interaction: Quiz
 - illustration: 7
-- components: 15%
+- components: Schedule
+- responsive: Tool first
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

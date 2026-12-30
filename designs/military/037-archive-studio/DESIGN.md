@@ -7,6 +7,7 @@ Archive Studio · Scanning / Indexing / Storage
 - navigation: Cycle
 - interaction: Proportion
 - illustration: 2
-- components: 40px 5px
+- components: Carousel
+- responsive: Reading order
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

@@ -10,7 +10,7 @@ def read(name):
     return (HERE/name).read_text(encoding="utf8")
 
 def rows(name):
-    return [line.split('|', 1 if name=='actions' else -1) for line in read(name+'.txt').splitlines()]
+    return [line.split('|', 1 if name in ('actions','panels') else -1) for line in read(name+'.txt').splitlines()]
 
 def dump(value):
     return json.dumps(value, ensure_ascii=False, indent=2)
@@ -43,6 +43,12 @@ def create(record):
         (dest/name).write_text(data.strip()+'\n',encoding='utf8')
     a,b=divmod(num,11)
     layout,nav,task,art,font,edge,color=[(b+a*k)%11 for k in range(7)]
+    panel,body=rows('panels')[(b+a*7)%11]
+    if num==4:
+        panel,body=rows('panels')[0]
+    if num==48:
+        panel,body=rows('panels')[1]
+    mobile,order,rules=rows('mobile')[(b+a*8)%11]
     style,grid,extra=rows('layouts')[layout]
     control,navjs=rows('nav')[nav]
     feature,action=rows('actions')[task]
@@ -56,6 +62,8 @@ def create(record):
     css=':root{'+''.join(f'--{k}:{v};' for k,v in tokens.items())+'}\n'+read('base.css')
     css+=f'h1{{font-family:{family};{fontcss}}}\n@media(min-width:960px){{main{{grid-template-areas:{grid}}}{extra}}}\n'
     css+='@media(max-width:959px){main{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "n" "f" "a" "s"}header strong{width:100%}}'
+    css=css.replace('"t" "n" "f" "a" "s"', ' '.join('"'+x+'"' for x in order.split()))
+    css+='\n'+read('modules.css')+'\n@media(max-width:959px){'+rules+'}'
     write('style.css',css)
     pairs=topics.split()
     labels=list(zip(pairs[1::2],pairs[::2]))
@@ -63,6 +71,7 @@ def create(record):
     points=[16+(num*17+k*29)%80 for k in range(3)]
     js='"use strict";\n'+''.join(f'const {k}={dump(v)};\n' for k,v in dict(title=[uk,en],labels=labels,points=points,unit=units).items())
     js+='function navigation(nav){\n function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}\n'+navjs+'\n}\n'
+    js+='function paintPanel(area,days,total){\n'+body+'\n}\n'
     write('script.js',js+read('runtime.js').replace('// ACTION',action))
     svg=artwork(art)
     write('index.html',f'''<!doctype html>
@@ -71,7 +80,7 @@ def create(record):
 <title>{uk}</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script></head>
 <body><header><strong>{ident} / {en.upper()}</strong><button id="language">EN</button><button id="theme">Темна</button></header>
 <main><h1 id="title">{uk}</h1><nav id="nav"></nav>
-<figure><div id="art">{svg}</div></figure>
+<figure><div id="art">{svg}</div><div id="panel" class="{panel}"></div></figure>
 <article aria-live="polite"><h2 id="subject"></h2><div id="score"></div><div id="meter"></div></article>
 <section><div id="task"></div><output id="result"></output></section></main>
 <footer id="note"></footer></body></html>''')
@@ -81,11 +90,11 @@ def create(record):
 <text x="36" y="232" font-size="40">{en}</text>
 <text x="36" y="398" font-size="22">{control} · {feature}</text></g>
 <g transform="translate(454 55)" color="#{accent}">{svg.replace('<svg ','<svg width="330" height="330" ')}</g></svg>''')
-    traits=dict(composition=style,typography=family+' '+fontcss,navigation=control,interaction=feature,illustration=art,components=corners)
+    traits=dict(composition=style,typography=family+' '+fontcss,navigation=control,interaction=feature,illustration=art,components=panel,responsive=mobile)
     desc=dict(uk=uk+' · '+' / '.join(x[0] for x in labels),en=en+' · '+' / '.join(x[1] for x in labels))
-    meta=dict(id=ident,slug=slug,name=en,nameUk=uk,category=cat,subcategory='',country='International',style=style,status='candidate',version='0.1.0',author='DesignAtlas 100',license='Original, owner approval pending',description=desc,languages=['uk','en'],features=[feature,control,'theme-toggle','language-toggle'],entry=str(folder/'index.html'),preview=str(folder/'preview.svg'),passport=str(folder/'DESIGN.md'),palette=palette,uniqueness=traits)
+    meta=dict(id=ident,slug=slug,name=en,nameUk=uk,category=cat,subcategory='',country='International',style=style,status='candidate',version='0.2.0',author='DesignAtlas 100',license='Original, owner approval pending',description=desc,languages=['uk','en'],features=[feature,control,'theme-toggle','language-toggle'],entry=str(folder/'index.html'),preview=str(folder/'preview.svg'),passport=str(folder/'DESIGN.md'),palette=palette,uniqueness=traits)
     write('metadata.json',dump(meta))
-    write('DESIGN.md',f'# {ident} · {uk} / {en}\n\n'+desc['en']+'\n\n'+'\n'.join(f'- {k}: {v}' for k,v in traits.items())+'\n\nShared collection runtime and mobile stack. Independent review pending.')
+    write('DESIGN.md',f'# {ident} · {uk} / {en}\n\n'+desc['en']+'\n\n'+'\n'.join(f'- {k}: {v}' for k,v in traits.items())+'\n\nShared collection runtime. Independent review pending.')
     write('AI_PROMPT.md',f'Explore {en} with {style} composition, {control} navigation and a {feature} tool. Use original artwork and fictional data.')
     write('SOURCES.md',f'{ident} · DesignAtlas original procedural SVG and code from scripts/collection. Fictional {units[1].strip()} counts. No external assets. Rights pending owner confirmation.')
     write('README.md',f'# {en}\n\nServe index.html over local HTTP. Try {control} and {feature} in both languages. State resets on reload.')

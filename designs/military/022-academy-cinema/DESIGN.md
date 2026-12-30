@@ -7,6 +7,7 @@ Academy Cinema · Shorts / Classics / Animation
 - navigation: Select
 - interaction: Pairing
 - illustration: 6
-- components: 12px
+- components: Carousel
+- responsive: Split toolbar
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

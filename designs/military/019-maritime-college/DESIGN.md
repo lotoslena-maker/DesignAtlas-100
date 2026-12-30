@@ -7,6 +7,7 @@ Maritime College · Ecology / Physics / Astronomy
 - navigation: Scale
 - interaction: Proportion
 - illustration: 0
-- components: 18px
+- components: Search
+- responsive: Split toolbar
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

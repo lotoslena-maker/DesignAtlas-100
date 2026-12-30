@@ -7,6 +7,7 @@ Robot Studio · Sensors / Motors / Frames
 - navigation: Cycle
 - interaction: Ranking
 - illustration: 8
-- components: 15%
+- components: Timeline
+- responsive: Split toolbar
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

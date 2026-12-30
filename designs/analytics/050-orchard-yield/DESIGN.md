@@ -7,6 +7,7 @@ Orchard Yield · Apples / Pears / Plums
 - navigation: Alphabet
 - interaction: Threshold
 - illustration: 7
-- components: 0 32px
+- components: Leaderboard
+- responsive: Split toolbar
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

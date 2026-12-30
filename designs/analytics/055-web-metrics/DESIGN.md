@@ -7,6 +7,7 @@ Web Metrics · Clicks / Views / Saves
 - navigation: Shuffle
 - interaction: Proportion
 - illustration: 4
-- components: 42px
+- components: Histogram
+- responsive: Poster
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

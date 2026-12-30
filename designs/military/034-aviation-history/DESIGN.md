@@ -7,6 +7,7 @@ Aviation History · Balloons / Gliders / Airships
 - navigation: Index
 - interaction: Allocation
 - illustration: 10
-- components: 20px 0
+- components: Schedule
+- responsive: Index
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

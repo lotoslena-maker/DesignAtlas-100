@@ -7,6 +7,7 @@ Stellar Survey · Giants / Dwarfs / Pulsars
 - navigation: Alphabet
 - interaction: Pairing
 - illustration: 9
-- components: 40px 5px
+- components: Folds
+- responsive: Tool first
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

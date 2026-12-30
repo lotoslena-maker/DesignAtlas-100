@@ -7,6 +7,7 @@ Academy Radio · News / Music / Talks
 - navigation: Stepper
 - interaction: Threshold
 - illustration: 5
-- components: 15%
+- components: Histogram
+- responsive: Summary
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

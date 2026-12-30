@@ -7,6 +7,7 @@ Wedding Day · Ceremony / Dinner / Dancing
 - navigation: Tabs
 - interaction: Progress
 - illustration: 5
-- components: 12px
+- components: Search
+- responsive: Tool first
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

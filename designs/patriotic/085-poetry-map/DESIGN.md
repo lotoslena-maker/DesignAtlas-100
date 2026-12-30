@@ -7,6 +7,7 @@ Poetry Map · Lviv / Kharkiv / Odesa
 - navigation: Index
 - interaction: Shortlist
 - illustration: 7
-- components: 12px
+- components: Histogram
+- responsive: Chapter
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

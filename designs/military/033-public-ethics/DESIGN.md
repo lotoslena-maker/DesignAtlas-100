@@ -7,6 +7,7 @@ Public Ethics · Integrity / Trust / Respect
 - navigation: Scrubber
 - interaction: Quiz
 - illustration: 9
-- components: 0 32px
+- components: Timeline
+- responsive: Cover
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

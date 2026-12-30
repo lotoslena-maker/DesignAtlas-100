@@ -7,6 +7,7 @@ Naval Museum · Sails / Compasses / Models
 - navigation: Shuffle
 - interaction: Breakdown
 - illustration: 5
-- components: 20px 0
+- components: Ratio
+- responsive: Split toolbar
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

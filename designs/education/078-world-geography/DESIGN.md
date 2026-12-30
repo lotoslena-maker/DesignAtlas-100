@@ -7,6 +7,7 @@ World Geography · Asia / Africa / Europe
 - navigation: Legend
 - interaction: Pairing
 - illustration: 0
-- components: 42px
+- components: Compare
+- responsive: Cover
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

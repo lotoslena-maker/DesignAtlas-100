@@ -7,6 +7,7 @@ Honour Roll · Teachers / Graduates / Curators
 - navigation: Cycle
 - interaction: Allocation
 - illustration: 7
-- components: 10px 30px
+- components: Folds
+- responsive: Poster
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

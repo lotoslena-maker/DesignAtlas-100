@@ -7,6 +7,7 @@ Neural Atlas · Vision / Speech / Memory
 - navigation: Cycle
 - interaction: Share
 - illustration: 6
-- components: 20px 0
+- components: Search
+- responsive: Chapter
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

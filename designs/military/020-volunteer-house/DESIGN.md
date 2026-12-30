@@ -7,6 +7,7 @@ Volunteer House · Books / Events / Translation
 - navigation: Alphabet
 - interaction: Shortlist
 - illustration: 1
-- components: 42px
+- components: Ratio
+- responsive: Reading order
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

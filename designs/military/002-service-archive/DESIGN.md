@@ -7,6 +7,7 @@ Service Archive · Letters / Maps / Diaries
 - navigation: Select
 - interaction: Ranking
 - illustration: 2
-- components: 18px
+- components: Histogram
+- responsive: Cover
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

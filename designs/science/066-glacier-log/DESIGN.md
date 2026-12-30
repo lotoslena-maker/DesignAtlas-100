@@ -7,6 +7,7 @@ Glacier Log · Ice / Water / Rock
 - navigation: Extremes
 - interaction: Share
 - illustration: 7
-- components: 40px 5px
+- components: Calendar
+- responsive: Summary
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

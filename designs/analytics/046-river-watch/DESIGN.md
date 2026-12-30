@@ -7,6 +7,7 @@ River Watch · Depth / Flow / Purity
 - navigation: Extremes
 - interaction: Proportion
 - illustration: 3
-- components: 0
+- components: Abacus
+- responsive: Tool first
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

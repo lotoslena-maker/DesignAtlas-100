@@ -7,6 +7,7 @@ Maths Path · Algebra / Geometry / Statistics
 - navigation: Stepper
 - interaction: Allocation
 - illustration: 2
-- components: 42px
+- components: Search
+- responsive: Journal
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

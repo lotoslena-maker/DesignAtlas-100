@@ -7,6 +7,7 @@ Sound Lab · Pitch / Rhythm / Timbre
 - navigation: Scrubber
 - interaction: Progress
 - illustration: 2
-- components: 6px
+- components: Schedule
+- responsive: Split toolbar
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

@@ -7,6 +7,7 @@ Carpathian Tales · Mountains / Rivers / Forests
 - navigation: Shuffle
 - interaction: Share
 - illustration: 8
-- components: 0
+- components: Carousel
+- responsive: Journal
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

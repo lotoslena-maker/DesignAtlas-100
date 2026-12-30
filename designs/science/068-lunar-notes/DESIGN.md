@@ -7,6 +7,7 @@ Lunar Notes · Craters / Plains / Peaks
 - navigation: Legend
 - interaction: Threshold
 - illustration: 9
-- components: 12px
+- components: Schedule
+- responsive: Reading order
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

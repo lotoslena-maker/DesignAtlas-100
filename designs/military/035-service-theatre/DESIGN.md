@@ -7,6 +7,7 @@ Service Theatre · Drama / Comedy / Mime
 - navigation: Shuffle
 - interaction: Progress
 - illustration: 0
-- components: 3px
+- components: Leaderboard
+- responsive: Summary
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

@@ -7,6 +7,7 @@ Craft Route · Weaving / Carving / Embroidery
 - navigation: Legend
 - interaction: Breakdown
 - illustration: 2
-- components: 10px 30px
+- components: Leaderboard
+- responsive: Chapter
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

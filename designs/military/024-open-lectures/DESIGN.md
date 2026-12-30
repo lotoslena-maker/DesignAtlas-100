@@ -7,6 +7,7 @@ Open Lectures · Culture / Philosophy / Society
 - navigation: Index
 - interaction: Quiz
 - illustration: 8
-- components: 6px
+- components: Ratio
+- responsive: Poster
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

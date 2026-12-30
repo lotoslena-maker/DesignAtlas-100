@@ -7,6 +7,7 @@ Harvest Feast · Wheat / Rye / Barley
 - navigation: Scale
 - interaction: Quiz
 - illustration: 3
-- components: 40px 5px
+- components: Histogram
+- responsive: Journal
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

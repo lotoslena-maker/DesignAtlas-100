@@ -28,7 +28,10 @@ const unit=[
 ];
 function navigation(nav){
  function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-names().forEach((x,k)=>add('0'+(k+1)+' / '+x,k))
+const index=element('input');index.type='number';index.min=1;index.max=3;index.value=1;const label=element('label',local('Розділ 1–3 ','Section 1–3 '));label.append(index);const go=()=>{if(index.value && index.reportValidity())choose(+index.value-1)};index.onkeydown=e=>{if(e.key==='Enter')go()};nav.append(button(local('Далі →','Next →'),()=>choose(current+1)),label,button(local('Перейти','Go'),go))
+}
+function paintPanel(area,days,total){
+const share=Math.round(100*points[current]/total);const ring=element('strong',share+'%');ring.style.setProperty('--share',share+'%');area.append(ring,element('span',local('від усього обсягу','of the total')));
 }
 const byId = id => document.getElementById(id);
 const root = document.documentElement;
@@ -38,6 +41,16 @@ const values = [1,1,1];
 const local = (uk,en) => lang ? en : uk;
 const item = i => labels[i][lang];
 const names = () => [0,1,2].map(item);
+function amount(n){
+  const forms={
+    ' подій':['подія','події','event'], ' балів':['бал','бали','pt'],
+    ' зразків':['зразок','зразки','sample'], ' занять':['заняття','заняття','class'],
+    ' робіт':['робота','роботи','work'], ' фото':['фото','фото','photo']
+  }[unit[0]];
+  const rule=new Intl.PluralRules(root.lang).select(n);
+  if(lang)return n+(rule==='one'?' '+forms[2]:unit[1]);
+  return n+(rule==='one'?' '+forms[0]:rule==='few'?' '+forms[1]:unit[0]);
+}
 function theme(value){
   root.dataset.theme = value === 'dark' ? 'dark' : 'light';
   byId('theme').textContent = root.dataset.theme === 'dark' ? local('Світла','Light') : local('Темна','Dark');
@@ -58,15 +71,27 @@ function button(label,fn,pressed){
   if(pressed!==undefined)b.setAttribute('aria-pressed',pressed);
   return b;
 }
+function element(tag,text){
+  const node=document.createElement(tag);
+  if(text!==undefined)node.textContent=text;
+  return node;
+}
 function choose(i){
   current=(i+3)%3;
   byId('subject').textContent=item(current);
-  byId('score').textContent=points[current]+unit[lang];
+  byId('score').textContent=amount(points[current]);
   byId('art').style.transform='rotate('+current*120+'deg)';
   byId('meter').style.width=points[current]+'%';
   document.querySelectorAll('[data-index]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.index===current));
   const control=byId('selector');
   if(control)control.value=current;
+  const jump=document.querySelector('#nav input[type=number]');
+  if(jump)jump.value=current+1;
+  const area=byId('panel');
+  const active=area.contains(document.activeElement);
+  area.replaceChildren();
+  paintPanel(area,local(['Пн','Ср','Пт'],['Mon','Wed','Fri']),points.reduce((a,b)=>a+b));
+  if(active)(area.querySelector('button[aria-pressed=true]') || area.querySelector('button,input'))?.focus({preventScroll:true});
   action();
 }
 function render(){
@@ -82,11 +107,11 @@ function render(){
 }
 function action(){
   const box=byId('task'), out=byId('result');
-  const focus=box.contains(document.activeElement);
+  const focus=[...box.querySelectorAll('button,input,summary')].indexOf(document.activeElement);
   box.replaceChildren();
   out.textContent='';
   const i=current, n=points[i];
   box.append(local('Де найбільше?','Which has the most?'));names().forEach((x,k)=>box.append(button(x,()=>out.textContent=(points[k]===Math.max(...points)?local('Так! ','Correct! '):local('Ще раз · ','Retry · '))+x+' '+points[k])));
-  if(focus)box.querySelector('button,input,summary')?.focus({preventScroll:true});
+  if(focus>=0)box.querySelectorAll('button,input,summary')[focus]?.focus({preventScroll:true});
 }
 render();

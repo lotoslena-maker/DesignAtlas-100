@@ -7,6 +7,7 @@ Veterans Art · Prints / Ceramics / Photos
 - navigation: Shuffle
 - interaction: Allocation
 - illustration: 9
-- components: 18px
+- components: Compare
+- responsive: Scoreboard
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

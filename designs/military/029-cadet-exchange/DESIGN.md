@@ -7,6 +7,7 @@ Cadet Exchange · Travel / Tuition / Housing
 - navigation: Scale
 - interaction: Shortlist
 - illustration: 2
-- components: 3px
+- components: Timeline
+- responsive: Tool first
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

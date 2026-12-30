@@ -7,6 +7,7 @@ Uniform Gallery · Wool / Linen / Silk
 - navigation: Alphabet
 - interaction: Proportion
 - illustration: 10
-- components: 12px
+- components: Timeline
+- responsive: Journal
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

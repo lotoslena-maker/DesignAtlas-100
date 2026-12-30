@@ -8,7 +8,7 @@
   "country": "International",
   "style": "Console",
   "status": "candidate",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": "DesignAtlas 100",
   "license": "Original, owner approval pending",
   "description": {
@@ -39,6 +39,7 @@
     "navigation": "Select",
     "interaction": "Quiz",
     "illustration": 10,
-    "components": "10px 30px"
+    "components": "Search",
+    "responsive": "Scoreboard"
   }
 }

@@ -7,6 +7,7 @@ New Year · Wishes / Plans / Dreams
 - navigation: Alphabet
 - interaction: Progress
 - illustration: 6
-- components: 18px
+- components: Calendar
+- responsive: Poster
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

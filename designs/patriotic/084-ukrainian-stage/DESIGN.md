@@ -7,6 +7,7 @@ Ukrainian Stage · Dance / Song / Theatre
 - navigation: Scrubber
 - interaction: Proportion
 - illustration: 6
-- components: 15%
+- components: Leaderboard
+- responsive: Scoreboard
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

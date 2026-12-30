@@ -7,6 +7,7 @@ Baby Journal · Steps / Words / Smiles
 - navigation: Extremes
 - interaction: Threshold
 - illustration: 0
-- components: 20px 0
+- components: Timeline
+- responsive: Poster
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

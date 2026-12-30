@@ -7,6 +7,7 @@ Waste Audit · Glass / Plastic / Metal
 - navigation: Stepper
 - interaction: Breakdown
 - illustration: 9
-- components: 3px
+- components: Carousel
+- responsive: Poster
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

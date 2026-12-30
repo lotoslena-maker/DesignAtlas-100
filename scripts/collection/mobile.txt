@@ -1,0 +1,11 @@
+Compact banner|t f n a s|#art{opacity:.08}figure{min-height:0}
+Tool first|t n s a f|#task{padding:1rem;border:1px solid}output{min-height:0}
+Cover|f t n a s|header{margin-bottom:0}figure{border-radius:0 0 2rem 2rem}
+Index|t n f a s|nav{display:grid;grid-template-columns:minmax(0,1fr)}nav button{text-align:left}
+Summary|t a n s f|article{background:var(--ink);color:var(--paper);padding:1rem}#meter{background:currentColor}
+Split toolbar|t n a f s|nav{justify-content:space-between;border-block-end:1px solid;padding-bottom:1rem}
+Reading order|t n a s f|main{gap:1rem}h1{font-family:Georgia,serif}figure{border:6px double var(--paper)}
+Poster|t f n s a|h1{text-align:center;font-size:clamp(2rem,10vw,4.8rem)}nav{justify-content:center}
+Scoreboard|t a n f s|article{text-align:center}#meter{margin:auto}#score{font-size:2.8rem}
+Chapter|t n f s a|section{background:var(--paper);border-inline-start:4px solid;padding-inline-start:1rem}
+Journal|t n a s f|main{gap:1.8rem}article{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center}

@@ -7,6 +7,7 @@ Orbit Lab · Mars / Earth / Venus
 - navigation: Extremes
 - interaction: Shortlist
 - illustration: 5
-- components: 0 32px
+- components: Carousel
+- responsive: Scoreboard
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

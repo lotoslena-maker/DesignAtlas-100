@@ -7,6 +7,7 @@ Veterans Forum · Mentoring / Careers / Sports
 - navigation: Scrubber
 - interaction: Threshold
 - illustration: 3
-- components: 42px
+- components: Carousel
+- responsive: Index
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

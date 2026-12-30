@@ -7,6 +7,7 @@ Budget Lens · Education / Health / Roads
 - navigation: Legend
 - interaction: Share
 - illustration: 5
-- components: 18px
+- components: Leaderboard
+- responsive: Index
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

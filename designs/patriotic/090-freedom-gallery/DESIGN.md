@@ -7,6 +7,7 @@ Freedom Gallery · Posters / Murals / Portraits
 - navigation: Alphabet
 - interaction: Allocation
 - illustration: 4
-- components: 15%
+- components: Carousel
+- responsive: Compact banner
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

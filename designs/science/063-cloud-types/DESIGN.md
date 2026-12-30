@@ -7,6 +7,7 @@ Cloud Types · Cirrus / Cumulus / Stratus
 - navigation: Select
 - interaction: Allocation
 - illustration: 1
-- components: 0
+- components: Timeline
+- responsive: Summary
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

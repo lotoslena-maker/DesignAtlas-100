@@ -8,7 +8,7 @@
   "country": "International",
   "style": "Poster",
   "status": "candidate",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": "DesignAtlas 100",
   "license": "Original, owner approval pending",
   "description": {
@@ -39,6 +39,7 @@
     "navigation": "Extremes",
     "interaction": "Share",
     "illustration": 7,
-    "components": "40px 5px"
+    "components": "Calendar",
+    "responsive": "Summary"
   }
 }

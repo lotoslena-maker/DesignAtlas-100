@@ -7,6 +7,7 @@ Campus Access · Ramps / Lifts / Signs
 - navigation: Scale
 - interaction: Share
 - illustration: 4
-- components: 12px
+- components: Ratio
+- responsive: Scoreboard
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

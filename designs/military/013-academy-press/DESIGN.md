@@ -7,6 +7,7 @@ Academy Press · Campus / Research / Opinion
 - navigation: Scrubber
 - interaction: Pairing
 - illustration: 5
-- components: 10px 30px
+- components: Calendar
+- responsive: Journal
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

@@ -7,6 +7,7 @@ AI Bench · Accuracy / Speed / Cost
 - navigation: Stepper
 - interaction: Quiz
 - illustration: 0
-- components: 12px
+- components: Calendar
+- responsive: Index
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

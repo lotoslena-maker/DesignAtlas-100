@@ -7,6 +7,7 @@ Heritage Trust · Archives / Buildings / Exhibitions
 - navigation: Tabs
 - interaction: Ranking
 - illustration: 4
-- components: 40px 5px
+- components: Leaderboard
+- responsive: Index
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

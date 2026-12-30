@@ -7,6 +7,7 @@ Music Class · Piano / Violin / Guitar
 - navigation: Index
 - interaction: Proportion
 - illustration: 5
-- components: 3px
+- components: Folds
+- responsive: Cover
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

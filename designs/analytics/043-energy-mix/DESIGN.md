@@ -7,6 +7,7 @@ Energy Mix · Wind / Solar / Hydro
 - navigation: Select
 - interaction: Breakdown
 - illustration: 8
-- components: 42px
+- components: Calendar
+- responsive: Tool first
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

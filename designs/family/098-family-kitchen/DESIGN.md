@@ -7,6 +7,7 @@ Family Kitchen · Soup / Salad / Pie
 - navigation: Cycle
 - interaction: Pairing
 - illustration: 1
-- components: 3px
+- components: Schedule
+- responsive: Scoreboard
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

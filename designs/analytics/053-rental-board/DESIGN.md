@@ -7,6 +7,7 @@ Rental Board · Studios / Flats / Houses
 - navigation: Select
 - interaction: Quiz
 - illustration: 10
-- components: 10px 30px
+- components: Search
+- responsive: Scoreboard
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

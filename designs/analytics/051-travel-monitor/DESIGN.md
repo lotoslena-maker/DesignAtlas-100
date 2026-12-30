@@ -7,6 +7,7 @@ Travel Monitor · Rail / Air / Sea
 - navigation: Tabs
 - interaction: Pairing
 - illustration: 8
-- components: 20px 0
+- components: Histogram
+- responsive: Reading order
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

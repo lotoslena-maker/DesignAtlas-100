@@ -7,6 +7,7 @@ Code Camp · Markup / Styles / Scripts
 - navigation: Shuffle
 - interaction: Shortlist
 - illustration: 6
-- components: 10px 30px
+- components: Abacus
+- responsive: Index
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

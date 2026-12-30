@@ -7,6 +7,7 @@ Dnipro Journey · Kyiv / Kaniv / Cherkasy
 - navigation: Stepper
 - interaction: Progress
 - illustration: 4
-- components: 10px 30px
+- components: Timeline
+- responsive: Reading order
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.

@@ -7,6 +7,7 @@ Study Planner · Review / Practice / Exam
 - navigation: Scrubber
 - interaction: Notebook
 - illustration: 4
-- components: 20px 0
+- components: Compare
+- responsive: Tool first
 
-Shared collection runtime and mobile stack. Independent review pending.
+Shared collection runtime. Independent review pending.
