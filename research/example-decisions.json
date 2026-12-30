@@ -1,0 +1,7 @@
+{
+  "end": "2025-05-30",
+  "items": {
+    "example-1": {"action":"prototype","reviewer":"Test fixture","reason":"Explore keyboard reordering."},
+    "example-2": {"action":"hold","reviewer":"Test fixture","reason":"Check overlap with dashboard concepts."}
+  }
+}
