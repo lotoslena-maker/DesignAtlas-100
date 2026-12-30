@@ -1,3 +1,3 @@
 # Uniform Gallery
 
-Serve index.html over local HTTP. Try Alphabet and Fabric sample in both languages. State resets on reload.
+Change the fabric of an imagined ceremonial coat and magnify its lapel and cuff. Serve via local HTTP. State resets on reload.

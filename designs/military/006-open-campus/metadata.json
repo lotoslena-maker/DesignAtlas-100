@@ -6,41 +6,41 @@
   "category": "military",
   "subcategory": "",
   "country": "International",
-  "style": "Billboard",
+  "style": "Park wayfinding",
   "status": "candidate",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": "DesignAtlas 100",
   "license": "Original, owner approval pending",
   "description": {
-    "uk": "Відкритий кампус · Бібліотека / Актова-зала / Сад",
-    "en": "Open Campus · Library / Hall / Garden"
+    "uk": "Пройдіть віртуальну екскурсію трьома локаціями вигаданого кампусу.",
+    "en": "Tour three stops on an illustrated fictional campus map."
   },
   "languages": [
     "uk",
     "en"
   ],
   "features": [
-    "Visit time",
-    "Itinerary",
-    "theme-toggle",
-    "language-toggle"
+    "map-pins",
+    "cyclic-tour",
+    "language-toggle",
+    "theme-toggle"
   ],
   "entry": "designs/military/006-open-campus/index.html",
   "preview": "designs/military/006-open-campus/screen.png",
   "passport": "designs/military/006-open-campus/DESIGN.md",
   "palette": [
-    "#f2edfc",
-    "#181921",
-    "#5f2186"
+    "#fffdf2",
+    "#103e32",
+    "#ffe06b"
   ],
   "uniqueness": {
-    "composition": "Billboard",
-    "typography": "Georgia letter-spacing:.02em",
-    "navigation": "Itinerary",
-    "interaction": "Visit time",
-    "illustration": 6,
-    "components": "Compare",
-    "responsive": "Field notebook",
-    "style": "Cut paper"
+    "composition": "Panoramic park map and pocket guide",
+    "typography": "Soft rounded sans with bold wayfinding numerals",
+    "navigation": "Map markers and cyclic next stop",
+    "interaction": "Visit locations by spatial position and track exploration",
+    "components": "Axonometric buildings, numbered pins, progress log",
+    "responsive": "Map first above pocket guide",
+    "style": "Painted park signage",
+    "architecture": "Spatial selection to individual stop notes"
   }
 }

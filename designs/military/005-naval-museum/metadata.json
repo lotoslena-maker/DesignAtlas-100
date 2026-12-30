@@ -6,41 +6,41 @@
   "category": "military",
   "subcategory": "",
   "country": "International",
-  "style": "Rail",
+  "style": "Maritime engraving",
   "status": "candidate",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": "DesignAtlas 100",
   "license": "Original, owner approval pending",
   "description": {
-    "uk": "Морський музей · Вітрила / Компаси / Макети",
-    "en": "Naval Museum · Sails / Compasses / Models"
+    "uk": "Огляньте три морські експонати та відкрийте пояснення куратора.",
+    "en": "Cycle through three fictional maritime artefacts and expand the curator’s note. Moving to the next object closes the note."
   },
   "languages": [
     "uk",
     "en"
   ],
   "features": [
-    "Breakdown",
-    "Shuffle",
-    "theme-toggle",
-    "language-toggle"
+    "object-carousel",
+    "curator-notes",
+    "language-toggle",
+    "theme-toggle"
   ],
   "entry": "designs/military/005-naval-museum/index.html",
   "preview": "designs/military/005-naval-museum/screen.png",
   "passport": "designs/military/005-naval-museum/DESIGN.md",
   "palette": [
-    "#faf4eb",
-    "#181921",
-    "#684221"
+    "#f3e9d7",
+    "#163b44",
+    "#803a1c"
   ],
   "uniqueness": {
-    "composition": "Rail",
-    "typography": "Arial font-weight:400",
-    "navigation": "Shuffle",
-    "interaction": "Breakdown",
-    "illustration": 5,
-    "components": "Ratio",
-    "responsive": "Split toolbar",
-    "style": "Instrument"
+    "composition": "Framed exhibit beside museum label",
+    "typography": "Classical serif captions and spaced plate numbers",
+    "navigation": "Wrapped previous and next navigation",
+    "components": "Three original vector plates and expandable commentary",
+    "interaction": "Browse artefacts with contextual close-on-change notes",
+    "style": "Brass outlines on blue drafting grid",
+    "architecture": "Object, visual description and material interpretation",
+    "responsive": "Framed plate stacked above wall label"
   }
 }

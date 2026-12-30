@@ -6,41 +6,41 @@
   "category": "military",
   "subcategory": "",
   "country": "International",
-  "style": "Dossier",
+  "style": "Community portrait archive",
   "status": "candidate",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": "DesignAtlas 100",
   "license": "Original, owner approval pending",
   "description": {
-    "uk": "Книга пошани · Викладачі / Випускники / Куратори",
-    "en": "Honour Roll · Teachers / Graduates / Curators"
+    "uk": "Три вигадані історії про служіння громаді й уривки особистих листів.",
+    "en": "Three fictional accounts of community service with excerpts from personal letters."
   },
   "languages": [
     "uk",
     "en"
   ],
   "features": [
-    "Allocation",
-    "Cycle",
-    "theme-toggle",
-    "language-toggle"
+    "portrait-wall",
+    "letter-reveal",
+    "language-toggle",
+    "theme-toggle"
   ],
   "entry": "designs/military/007-honour-roll/index.html",
   "preview": "designs/military/007-honour-roll/screen.png",
   "passport": "designs/military/007-honour-roll/DESIGN.md",
   "palette": [
-    "#f6ffcd",
-    "#181921",
-    "#364908"
+    "#332923",
+    "#fff1d3",
+    "#edc68b"
   ],
   "uniqueness": {
-    "composition": "Dossier",
-    "typography": "monospace text-transform:uppercase",
-    "navigation": "Cycle",
-    "interaction": "Allocation",
-    "illustration": 7,
-    "components": "Folds",
-    "responsive": "Poster",
-    "style": "Gallery wall"
+    "composition": "Triptych above a full-width biographical record",
+    "typography": "Book serif with italic archival correspondence",
+    "navigation": "Portrait selection followed by letter disclosure",
+    "interaction": "Read a citation then reveal first-person recollection",
+    "components": "Geometric busts, framed captions, letter excerpt",
+    "responsive": "Three compact faces remain together above stacked citation",
+    "style": "Walnut gallery with parchment notes",
+    "architecture": "People indexed by contribution and testimony"
   }
 }

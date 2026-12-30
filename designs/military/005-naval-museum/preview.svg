@@ -1,6 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
-<rect width="800" height="450" fill="#faf4eb"/><g fill="#181921" font-family="Arial">
-<text x="36" y="64" font-size="24">005 / Rail</text>
-<text x="36" y="232" font-size="40">Naval Museum</text>
-<text x="36" y="398" font-size="22">Shuffle · Breakdown</text></g>
-<g transform="translate(454 55)" color="#684221"><svg width="330" height="330" viewBox="-165 -165 330 330" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4"><g transform="rotate(0) scale(1.0)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(18) scale(0.954)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(36) scale(0.908)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(54) scale(0.862)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(72) scale(0.8160000000000001)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(90) scale(0.77)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(108) scale(0.724)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(126) scale(0.6779999999999999)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(144) scale(0.632)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(162) scale(0.5860000000000001)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(180) scale(0.54)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(198) scale(0.494)"><path d="M-135 0H135M0 -135V135"/></g></svg></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" aria-hidden="true">
+<defs>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M0 26V0H26" fill="none" stroke="#abc7ce" opacity=".35"/></pattern>
+<pattern id="wood" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 0H8" stroke="#f2b674" stroke-width="3"/></pattern>
+</defs>
+<rect width="520" height="440" fill="#0a3346"/>
+<rect width="520" height="440" fill="url(#grid)"/>
+<circle cx="260" cy="220" r="198" stroke="#f7c37c" fill="none" stroke-dasharray="2 9" stroke-width="6"/>
+<g id="ship" stroke="#ffc583" stroke-width="3" fill="none">
+<path d="M45 319L492 288M189 339V99M330 334V48M95 311L189 99 330 48 481 293M189 99L330 327M330 48L189 319"/>
+<path fill="#f8eacf" d="M181 129Q170 220 178 284L91 292ZM199 131L309 78Q265 192 310 276L199 285ZM341 81L451 278 341 271Z"/>
+<path d="M208 148Q198 211 210 272M228 138Q209 200 231 269M348 119L420 263M142 280L169 189"/>
+<path fill="#d98052" d="M331 49L392 65 331 76M189 99L230 105 189 119"/>
+<path fill="#8a3f2c" d="M62 302Q240 343 463 291L408 366H121Z"/>
+<path fill="url(#wood)" d="M79 324Q266 362 444 316L409 365H121Z"/>
+<path stroke="#a2dbce" d="M40 373Q84 359 130 374T210 374T300 374T390 374T490 374M119 398H215M262 394H397"/>
+</g>
+<g id="compass" display="none" transform="translate(260 230)" stroke="#ffcc76" fill="#0a3346">
+<circle cy="-178" r="26" stroke-width="9"/><circle r="165" stroke-width="14"/><circle r="147" stroke-width="14" stroke-dasharray="2 11"/>
+<circle r="120"/><circle r="86"/>
+<path fill="#fcdfaf" d="M0-133L20-20 133 0 20 20 0 133-20 20-133 0-20-20Z"/>
+<path fill="#e46f49" d="M-88 88L-22-22 88-88 22 22Z"/>
+<circle r="16" stroke-width="7"/>
+</g>
+<g id="bell" display="none" transform="translate(260 220)" stroke="#f7bf7b" stroke-width="5">
+<circle cy="-148" r="26" fill="none" stroke-width="15"/>
+<circle cy="121" r="40" fill="#eca64d"/>
+<path fill="#b4582f" d="M-155 108C-62 9-145-127 0-127S62 9 155 108Z"/>
+<path fill="#ffe2a4" d="M-105 86Q-68 51-70-29T-11-107Q-44-76-40-13T-52 86Z"/>
+<path d="M-94-36H94M-123 69H123" stroke-width="10"/>
+<rect x="-166" y="96" width="332" height="29" rx="12" fill="#da8949"/>
+</g>
+</svg>

@@ -1,10 +1,24 @@
 <!doctype html>
-<html lang="uk" data-theme="light"><head>
+<html lang="uk" data-theme="light">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Форум ветеранів</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script></head>
-<body><header><strong>003 / VETERANS FORUM</strong><button id="language">EN</button><button id="theme">Темна</button></header>
-<main><h1 id="title">Форум ветеранів</h1><nav id="nav"></nav>
-<figure><div id="art"><svg viewBox="-165 -165 330 330" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4"><g transform="rotate(0) scale(1.0)"><circle cx="67" r="76"/></g><g transform="rotate(16) scale(0.954)"><circle cx="67" r="76"/></g><g transform="rotate(32) scale(0.908)"><circle cx="67" r="76"/></g><g transform="rotate(48) scale(0.862)"><circle cx="67" r="76"/></g><g transform="rotate(64) scale(0.8160000000000001)"><circle cx="67" r="76"/></g><g transform="rotate(80) scale(0.77)"><circle cx="67" r="76"/></g><g transform="rotate(96) scale(0.724)"><circle cx="67" r="76"/></g><g transform="rotate(112) scale(0.6779999999999999)"><circle cx="67" r="76"/></g><g transform="rotate(128) scale(0.632)"><circle cx="67" r="76"/></g><g transform="rotate(144) scale(0.5860000000000001)"><circle cx="67" r="76"/></g><g transform="rotate(160) scale(0.54)"><circle cx="67" r="76"/></g><g transform="rotate(176) scale(0.494)"><circle cx="67" r="76"/></g></svg></div><div id="panel" class="Carousel"></div></figure>
-<article aria-live="polite"><h2 id="subject"></h2><div id="score"></div><div id="meter"></div></article>
-<section><div id="task"></div><output id="result"></output></section></main>
-<footer id="note"></footer></body></html>
+<link rel="stylesheet" href="style.css"><script defer src="script.js"></script>
+<title data-en="Veterans Forum">Форум ветеранів</title>
+<header><strong>◉ ◌ 003 / COMMON ROOM</strong><button id="language">EN</button><button id="theme">Темна</button></header>
+<main>
+<h1 data-en="Veterans Forum">Форум ветеранів</h1>
+<div class="forum">
+<nav>
+<h2 data-en="Conversations">Обговорення</h2>
+<button id="thread1" data-en="01 · Mentoring">01 · Наставництво</button>
+<button id="thread2" data-en="02 · Careers">02 · Кар’єра</button>
+<button id="thread3" data-en="03 · Sports">03 · Спорт</button>
+</nav>
+<article>
+<h2 id="subject"></h2>
+<ol id="messages" aria-live="polite"></ol>
+<label for="reply" data-en="Your reply · 240 characters">Ваша відповідь · 240 символів</label>
+<textarea id="reply" maxlength="240" rows="2" aria-describedby="hint"></textarea>
+<div class="tools"><small id="hint" data-en="Fictional demo. Replies vanish on reload. Avoid personal data.">Вигадане демо. Після перезавантаження відповіді зникнуть. Не вводьте особистих даних.</small>
+<button id="send" data-en="Add locally">Додати локально</button></div>
+</article></div>
+</main></html>

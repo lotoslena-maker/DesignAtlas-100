@@ -6,41 +6,41 @@
   "category": "military",
   "subcategory": "",
   "country": "International",
-  "style": "Column",
+  "style": "Campus timetable",
   "status": "candidate",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": "DesignAtlas 100",
   "license": "Original, owner approval pending",
   "description": {
-    "uk": "Тиждень курсанта · Етика / Історія / Мови",
-    "en": "Cadet Week · Ethics / History / Languages"
+    "uk": "Складіть тижневий план майстерень без збігів у часі.",
+    "en": "Choose one workshop per day. Deselect a choice to unlock its alternative or clear the full schedule."
   },
   "languages": [
     "uk",
     "en"
   ],
   "features": [
-    "Pairing",
-    "Index",
-    "theme-toggle",
-    "language-toggle"
+    "workshop-selection",
+    "conflict-prevention",
+    "language-toggle",
+    "theme-toggle"
   ],
   "entry": "designs/military/004-cadet-week/index.html",
   "preview": "designs/military/004-cadet-week/screen.png",
   "passport": "designs/military/004-cadet-week/DESIGN.md",
   "palette": [
-    "#eef3fe",
-    "#181921",
-    "#004897"
+    "#eff2fd",
+    "#102664",
+    "#1954b8"
   ],
   "uniqueness": {
-    "composition": "Column",
-    "typography": "serif text-transform:uppercase",
-    "navigation": "Index",
-    "interaction": "Pairing",
-    "illustration": 4,
-    "components": "Schedule",
-    "responsive": "Summary",
-    "style": "Periodical"
+    "composition": "Five parallel day columns and attendance banner",
+    "typography": "Dense heavy headline and monospace hours",
+    "navigation": "Chronological day and time pairs",
+    "components": "Conflict hatching and selection counter",
+    "interaction": "Mutually exclusive daily signups with reversible choices",
+    "style": "Electric campus noticeboard",
+    "architecture": "Five days each with two simultaneous arts workshops",
+    "responsive": "Day columns transpose to horizontal rows"
   }
 }

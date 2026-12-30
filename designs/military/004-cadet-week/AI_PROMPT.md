@@ -1,1 +1,1 @@
-Explore Cadet Week with Column composition, Index navigation and a Pairing tool. Use original artwork and fictional data.
+Create a bilingual campus timetable using original work and fictional data. Choose one workshop per day. Deselect a choice to unlock its alternative or clear the full schedule. Preserve keyboard navigation and narrow-screen readability.

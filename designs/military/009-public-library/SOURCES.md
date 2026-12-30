@@ -1,1 +1,1 @@
-009 · DesignAtlas original procedural SVG and code from scripts/collection. Fictional events counts. No external assets. Rights pending owner confirmation.
+Original DesignAtlas illustration and fictional material for a public educational demo. No external assets. Rights pending owner approval.

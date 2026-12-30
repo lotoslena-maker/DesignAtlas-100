@@ -1,14 +1,14 @@
-# 009 · Публічна бібліотека / Public Library
+# 009 · Public Library
 
-Public Library · Biographies / Essays / Poetry
+Відфільтруйте книжки та складіть читацький листок для трьох видань.
 
-- composition: Console
-- typography: serif font-weight:400
-- navigation: Scale
-- interaction: Notebook
-- illustration: 9
-- components: Calendar
-- responsive: Chapter
-- style: Field notes
+- composition — Catalog beside a detachable reading slip
+- typography — Bold sans title and monospaced identifiers
+- navigation — Subject and stock filters preserve the slip
+- components — Miniature book spines, barcode and itemized picks
+- interaction — Up to three selections removable from either pane
+- style — Blue municipal signage and yellow paper
+- architecture — Shelf inventory and a cross-category reading list
+- responsive — Spines hide and slip follows the filtered rows
 
-Shared collection runtime. Independent review pending.
+Independent review pending.

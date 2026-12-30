@@ -1,1 +1,1 @@
-Explore Veterans Forum with Panorama composition, Scrubber navigation and a Threshold tool. Use original artwork and fictional data.
+Create a bilingual community lounge using original work and fictional data. Join one of three fictional conversations. Replies and drafts stay in memory per thread until reload. Preserve keyboard navigation and narrow-screen readability.

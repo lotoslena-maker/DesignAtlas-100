@@ -1,56 +1,8 @@
 "use strict";
-const title=[
-  "Книга пошани",
-  "Honour Roll"
-];
-const labels=[
-  [
-    "Викладачі",
-    "Teachers"
-  ],
-  [
-    "Випускники",
-    "Graduates"
-  ],
-  [
-    "Куратори",
-    "Curators"
-  ]
-];
-const points=[
-  55,
-  84,
-  33
-];
-const unit=[
-  " подій",
-  " events"
-];
-function navigation(nav){
- function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-nav.append(button(local('Наступна тема ↻','Cycle topics ↻'),()=>choose(current+1)))
-}
-function paintPanel(area,days,total){
-names().forEach((name,k)=>{const fold=element('details');fold.append(element('summary',name),element('p',amount(points[k])+' · '+(100*points[k]/total).toFixed(1)+'%'));fold.open=k===current;area.append(fold)});
-}
-const byId = id => document.getElementById(id);
-const root = document.documentElement;
-let lang = 0, current = 0;
-const saved = new Set();
-const values = [1,1,1];
-const local = (uk,en) => lang ? en : uk;
-const item = i => labels[i][lang];
-const names = () => [0,1,2].map(item);
-function amount(n){
-  const forms={
-    ' подій':['подія','події','event'], ' балів':['бал','бали','pt'],
-    ' зразків':['зразок','зразки','sample'], ' занять':['заняття','заняття','class'],
-    ' робіт':['робота','роботи','work'], ' фото':['фото','фото','photo']
-  }[unit[0]];
-  const rule=new Intl.PluralRules(root.lang).select(n);
-  if(lang)return n+(rule==='one'?' '+forms[2]:unit[1]);
-  return n+(rule==='one'?' '+forms[0]:rule==='few'?' '+forms[1]:unit[0]);
-}
+const root=document.documentElement;
+const byId=id=>document.getElementById(id);
+let lang=0;
+const local=(uk,en)=>lang?en:uk;
 function theme(value){
   root.dataset.theme = value === 'dark' ? 'dark' : 'light';
   byId('theme').textContent = root.dataset.theme === 'dark' ? local('Світла','Light') : local('Темна','Dark');
@@ -64,54 +16,37 @@ window.addEventListener('message',e=>{
 });
 byId('theme').onclick=()=>theme(root.dataset.theme==='dark'?'light':'dark');
 byId('language').onclick=()=>{lang=1-lang;render()};
-function button(label,fn,pressed){
-  const b=document.createElement('button');
-  b.textContent=label;
-  b.onclick=fn;
-  if(pressed!==undefined)b.setAttribute('aria-pressed',pressed);
-  return b;
+function translate(){
+ root.lang=local("uk","en");
+ byId("language").textContent=local("EN","UA");
+ theme(root.dataset.theme);
+ document.querySelectorAll("[data-en]").forEach(el=>{
+   el.dataset.uk ??= el.textContent;
+   el.textContent=local(el.dataset.uk,el.dataset.en);
+ });
+ document.title=document.querySelector("h1").textContent;
 }
-function element(tag,text){
-  const node=document.createElement(tag);
-  if(text!==undefined)node.textContent=text;
-  return node;
-}
-function choose(i){
-  current=(i+3)%3;
-  byId('subject').textContent=item(current);
-  byId('score').textContent=amount(points[current]);
-  byId('art').style.transform='rotate('+current*120+'deg)';
-  byId('meter').style.width=points[current]+'%';
-  document.querySelectorAll('[data-index]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.index===current));
-  const control=byId('selector');
-  if(control)control.value=current;
-  const jump=document.querySelector('#nav input[type=number]');
-  if(jump)jump.value=current+1;
-  const area=byId('panel');
-  const active=area.contains(document.activeElement);
-  area.replaceChildren();
-  paintPanel(area,local(['Пн','Ср','Пт'],['Mon','Wed','Fri']),points.reduce((a,b)=>a+b));
-  if(active)(area.querySelector('button[aria-pressed=true]') || area.querySelector('button,input'))?.focus({preventScroll:true});
-  action();
-}
+
+const people=[
+ ["Остап Ліс","Ostap Lis","Створив пересувну бібліотеку для малих сіл.","Built a travelling library for small villages.","«Першого дня ми везли лише дві коробки книжок. Назад повернулися з трьома».","“We set out with two boxes of books on the first day. We came back with three.”"],
+ ["Марта Лев","Marta Lev","Відкрила безкоштовну майстерню для реставрації сімейних альбомів.","Opened a free workshop to restore family photo albums.","«Коли на світлині знову з’явилися усмішки, я зрозуміла, навіщо ми тут».","“When the smiles reappeared in the photograph, I understood why we were here.”"],
+ ["Данило Сад","Danylo Sad","Разом зі школярами відновив занедбаний міський сад.","Restored a neglected city orchard with schoolchildren.","«Цьогоріч діти вперше самі зібрали яблука».","“This year the children picked their own apples for the first time.”"]
+];
+let current=0;
+const letter=byId("letter"), quote=byId("quote");
+letter.onclick=()=>{quote.hidden=!quote.hidden;render()};
 function render(){
-  root.lang=local('uk','en');
-  document.title=byId('title').textContent=title[lang];
-  byId('language').textContent=local('EN','UA');
-  byId('note').textContent=local('Демо · умовні дані','Demo · illustrative data');
-  theme(root.dataset.theme);
-  const nav=byId('nav');
-  nav.replaceChildren();
-  navigation(nav);
-  choose(current);
-}
-function action(){
-  const box=byId('task'), out=byId('result');
-  const focus=[...box.querySelectorAll('button,input,summary')].indexOf(document.activeElement);
-  box.replaceChildren();
-  out.textContent='';
-  const i=current, n=points[i];
-  box.append(local('Вибрано','Selected'),button('−',()=>{values[i]=Math.max(0,values[i]-1);action()}),button('+',()=>{values[i]=Math.min(n,values[i]+1);action()}));out.textContent=values[i]+' / '+amount(n)+' · Σ '+values.reduce((a,b)=>a+b);
-  if(focus>=0)box.querySelectorAll('button,input,summary')[focus]?.focus({preventScroll:true});
+ translate();
+ people.forEach((entry,i)=>{
+   byId("caption-"+i).textContent=entry[lang];
+   const button=byId("portrait-"+i);
+   button.setAttribute("aria-pressed",current===i);
+   button.onclick=()=>{current=i;quote.hidden=true;render()};
+ });
+ byId("name").textContent=people[current][lang];
+ byId("story").textContent=people[current][lang+2];
+ letter.textContent=quote.hidden?local("Відкрити лист","Open letter"):local("Закрити лист","Close letter");
+ letter.setAttribute("aria-expanded",!quote.hidden);
+ quote.textContent=people[current][lang+4];
 }
 render();

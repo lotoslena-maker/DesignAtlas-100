@@ -1,11 +1,3 @@
-3 Veterans Forum|Форум ветеранів|Mentoring Наставництво Careers Кар’єра Sports Спорт
-4 Cadet Week|Тиждень курсанта|Ethics Етика History Історія Languages Мови
-5 Naval Museum|Морський музей|Sails Вітрила Compasses Компаси Models Макети
-6 Open Campus|Відкритий кампус|Library Бібліотека Hall Актова-зала Garden Сад
-7 Honour Roll|Книга пошани|Teachers Викладачі Graduates Випускники Curators Куратори
-8 Brass Festival|Фестиваль оркестрів|Jazz Джаз March Марш Waltz Вальс
-9 Public Library|Публічна бібліотека|Biographies Біографії Essays Есе Poetry Поезія
-10 Uniform Gallery|Галерея строїв|Wool Вовна Linen Льон Silk Шовк
 12 Alumni Circle|Коло випускників|Reunions Зустрічі Clubs Клуби Projects Проєкти
 13 Academy Press|Вісник академії|Campus Кампус Research Дослідження Opinion Думки
 14 Memory Trail|Стежка пам’яті|Chapel Каплиця Monument Пам’ятник Grove Гай

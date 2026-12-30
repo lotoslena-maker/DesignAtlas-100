@@ -1,14 +1,16 @@
-# 003 · Форум ветеранів / Veterans Forum
+# 003 · Veterans Forum
 
-Veterans Forum · Mentoring / Careers / Sports
+Оберіть обговорення та залиште локальну відповідь у вигаданій спільноті.
 
-- composition: Panorama
-- typography: system-ui font-weight:300
-- navigation: Scrubber
-- interaction: Threshold
-- illustration: 3
-- components: Carousel
-- responsive: Index
-- style: Ribbon
+Join one of three fictional conversations. Replies and drafts stay in memory per thread until reload.
 
-Shared collection runtime. Independent review pending.
+- **composition** — Room rail and nested discussion
+- **typography** — Book serif masthead and bold author tags
+- **navigation** — Three persistent discussion switches
+- **components** — Speech bubbles with local composer
+- **interaction** — Per-thread unsent drafts and safe text replies
+- **style** — Soft asymmetric conversation balloons
+- **architecture** — Community topics, authors and replies
+- **responsive** — Rail folds into inline topic buttons
+
+Candidate. Independent review pending.

@@ -1,14 +1,12 @@
-# 008 · Фестиваль оркестрів / Brass Festival
+# 008 · Brass Festival
 
-Brass Festival · Jazz / March / Waltz
+Candidate. Independent review and license approval pending.
 
-- composition: Badge
-- typography: system-ui font-style:italic
-- navigation: Legend
-- interaction: Progress
-- illustration: 8
-- components: Abacus
-- responsive: Scoreboard
-- style: Scoreboard
-
-Shared collection runtime. Independent review pending.
+- composition — Diagonal trumpet banner over gig rows and bright running ticket
+- typography — Heavy compressed uppercase sans and tabular times
+- navigation — Genre filter with multi-selection across categories
+- interaction — Accumulate performance minutes and reset a personal bill
+- components — Trumpet burst, timetable, running ticket
+- responsive — Ticket precedes filter on narrow screens
+- style — Acid yellow and indigo screen print
+- architecture — Genre to performance to personal bill

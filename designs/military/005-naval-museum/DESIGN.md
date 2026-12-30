@@ -1,14 +1,16 @@
-# 005 · Морський музей / Naval Museum
+# 005 · Naval Museum
 
-Naval Museum · Sails / Compasses / Models
+Огляньте три морські експонати та відкрийте пояснення куратора.
 
-- composition: Rail
-- typography: Arial font-weight:400
-- navigation: Shuffle
-- interaction: Breakdown
-- illustration: 5
-- components: Ratio
-- responsive: Split toolbar
-- style: Instrument
+Cycle through three fictional maritime artefacts and expand the curator’s note. Moving to the next object closes the note.
 
-Shared collection runtime. Independent review pending.
+- **composition** — Framed exhibit beside museum label
+- **typography** — Classical serif captions and spaced plate numbers
+- **navigation** — Wrapped previous and next navigation
+- **components** — Three original vector plates and expandable commentary
+- **interaction** — Browse artefacts with contextual close-on-change notes
+- **style** — Brass outlines on blue drafting grid
+- **architecture** — Object, visual description and material interpretation
+- **responsive** — Framed plate stacked above wall label
+
+Candidate. Independent review pending.

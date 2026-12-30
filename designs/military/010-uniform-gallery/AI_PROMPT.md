@@ -1,1 +1,1 @@
-Explore Uniform Gallery with Folio composition, Alphabet navigation and a Fabric sample tool. Use original artwork and fictional data.
+Create a bilingual interactive Couture exhibition experience. Change the fabric of an imagined ceremonial coat and magnify its lapel and cuff.

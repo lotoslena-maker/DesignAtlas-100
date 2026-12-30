@@ -1,3 +1,3 @@
 # Honour Roll
 
-Serve index.html over local HTTP. Try Cycle and Allocation in both languages. State resets on reload.
+Serve over local HTTP. Select Marta Lev and open her letter. Selecting another portrait folds the previous letter. Changes last until reload. All content is illustrative.

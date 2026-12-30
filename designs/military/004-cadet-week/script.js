@@ -1,55 +1,13 @@
 "use strict";
-const title=[
-  "Тиждень курсанта",
-  "Cadet Week"
-];
-const labels=[
-  [
-    "Етика",
-    "Ethics"
-  ],
-  [
-    "Історія",
-    "History"
-  ],
-  [
-    "Мови",
-    "Languages"
-  ]
-];
-const points=[
-  84,
-  33,
-  62
-];
-const unit=[
-  " подій",
-  " events"
-];
-function navigation(nav){
- function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-const index=element('input');index.type='number';index.min=1;index.max=3;index.value=1;const label=element('label',local('Розділ 1–3 ','Section 1–3 '));label.append(index);const go=()=>{if(index.value && index.reportValidity())choose(+index.value-1)};index.onkeydown=e=>{if(e.key==='Enter')go()};nav.append(button(local('Далі →','Next →'),()=>choose(current+1)),label,button(local('Перейти','Go'),go))
-}
-function paintPanel(area,days,total){
-const list=element('ol');names().forEach((name,k)=>{const row=element('li');row.append(element('time',days[k]+' · '+(10+k*2)+':00'),button(name,()=>choose(k),k===current));list.append(row)});area.append(list);
-}
-const byId = id => document.getElementById(id);
-const root = document.documentElement;
-let lang = 0, current = 0;
-const saved = new Set();
-const values = [1,1,1];
-const local = (uk,en) => lang ? en : uk;
-const item = i => labels[i][lang];
-const names = () => [0,1,2].map(item);
-function amount(n){
-  const forms={
-    ' подій':['подія','події','event'], ' балів':['бал','бали','pt'],
-    ' зразків':['зразок','зразки','sample'], ' занять':['заняття','заняття','class'],
-    ' робіт':['робота','роботи','work'], ' фото':['фото','фото','photo']
-  }[unit[0]];
-  const rule=new Intl.PluralRules(root.lang).select(n);
-  if(lang)return n+(rule==='one'?' '+forms[2]:unit[1]);
-  return n+(rule==='one'?' '+forms[0]:rule==='few'?' '+forms[1]:unit[0]);
+const root=document.documentElement;
+const byId=id=>document.getElementById(id);
+const local=(uk,en)=>root.lang==="uk"?uk:en;
+const labels=[...document.querySelectorAll("[data-en]")];
+labels.forEach(el=>el.dataset.uk=el.textContent);
+function translate(){
+  labels.forEach(el=>el.textContent=el.dataset[root.lang]);
+  byId("language").textContent=local("EN","UA");
+  theme(root.dataset.theme);
 }
 function theme(value){
   root.dataset.theme = value === 'dark' ? 'dark' : 'light';
@@ -63,55 +21,51 @@ window.addEventListener('message',e=>{
   if(e.data?.type==='designatlas:theme-query')theme(root.dataset.theme);
 });
 byId('theme').onclick=()=>theme(root.dataset.theme==='dark'?'light':'dark');
-byId('language').onclick=()=>{lang=1-lang;render()};
-function button(label,fn,pressed){
-  const b=document.createElement('button');
-  b.textContent=label;
-  b.onclick=fn;
-  if(pressed!==undefined)b.setAttribute('aria-pressed',pressed);
-  return b;
-}
-function element(tag,text){
-  const node=document.createElement(tag);
-  if(text!==undefined)node.textContent=text;
-  return node;
-}
-function choose(i){
-  current=(i+3)%3;
-  byId('subject').textContent=item(current);
-  byId('score').textContent=amount(points[current]);
-  byId('art').style.transform='rotate('+current*120+'deg)';
-  byId('meter').style.width=points[current]+'%';
-  document.querySelectorAll('[data-index]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.index===current));
-  const control=byId('selector');
-  if(control)control.value=current;
-  const jump=document.querySelector('#nav input[type=number]');
-  if(jump)jump.value=current+1;
-  const area=byId('panel');
-  const active=area.contains(document.activeElement);
-  area.replaceChildren();
-  paintPanel(area,local(['Пн','Ср','Пт'],['Mon','Wed','Fri']),points.reduce((a,b)=>a+b));
-  if(active)(area.querySelector('button[aria-pressed=true]') || area.querySelector('button,input'))?.focus({preventScroll:true});
-  action();
-}
+byId("language").onclick=()=>{root.lang=local("en","uk");render()};
+const days=[
+ ["Пн","Mon","14:00",["Ліногравюра","Linocut"],["Кераміка","Ceramics"]],
+ ["Вт","Tue","15:00",["Хор","Choir"],["Перкусія","Percussion"]],
+ ["Ср","Wed","16:00",["Фотографія","Photography"],["Колаж","Collage"]],
+ ["Чт","Thu","13:00",["Акварель","Watercolour"],["Скульптура","Sculpture"]],
+ ["Пт","Fri","14:30",["Імпровізація","Improv"],["Поезія","Poetry"]]
+];
+const selected=new Map();
+days.forEach(([uk,en,hour,...options],i)=>{
+  const panel=document.createElement("section");
+  const heading=document.createElement("h2");
+  const day=document.createElement("span");
+  day.id="day"+i;
+  const clock=document.createElement("time");
+  clock.textContent=hour;
+  heading.append(day,clock);
+  panel.append(heading);
+  options.forEach((_,j)=>{
+    const button=document.createElement("button");
+    button.id="event"+(2*i+j+1);
+    button.onclick=()=>{
+      if(selected.get(i)===j)selected.delete(i);
+      else if(!selected.has(i))selected.set(i,j);
+      render();
+    };
+    panel.append(button);
+  });
+  byId("week").append(panel);
+});
 function render(){
-  root.lang=local('uk','en');
-  document.title=byId('title').textContent=title[lang];
-  byId('language').textContent=local('EN','UA');
-  byId('note').textContent=local('Демо · умовні дані','Demo · illustrative data');
-  theme(root.dataset.theme);
-  const nav=byId('nav');
-  nav.replaceChildren();
-  navigation(nav);
-  choose(current);
+  translate();
+  days.forEach(([uk,en,hour,...options],i)=>{
+    byId("day"+i).textContent=local(uk,en);
+    options.forEach((name,j)=>{
+      const button=byId("event"+(2*i+j+1));
+      const active=selected.get(i)===j;
+      button.disabled=selected.has(i)&&!active;
+      button.dataset.state=active?"✓":button.disabled?"×":"+";
+      button.textContent=local(...name);
+      button.setAttribute("aria-label",button.textContent+" · "+local(uk,en)+" "+hour);
+      button.setAttribute("aria-pressed",active);
+    });
+  });
+  byId("count").textContent=selected.size+" / 5";
 }
-function action(){
-  const box=byId('task'), out=byId('result');
-  const focus=[...box.querySelectorAll('button,input,summary')].indexOf(document.activeElement);
-  box.replaceChildren();
-  out.textContent='';
-  const i=current, n=points[i];
-  box.append(local('Порівняти з','Compare with'));names().forEach((x,k)=>{if(k!==i)box.append(button(x,()=>out.textContent=item(i)+' − '+x+' = '+amount((n-points[k]))))});
-  if(focus>=0)box.querySelectorAll('button,input,summary')[focus]?.focus({preventScroll:true});
-}
+byId("clear").onclick=()=>{selected.clear();render()};
 render();

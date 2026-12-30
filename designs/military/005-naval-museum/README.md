@@ -1,3 +1,1 @@
-# Naval Museum
-
-Serve index.html over local HTTP. Try Shuffle and Breakdown in both languages. State resets on reload.
+Open index.html. Cycle through three fictional maritime artefacts and expand the curator’s note. Moving to the next object closes the note. Use Tab and Enter to operate buttons. Language and theme switches retain your current view.

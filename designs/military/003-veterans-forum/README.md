@@ -1,3 +1,1 @@
-# Veterans Forum
-
-Serve index.html over local HTTP. Try Scrubber and Threshold in both languages. State resets on reload.
+Open index.html. Join one of three fictional conversations. Replies and drafts stay in memory per thread until reload. Use Tab and Enter to operate buttons. Language and theme switches retain your current view.

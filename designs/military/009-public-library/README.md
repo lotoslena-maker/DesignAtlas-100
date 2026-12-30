@@ -1,3 +1,3 @@
 # Public Library
 
-Serve index.html over local HTTP. Try Scale and Notebook in both languages. State resets on reload.
+Filter the collection and build a reading slip for up to three available books. Serve via local HTTP. State resets on reload.

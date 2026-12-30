@@ -6,41 +6,42 @@
   "category": "military",
   "subcategory": "",
   "country": "International",
-  "style": "Badge",
+  "style": "Brass gig flyer",
   "status": "candidate",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": "DesignAtlas 100",
   "license": "Original, owner approval pending",
   "description": {
-    "uk": "Фестиваль оркестрів · Джаз / Марш / Вальс",
-    "en": "Brass Festival · Jazz / March / Waltz"
+    "uk": "Фільтруйте виступи за жанрами й складайте власну програму фестивалю без аудіо.",
+    "en": "Filter performances by genre and assemble a silent festival itinerary."
   },
   "languages": [
     "uk",
     "en"
   ],
   "features": [
-    "Progress",
-    "Legend",
-    "theme-toggle",
-    "language-toggle"
+    "genre-filter",
+    "itinerary",
+    "duration-counter",
+    "language-toggle",
+    "theme-toggle"
   ],
   "entry": "designs/military/008-brass-festival/index.html",
   "preview": "designs/military/008-brass-festival/screen.png",
   "passport": "designs/military/008-brass-festival/DESIGN.md",
   "palette": [
-    "#fffaf2",
-    "#181921",
-    "#b62c00"
+    "#efeaff",
+    "#180c39",
+    "#ffdf23"
   ],
   "uniqueness": {
-    "composition": "Badge",
-    "typography": "system-ui font-style:italic",
-    "navigation": "Legend",
-    "interaction": "Progress",
-    "illustration": 8,
-    "components": "Abacus",
-    "responsive": "Scoreboard",
-    "style": "Scoreboard"
+    "composition": "Diagonal trumpet banner over gig rows and bright running ticket",
+    "typography": "Heavy compressed uppercase sans and tabular times",
+    "navigation": "Genre filter with multi-selection across categories",
+    "interaction": "Accumulate performance minutes and reset a personal bill",
+    "components": "Trumpet burst, timetable, running ticket",
+    "responsive": "Ticket precedes filter on narrow screens",
+    "style": "Acid yellow and indigo screen print",
+    "architecture": "Genre to performance to personal bill"
   }
 }

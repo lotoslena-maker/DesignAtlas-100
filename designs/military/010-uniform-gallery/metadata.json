@@ -6,41 +6,41 @@
   "category": "military",
   "subcategory": "",
   "country": "International",
-  "style": "Folio",
+  "style": "Couture exhibition",
   "status": "candidate",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": "DesignAtlas 100",
   "license": "Original, owner approval pending",
   "description": {
-    "uk": "Галерея строїв · Вовна / Льон / Шовк",
-    "en": "Uniform Gallery · Wool / Linen / Silk"
+    "uk": "Змініть тканину урочистого одягу й роздивіться лацкан та манжету.",
+    "en": "Change the fabric of an imagined ceremonial coat and magnify its lapel and cuff."
   },
   "languages": [
     "uk",
     "en"
   ],
   "features": [
-    "Fabric sample",
-    "Alphabet",
-    "theme-toggle",
-    "language-toggle"
+    "fabric-swatches",
+    "detail-lens",
+    "language-toggle",
+    "theme-toggle"
   ],
   "entry": "designs/military/010-uniform-gallery/index.html",
   "preview": "designs/military/010-uniform-gallery/screen.png",
   "passport": "designs/military/010-uniform-gallery/DESIGN.md",
   "palette": [
-    "#f7f7f7",
-    "#181921",
-    "#252525"
+    "#362426",
+    "#f8f4ee",
+    "#833f37"
   ],
   "uniqueness": {
-    "composition": "Folio",
-    "typography": "Arial text-transform:uppercase",
-    "navigation": "Alphabet",
-    "interaction": "Fabric sample",
-    "illustration": 10,
-    "components": "Timeline",
-    "responsive": "Journal",
-    "style": "Mosaic"
+    "composition": "Title and inspector flank an arched garment display",
+    "typography": "Large italic serif with small sans exhibit label",
+    "navigation": "Material samples and a detail directory",
+    "components": "Original illustrated coat and textile swatches",
+    "interaction": "Change texture, color and SVG viewing window",
+    "style": "Neutral atelier with gold trim and botanical tones",
+    "architecture": "Specimen, material properties and construction details",
+    "responsive": "Heading spans a tablet spread and garment stacks over mobile controls"
   }
 }

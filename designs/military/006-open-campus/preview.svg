@@ -1,6 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
-<rect width="800" height="450" fill="#f2edfc"/><g fill="#181921" font-family="Georgia">
-<text x="36" y="64" font-size="24">006 / Billboard</text>
-<text x="36" y="232" font-size="40">Open Campus</text>
-<text x="36" y="398" font-size="22">Itinerary · Visit time</text></g>
-<g transform="translate(454 55)" color="#5f2186"><svg width="330" height="330" viewBox="-165 -165 330 330" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4"><g transform="rotate(0) scale(1.0)"><path d="M-100 -96V100H90V-30H-36V38H24"/></g><g transform="rotate(19) scale(0.954)"><path d="M-100 -96V100H90V-30H-36V38H24"/></g><g transform="rotate(38) scale(0.908)"><path d="M-100 -96V100H90V-30H-36V38H24"/></g><g transform="rotate(57) scale(0.862)"><path d="M-100 -96V100H90V-30H-36V38H24"/></g><g transform="rotate(76) scale(0.8160000000000001)"><path d="M-100 -96V100H90V-30H-36V38H24"/></g><g transform="rotate(95) scale(0.77)"><path d="M-100 -96V100H90V-30H-36V38H24"/></g><g transform="rotate(114) scale(0.724)"><path d="M-100 -96V100H90V-30H-36V38H24"/></g><g transform="rotate(133) scale(0.6779999999999999)"><path d="M-100 -96V100H90V-30H-36V38H24"/></g><g transform="rotate(152) scale(0.632)"><path d="M-100 -96V100H90V-30H-36V38H24"/></g><g transform="rotate(171) scale(0.5860000000000001)"><path d="M-100 -96V100H90V-30H-36V38H24"/></g><g transform="rotate(190) scale(0.54)"><path d="M-100 -96V100H90V-30H-36V38H24"/></g><g transform="rotate(209) scale(0.494)"><path d="M-100 -96V100H90V-30H-36V38H24"/></g></svg></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610">
+<defs>
+<g id="tree"><ellipse cy="8" cx="13" rx="32" ry="12" fill="#719b53"/><path d="M0 12V-55" stroke="#694c37" stroke-width="9"/><circle cy="-43" r="31" fill="#126c52"/><circle cx="-9" cy="-52" r="23" fill="#399557"/></g>
+<g id="house"><path d="M0 0L146 62V-51L0-113" fill="#fff1ca"/><path d="M146 62L244 9V-97L146-51" fill="#dda770"/><path d="M-12-112L99-170L255-98L145-39Z" fill="#d85c38"/><path d="M-12-112L99-170L149-164L43-92Z" fill="#fa8754"/>
+<path d="M20-45L116-5M20-75L116-35M172-11L220-35" stroke="#275366" stroke-width="14"/></g>
+</defs>
+<rect width="900" height="610" fill="#aad583"/>
+<path d="M-40 376Q288 296 410 470T980 533" stroke="#74bfd3" fill="none" stroke-width="102"/>
+<path d="M-10 60L870 440M120 636L930 107M272 198L601 41" stroke="#fdf1ce" fill="none" stroke-width="46"/>
+<use href="#tree" x="69" y="120"/><use href="#tree" x="397" y="98"/><use href="#tree" x="498" y="85"/>
+<use href="#house" x="117" y="216"/><use href="#house" x="565" y="191"/>
+<path d="M345 392L486 298" stroke="#b37c50" stroke-width="54"/>
+<path d="M345 392L486 298" stroke="#81583c" stroke-width="53" stroke-dasharray="3 15"/>
+<ellipse cx="196" cy="515" rx="131" ry="58" fill="#75ad50" stroke="#fff1ca" stroke-width="13"/>
+<ellipse cx="196" cy="515" rx="70" ry="30" fill="#ed7c3a"/>
+<use href="#tree" x="118" y="527"/><use href="#tree" x="286" y="509"/><use href="#tree" x="78" y="298"/>
+<use href="#tree" x="563" y="417"/><use href="#tree" x="655" y="381"/><use href="#tree" x="790" y="462"/>
+</svg>

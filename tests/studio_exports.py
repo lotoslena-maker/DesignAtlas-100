@@ -51,6 +51,32 @@ async def inspect(page, url, design):
         await expect(page.locator("#subject")).to_have_text("Sea mail")
         await page.press("#back", "Enter")
         await expect(page.locator("#subject")).to_have_text("Archive note")
+    elif design == "003":
+        await page.fill("#reply","<em>Local</em>")
+        await page.press("#send","Enter")
+        await expect(page.locator("#messages li").last).to_have_text("<em>Local</em>")
+    elif design == "004":
+        await page.press("#event1","Enter")
+        await expect(page.locator("#event2")).to_be_disabled()
+    elif design == "005":
+        await page.press("#next","Enter")
+        await expect(page.locator("#object")).to_have_text("Brass compass")
+    elif design == "006":
+        await page.press("#pin-2","Enter")
+        await expect(page.locator("#place")).to_have_text("Garden")
+    elif design == "007":
+        await page.press("#portrait-1","Enter")
+        await expect(page.locator("#name")).to_have_text("Marta Lev")
+    elif design == "008":
+        await page.press("#add-0","Enter")
+        await page.press("#add-2","Enter")
+        await expect(page.locator("#minutes")).to_have_text("75")
+    elif design == "009":
+        await page.press("#book0","Enter")
+        await expect(page.locator("#total")).to_have_text("1 / 3")
+    elif design == "010":
+        await page.press("#silk","Enter")
+        await expect(page.locator("#caption")).to_contain_text("Silk")
     elif design == "032":
         await page.press("#tomorrow", "Enter")
         await page.press("#show-1", "Enter")

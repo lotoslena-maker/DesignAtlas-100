@@ -1,1 +1,1 @@
-Explore Naval Museum with Rail composition, Shuffle navigation and a Breakdown tool. Use original artwork and fictional data.
+Create a bilingual maritime engraving using original work and fictional data. Cycle through three fictional maritime artefacts and expand the curator’s note. Moving to the next object closes the note. Preserve keyboard navigation and narrow-screen readability.

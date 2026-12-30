@@ -1,55 +1,13 @@
 "use strict";
-const title=[
-  "Форум ветеранів",
-  "Veterans Forum"
-];
-const labels=[
-  [
-    "Наставництво",
-    "Mentoring"
-  ],
-  [
-    "Кар’єра",
-    "Careers"
-  ],
-  [
-    "Спорт",
-    "Sports"
-  ]
-];
-const points=[
-  67,
-  16,
-  45
-];
-const unit=[
-  " подій",
-  " events"
-];
-function navigation(nav){
- function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-const r=document.createElement('input');r.type='range';r.id='selector';r.min=0;r.max=2;r.setAttribute('aria-label',title[lang]);r.oninput=()=>choose(+r.value);nav.append(names()[0],r,names()[2])
-}
-function paintPanel(area,days,total){
-const panel=element('div');panel.append(element('small',(current+1)+' / 3'),element('strong',item(current)),button(local('Гортати →','Turn page →'),()=>choose(current+1)));area.append(panel);
-}
-const byId = id => document.getElementById(id);
-const root = document.documentElement;
-let lang = 0, current = 0;
-const saved = new Set();
-const values = [1,1,1];
-const local = (uk,en) => lang ? en : uk;
-const item = i => labels[i][lang];
-const names = () => [0,1,2].map(item);
-function amount(n){
-  const forms={
-    ' подій':['подія','події','event'], ' балів':['бал','бали','pt'],
-    ' зразків':['зразок','зразки','sample'], ' занять':['заняття','заняття','class'],
-    ' робіт':['робота','роботи','work'], ' фото':['фото','фото','photo']
-  }[unit[0]];
-  const rule=new Intl.PluralRules(root.lang).select(n);
-  if(lang)return n+(rule==='one'?' '+forms[2]:unit[1]);
-  return n+(rule==='one'?' '+forms[0]:rule==='few'?' '+forms[1]:unit[0]);
+const root=document.documentElement;
+const byId=id=>document.getElementById(id);
+const local=(uk,en)=>root.lang==="uk"?uk:en;
+const labels=[...document.querySelectorAll("[data-en]")];
+labels.forEach(el=>el.dataset.uk=el.textContent);
+function translate(){
+  labels.forEach(el=>el.textContent=el.dataset[root.lang]);
+  byId("language").textContent=local("EN","UA");
+  theme(root.dataset.theme);
 }
 function theme(value){
   root.dataset.theme = value === 'dark' ? 'dark' : 'light';
@@ -63,55 +21,38 @@ window.addEventListener('message',e=>{
   if(e.data?.type==='designatlas:theme-query')theme(root.dataset.theme);
 });
 byId('theme').onclick=()=>theme(root.dataset.theme==='dark'?'light':'dark');
-byId('language').onclick=()=>{lang=1-lang;render()};
-function button(label,fn,pressed){
-  const b=document.createElement('button');
-  b.textContent=label;
-  b.onclick=fn;
-  if(pressed!==undefined)b.setAttribute('aria-pressed',pressed);
-  return b;
-}
-function element(tag,text){
-  const node=document.createElement(tag);
-  if(text!==undefined)node.textContent=text;
-  return node;
-}
-function choose(i){
-  current=(i+3)%3;
-  byId('subject').textContent=item(current);
-  byId('score').textContent=amount(points[current]);
-  byId('art').style.transform='rotate('+current*120+'deg)';
-  byId('meter').style.width=points[current]+'%';
-  document.querySelectorAll('[data-index]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.index===current));
-  const control=byId('selector');
-  if(control)control.value=current;
-  const jump=document.querySelector('#nav input[type=number]');
-  if(jump)jump.value=current+1;
-  const area=byId('panel');
-  const active=area.contains(document.activeElement);
-  area.replaceChildren();
-  paintPanel(area,local(['Пн','Ср','Пт'],['Mon','Wed','Fri']),points.reduce((a,b)=>a+b));
-  if(active)(area.querySelector('button[aria-pressed=true]') || area.querySelector('button,input'))?.focus({preventScroll:true});
-  action();
-}
+byId("language").onclick=()=>{root.lang=local("en","uk");render()};
+const threads=[
+  [["Як почати наставництво?","How do I start mentoring?"],["Хочу допомогти із вивченням мов. Що підготувати?","I want to help with languages. What should I prepare?"],["Запитай про цілі й запропонуй коротку пробну розмову.","Ask about goals and offer a short practice conversation."]],
+  [["Перший цивільний проєкт","First civilian project"],["Як показати досвід без робочих матеріалів?","How can I demonstrate experience without work files?"],["Створи навчальний приклад на вигаданих даних.","Build a practice example with fictional data."]],
+  [["Рух для всіх","Movement for everyone"],["Як зробити клуб доступнішим?","How can we make the club more accessible?"],["Перевірмо вхід і роздягальні разом з учасниками.","Check entrances and changing areas with members."]]
+];
+const replies=[[],[],[]],drafts=["","",""];
+let current=0;
+const input=byId("reply");
 function render(){
-  root.lang=local('uk','en');
-  document.title=byId('title').textContent=title[lang];
-  byId('language').textContent=local('EN','UA');
-  byId('note').textContent=local('Демо · умовні дані','Demo · illustrative data');
-  theme(root.dataset.theme);
-  const nav=byId('nav');
-  nav.replaceChildren();
-  navigation(nav);
-  choose(current);
+  translate();
+  const [heading,...posts]=threads[current];
+  byId("subject").textContent=local(...heading);
+  threads.forEach((_,i)=>byId("thread"+(i+1)).setAttribute("aria-pressed",current===i));
+  const messages=[...posts.map(pair=>local(...pair)),...replies[current]];
+  byId("messages").replaceChildren(...messages.map((value,i)=>{
+    const row=document.createElement("li");
+    row.dataset.author=i===0?local("Іра","Ira"):i===1?local("Тарас","Taras"):local("Ви","You");
+    row.textContent=value;
+    return row;
+  }));
+  input.value=drafts[current];
+  byId("send").disabled=!input.value.trim();
 }
-function action(){
-  const box=byId('task'), out=byId('result');
-  const focus=[...box.querySelectorAll('button,input,summary')].indexOf(document.activeElement);
-  box.replaceChildren();
-  out.textContent='';
-  const i=current, n=points[i];
-  const q=document.createElement('input');q.type='number';q.min=0;q.max=100;q.value=values[0];const l=document.createElement('label');l.append(local('Мінімум ','Minimum '),q);box.append(l);q.oninput=()=>{values[0]=+q.value;out.textContent=names().filter((_,k)=>points[k]>=values[0]).join(', ')||'—'};q.oninput();
-  if(focus>=0)box.querySelectorAll('button,input,summary')[focus]?.focus({preventScroll:true});
-}
+threads.forEach((_,i)=>byId("thread"+(i+1)).onclick=()=>{current=i;render()});
+input.oninput=()=>{drafts[current]=input.value;byId("send").disabled=!input.value.trim()};
+byId("send").onclick=()=>{
+  const text=input.value.trim();
+  if(!text)return;
+  replies[current].push(text);
+  drafts[current]="";
+  render();
+  input.focus();
+};
 render();

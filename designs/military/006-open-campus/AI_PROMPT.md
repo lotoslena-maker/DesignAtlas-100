@@ -1,1 +1,1 @@
-Explore Open Campus with Billboard composition, Itinerary navigation and a Visit time tool. Use original artwork and fictional data.
+Build an original, bilingual and keyboard-friendly Park wayfinding interface. Tour three stops on an illustrated fictional campus map.

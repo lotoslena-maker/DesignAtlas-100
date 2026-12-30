@@ -180,6 +180,74 @@ async function inspectWidths(browser, width) {
         await key('#restore');
         assert.equal(await page.textContent('#filled'),'40');
       }
+      if (id === '003') {
+        await key('#thread2');
+        await page.fill('#reply','<b>Forum</b>');
+        await key('#send');
+        await key('#thread1');
+        await key('#thread2');
+        await key('#language');
+        assert.match(await page.locator('#messages li').last().innerText(),/<b>Forum<\/b>/);
+        assert.equal(await page.locator('#messages li').last().locator('b').count(),0);
+      }
+      if (id === '004') {
+        await key('#event1');
+        assert(await page.isDisabled('#event2'));
+        await key('#event3');
+        await key('#language');
+        assert.equal(await page.textContent('#count'),'2 / 5');
+        await key('#clear');
+        assert.equal(await page.textContent('#count'),'0 / 5');
+      }
+      if (id === '005') {
+        await key('#next');
+        await key('#language');
+        assert.equal(await page.textContent('#object'),'Brass compass');
+        await key('#previous');
+        assert.equal(await page.textContent('#object'),'Harbour schooner');
+        await key('#details summary');
+        assert(await page.isVisible('#details[open]'));
+      }
+      if (id === '006') {
+        await key('#language');
+        await key('#pin-2');
+        assert.equal(await page.textContent('#place'),'Garden');
+        await key('#next');
+        assert.equal(await page.textContent('#place'),'Library');
+      }
+      if (id === '007') {
+        await key('#language');
+        await key('#portrait-1');
+        assert.equal(await page.textContent('#name'),'Marta Lev');
+        await key('#letter');
+        assert(await page.isVisible('#quote'));
+      }
+      if (id === '008') {
+        await key('#language');
+        await key('#add-0');
+        await key('#add-2');
+        assert.equal(await page.textContent('#minutes'),'75');
+        await key('#reset');
+        assert.equal(await page.textContent('#minutes'),'0');
+      }
+      if (id === '009') {
+        await key('#book0');
+        await key('#book2');
+        await key('#book3');
+        await key('#language');
+        assert(await page.isDisabled('#book4'));
+        await page.selectOption('#genre','1');
+        await key('#drop0');
+        assert.equal(await page.textContent('#total'),'2 / 3');
+        assert(await page.isEnabled('#book4'));
+      }
+      if (id === '010') {
+        await key('#silk');
+        await page.selectOption('#detail','cuff');
+        await key('#language');
+        assert.match(await page.textContent('#caption'),/Silk/);
+        assert.equal(await page.getAttribute('#coat','viewBox'),'0 302 96 106');
+      }
       if (id === '046') {
         await key('#s3');
         await key('#language');
@@ -197,7 +265,7 @@ async function inspectWidths(browser, width) {
         await key('#reset');
         assert.equal(await page.textContent('#orders'),'600');
       }
-      if (!['catalog','001','002','011','032','035','041','046','055','065','015','077','081'].includes(id)) {
+      if (target.uniqueness?.illustration !== undefined) {
         const subject = await page.textContent('#subject');
         if (await page.isVisible('select#selector')) await page.selectOption('#selector', {index:1});
         else if (await page.isVisible('input#selector')) await page.press('#selector', 'End');

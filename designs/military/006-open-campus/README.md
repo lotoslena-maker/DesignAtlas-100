@@ -1,3 +1,3 @@
 # Open Campus
 
-Serve index.html over local HTTP. Try Itinerary and Visit time in both languages. State resets on reload.
+Serve over local HTTP. Choose marker 3 to open the garden, then Next stop to return to the library. Changes last until reload. All content is illustrative.

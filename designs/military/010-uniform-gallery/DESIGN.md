@@ -1,14 +1,14 @@
-# 010 · Галерея строїв / Uniform Gallery
+# 010 · Uniform Gallery
 
-Uniform Gallery · Wool / Linen / Silk
+Змініть тканину урочистого одягу й роздивіться лацкан та манжету.
 
-- composition: Folio
-- typography: Arial text-transform:uppercase
-- navigation: Alphabet
-- interaction: Fabric sample
-- illustration: 10
-- components: Timeline
-- responsive: Journal
-- style: Mosaic
+- composition — Title and inspector flank an arched garment display
+- typography — Large italic serif with small sans exhibit label
+- navigation — Material samples and a detail directory
+- components — Original illustrated coat and textile swatches
+- interaction — Change texture, color and SVG viewing window
+- style — Neutral atelier with gold trim and botanical tones
+- architecture — Specimen, material properties and construction details
+- responsive — Heading spans a tablet spread and garment stacks over mobile controls
 
-Shared collection runtime. Independent review pending.
+Independent review pending.

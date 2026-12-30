@@ -1,55 +1,13 @@
 "use strict";
-const title=[
-  "Морський музей",
-  "Naval Museum"
-];
-const labels=[
-  [
-    "Вітрила",
-    "Sails"
-  ],
-  [
-    "Компаси",
-    "Compasses"
-  ],
-  [
-    "Макети",
-    "Models"
-  ]
-];
-const points=[
-  21,
-  50,
-  79
-];
-const unit=[
-  " подій",
-  " events"
-];
-function navigation(nav){
- function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-nav.append(button(local('Інша тема ↗','Surprise me ↗'),()=>choose(current+1+Math.floor(Math.random()*2))))
-}
-function paintPanel(area,days,total){
-const share=Math.round(100*points[current]/total);const ring=element('strong',share+'%');ring.style.setProperty('--share',share+'%');area.append(ring,element('span',local('від усього обсягу','of the total')));
-}
-const byId = id => document.getElementById(id);
-const root = document.documentElement;
-let lang = 0, current = 0;
-const saved = new Set();
-const values = [1,1,1];
-const local = (uk,en) => lang ? en : uk;
-const item = i => labels[i][lang];
-const names = () => [0,1,2].map(item);
-function amount(n){
-  const forms={
-    ' подій':['подія','події','event'], ' балів':['бал','бали','pt'],
-    ' зразків':['зразок','зразки','sample'], ' занять':['заняття','заняття','class'],
-    ' робіт':['робота','роботи','work'], ' фото':['фото','фото','photo']
-  }[unit[0]];
-  const rule=new Intl.PluralRules(root.lang).select(n);
-  if(lang)return n+(rule==='one'?' '+forms[2]:unit[1]);
-  return n+(rule==='one'?' '+forms[0]:rule==='few'?' '+forms[1]:unit[0]);
+const root=document.documentElement;
+const byId=id=>document.getElementById(id);
+const local=(uk,en)=>root.lang==="uk"?uk:en;
+const labels=[...document.querySelectorAll("[data-en]")];
+labels.forEach(el=>el.dataset.uk=el.textContent);
+function translate(){
+  labels.forEach(el=>el.textContent=el.dataset[root.lang]);
+  byId("language").textContent=local("EN","UA");
+  theme(root.dataset.theme);
 }
 function theme(value){
   root.dataset.theme = value === 'dark' ? 'dark' : 'light';
@@ -63,55 +21,33 @@ window.addEventListener('message',e=>{
   if(e.data?.type==='designatlas:theme-query')theme(root.dataset.theme);
 });
 byId('theme').onclick=()=>theme(root.dataset.theme==='dark'?'light':'dark');
-byId('language').onclick=()=>{lang=1-lang;render()};
-function button(label,fn,pressed){
-  const b=document.createElement('button');
-  b.textContent=label;
-  b.onclick=fn;
-  if(pressed!==undefined)b.setAttribute('aria-pressed',pressed);
-  return b;
-}
-function element(tag,text){
-  const node=document.createElement(tag);
-  if(text!==undefined)node.textContent=text;
-  return node;
-}
-function choose(i){
-  current=(i+3)%3;
-  byId('subject').textContent=item(current);
-  byId('score').textContent=amount(points[current]);
-  byId('art').style.transform='rotate('+current*120+'deg)';
-  byId('meter').style.width=points[current]+'%';
-  document.querySelectorAll('[data-index]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.index===current));
-  const control=byId('selector');
-  if(control)control.value=current;
-  const jump=document.querySelector('#nav input[type=number]');
-  if(jump)jump.value=current+1;
-  const area=byId('panel');
-  const active=area.contains(document.activeElement);
-  area.replaceChildren();
-  paintPanel(area,local(['Пн','Ср','Пт'],['Mon','Wed','Fri']),points.reduce((a,b)=>a+b));
-  if(active)(area.querySelector('button[aria-pressed=true]') || area.querySelector('button,input'))?.focus({preventScroll:true});
-  action();
-}
+byId("language").onclick=()=>{root.lang=local("en","uk");render()};
+const objects=[
+ ["ship",["Портова шхуна","Harbour schooner"],
+ ["Дві щогли, три вітрила й тонкі лінії такелажу. Дерев’яний макет нагадує про прибережну торгівлю.","Two masts, three sails and delicate rigging. This wooden model recalls the coastal trade."],
+ ["Зверніть увагу на смуги корпусу. Вони позначають окремі дошки обшивки.","Notice the stripes along the hull. They mark individual planks."]],
+ ["compass",["Латунний компас","Brass compass"],
+ ["На темному циферблаті видно чотирипроменеву розу й червону стрілку.","A four-point rose and red needle sit on a deep blue dial."],
+ ["Колечко над оправою дає змогу підвісити цей кишеньковий предмет.","The loop above the rim allows this pocket piece to hang from a chain."]],
+ ["bell",["Судновий дзвін","Ship’s bell"],
+ ["Бронзовий дзвін із широким краєм нагадує про звукові традиції морських подорожей.","A wide bronze bell recalls the sound traditions of sea travel."],
+ ["Під краєм виступає округлий язик дзвона. На малюнку блиск металу передано світлою смугою.","A rounded clapper peeks below the lip. The pale stripe suggests reflected light."]]
+];
+let index=0;
 function render(){
-  root.lang=local('uk','en');
-  document.title=byId('title').textContent=title[lang];
-  byId('language').textContent=local('EN','UA');
-  byId('note').textContent=local('Демо · умовні дані','Demo · illustrative data');
-  theme(root.dataset.theme);
-  const nav=byId('nav');
-  nav.replaceChildren();
-  navigation(nav);
-  choose(current);
+  translate();
+  objects.forEach(([id],i)=>byId(id).setAttribute("display",i===index?"inline":"none"));
+  const [,title,caption,note]=objects[index];
+  byId("plate").textContent=local("Вигаданий музей","Fictional museum")+" · 0"+(index+1)+" / 03";
+  byId("object").textContent=local(...title);
+  byId("caption").textContent=local(...caption);
+  byId("note").textContent=local(...note);
 }
-function action(){
-  const box=byId('task'), out=byId('result');
-  const focus=[...box.querySelectorAll('button,input,summary')].indexOf(document.activeElement);
-  box.replaceChildren();
-  out.textContent='';
-  const i=current, n=points[i];
-  const d=document.createElement('details'),s=document.createElement('summary');s.textContent=local('Розподіл за кварталами','Quarterly breakdown');d.append(s);let total=0;[.2,.32,.24,.24].forEach((v,k)=>{const p=document.createElement('p');const count=k===3?n-total:Math.floor(n*v);total+=count;p.textContent='Q'+(k+1)+' · '+amount(count);d.append(p)});box.append(d);
-  if(focus>=0)box.querySelectorAll('button,input,summary')[focus]?.focus({preventScroll:true});
+function move(offset){
+  index=(index+offset+objects.length)%objects.length;
+  byId("details").open=false;
+  render();
 }
+byId("next").onclick=()=>move(1);
+byId("previous").onclick=()=>move(-1);
 render();

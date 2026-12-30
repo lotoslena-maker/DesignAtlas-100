@@ -1,117 +1,57 @@
-"use strict";
-const title=[
-  "Галерея строїв",
-  "Uniform Gallery"
-];
-const labels=[
-  [
-    "Вовна",
-    "Wool"
-  ],
-  [
-    "Льон",
-    "Linen"
-  ],
-  [
-    "Шовк",
-    "Silk"
-  ]
-];
-const points=[
-  26,
-  55,
-  84
-];
-const unit=[
-  " подій",
-  " events"
-];
-function navigation(nav){
- function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-const search=element('input');search.type='search';const label=element('label',local('Покажчик ','Index '));label.append(search);nav.append(label);names().sort((a,b)=>a.localeCompare(b,root.lang)).forEach(x=>add(x,names().indexOf(x)));const error=element('span');error.setAttribute('role','status');nav.append(error);search.oninput=()=>{const buttons=[...nav.querySelectorAll('button')];buttons.forEach(b=>b.hidden=!b.textContent.toLowerCase().startsWith(search.value.trim().toLowerCase()));error.textContent=buttons.every(b=>b.hidden)?local('Не знайдено','No matches'):''}
-}
-function paintPanel(area,days,total){
-names().forEach((name,k)=>{const line=element('div');line.append(element('strong','0'+(k+1)),element('span',name),element('small',amount(points[k])));area.append(line)});
-}
-const byId = id => document.getElementById(id);
+const el = id => document.getElementById(id);
 const root = document.documentElement;
-let lang = 0, current = 0;
-const saved = new Set();
-const values = [1,1,1];
-const local = (uk,en) => lang ? en : uk;
-const item = i => labels[i][lang];
-const names = () => [0,1,2].map(item);
-function amount(n){
-  const forms={
-    ' подій':['подія','події','event'], ' балів':['бал','бали','pt'],
-    ' зразків':['зразок','зразки','sample'], ' занять':['заняття','заняття','class'],
-    ' робіт':['робота','роботи','work'], ' фото':['фото','фото','photo']
-  }[unit[0]];
-  const rule=new Intl.PluralRules(root.lang).select(n);
-  if(lang)return n+(rule==='one'?' '+forms[2]:unit[1]);
-  return n+(rule==='one'?' '+forms[0]:rule==='few'?' '+forms[1]:unit[0]);
-}
-function theme(value){
-  root.dataset.theme = value === 'dark' ? 'dark' : 'light';
-  byId('theme').textContent = root.dataset.theme === 'dark' ? local('Світла','Light') : local('Темна','Dark');
-  if(parent !== window && /^https?:/.test(location.origin))
-    parent.postMessage({type:'designatlas:theme-state',theme:root.dataset.theme},location.origin);
+let en = false;
+const t = (uk,eng) => en ? eng : uk;
+function theme(value) {
+  if (!['light','dark'].includes(value)) return;
+  root.dataset.theme = value;
+  el('theme').textContent = value === 'dark' ? t('Світла','Light') : t('Темна','Dark');
+  if (parent !== window && location.origin !== 'null')
+    parent.postMessage({type:'designatlas:theme-state',theme:value},location.origin);
 }
 window.addEventListener('message',e=>{
   if(parent===window || e.source!==parent || e.origin!==location.origin)return;
   if(e.data?.type==='designatlas:theme-set')theme(e.data.theme);
   if(e.data?.type==='designatlas:theme-query')theme(root.dataset.theme);
 });
-byId('theme').onclick=()=>theme(root.dataset.theme==='dark'?'light':'dark');
-byId('language').onclick=()=>{lang=1-lang;render()};
-function button(label,fn,pressed){
-  const b=document.createElement('button');
-  b.textContent=label;
-  b.onclick=fn;
-  if(pressed!==undefined)b.setAttribute('aria-pressed',pressed);
-  return b;
-}
-function element(tag,text){
-  const node=document.createElement(tag);
-  if(text!==undefined)node.textContent=text;
-  return node;
-}
-function choose(i){
-  current=(i+3)%3;
-  byId('subject').textContent=item(current);
-  byId('score').textContent=amount(points[current]);
-  byId('art').style.transform='rotate('+current*120+'deg)';
-  byId('meter').style.width=points[current]+'%';
-  document.querySelectorAll('[data-index]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.index===current));
-  const control=byId('selector');
-  if(control)control.value=current;
-  const jump=document.querySelector('#nav input[type=number]');
-  if(jump)jump.value=current+1;
-  const area=byId('panel');
-  const active=area.contains(document.activeElement);
-  area.replaceChildren();
-  paintPanel(area,local(['Пн','Ср','Пт'],['Mon','Wed','Fri']),points.reduce((a,b)=>a+b));
-  if(active)(area.querySelector('button[aria-pressed=true]') || area.querySelector('button,input'))?.focus({preventScroll:true});
-  action();
-}
-function render(){
-  root.lang=local('uk','en');
-  document.title=byId('title').textContent=title[lang];
-  byId('language').textContent=local('EN','UA');
-  byId('note').textContent=local('Демо · умовні дані','Demo · illustrative data');
+function translate(){
+  root.lang = t('uk','en');
+  document.querySelectorAll('[data-en]').forEach(node=>{
+    node.dataset.uk ??= node.textContent;
+    node.textContent = t(node.dataset.uk,node.dataset.en);
+  });
+  document.title = document.querySelector('h1').textContent;
+  el('language').textContent = t('EN','UA');
   theme(root.dataset.theme);
-  const nav=byId('nav');
-  nav.replaceChildren();
-  navigation(nav);
-  choose(current);
+  render();
 }
-function action(){
-  const box=byId('task'), out=byId('result');
-  const focus=[...box.querySelectorAll('button,input,summary')].indexOf(document.activeElement);
-  box.replaceChildren();
-  out.textContent='';
-  const i=current, n=points[i];
-  const sample=element('strong');sample.style.cssText='display:block;width:9rem;height:3rem;border:1px solid';box.append(button(local('Змінити плетіння','Change weave'),()=>{values[i]++;const angle=values[i]%2?45:90;sample.style.background='repeating-linear-gradient('+angle+'deg,currentColor 0 2px,transparent 2px '+(4+i*2)+'px)';out.textContent=item(i)+' · '+angle+'°'}),sample);
-  if(focus>=0)box.querySelectorAll('button,input,summary')[focus]?.focus({preventScroll:true});
+el('theme').onclick=()=>theme(root.dataset.theme==='dark'?'light':'dark');
+el('language').onclick=()=>{en=!en;translate()};
+const textiles=[
+  ['#315448','Щільна вовна тримає форму плечей. Діагональний рубчик підкреслює крій.','Dense wool holds the shoulder line. Diagonal ribs outline the cut.'],
+  ['#9e6646','Літній варіант. На лляному полотні помітне пряме переплетення.','The summer version shows linen’s plain weave.'],
+  ['#613760','Темний шовк із тонкими смугами для вечірнього прийому.','Fine stripes run down dark silk for an evening reception.']
+];
+const views={
+  full:['0 0 400 440','Приталений силует і один ряд ґудзиків.','Fitted silhouette with a single row of buttons.'],
+  collar:['88 17 220 242','Кант повторює ламану лінію лацкана.','Piping traces the notched lapel.'],
+  cuff:['0 302 96 106','Дві паралельні стрічки обрамляють край рукава.','Two parallel ribbons frame the sleeve edge.']
+};
+const swatches=[...el('swatches').children];
+let textile=0;
+function render(){
+  const view=views[el('detail').value];
+  el('coat').setAttribute('viewBox',view[0]);
+  el('coat').style.setProperty('--fabric',textiles[textile][0]);
+  el('weave').setAttribute('patternTransform','rotate('+[0,45,135][textile]+')');
+  swatches.forEach((b,i)=>b.setAttribute('aria-pressed',i===textile));
+  el('notes').textContent=textiles[textile][1+Number(en)];
+  el('description').textContent=view[1+Number(en)];
+  el('caption').textContent='X–0'+(textile+1)+' / '+swatches[textile].textContent;
 }
-render();
+swatches.forEach((b,i)=>{
+  b.style.setProperty('--swatch',textiles[i][0]);
+  b.onclick=()=>{textile=i;render()};
+});
+el('detail').onchange=render;
+translate();

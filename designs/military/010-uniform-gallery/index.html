@@ -1,10 +1,38 @@
 <!doctype html>
-<html lang="uk" data-theme="light"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="uk" data-theme="light"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Галерея строїв</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script></head>
-<body><header><strong>010 / UNIFORM GALLERY</strong><button id="language">EN</button><button id="theme">Темна</button></header>
-<main><h1 id="title">Галерея строїв</h1><nav id="nav"></nav>
-<figure><div id="art"><svg viewBox="-165 -165 330 330" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4"><g transform="rotate(0) scale(1.0)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(23) scale(0.954)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(46) scale(0.908)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(69) scale(0.862)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(92) scale(0.8160000000000001)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(115) scale(0.77)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(138) scale(0.724)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(161) scale(0.6779999999999999)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(184) scale(0.632)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(207) scale(0.5860000000000001)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(230) scale(0.54)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(253) scale(0.494)"><circle cy="-110" r="40"/><circle r="64"/></g></svg></div><div id="panel" class="Timeline"></div></figure>
-<article aria-live="polite"><h2 id="subject"></h2><div id="score"></div><div id="meter"></div></article>
-<section><div id="task"></div><output id="result"></output></section></main>
-<footer id="note"></footer></body></html>
+<body>
+<header><span>ATELIER / X</span><button id="language">EN</button><button id="theme">Темна</button></header>
+<main>
+<div class="title"><small data-en="Exhibition · Ceremonial dress">Виставка · Урочистий одяг</small><h1 data-en="Uniform gallery">Галерея строїв</h1></div>
+<figure>
+<svg id="coat" viewBox="0 0 400 440" aria-hidden="true">
+<defs>
+<pattern id="weave" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6L6 0M3 9L9 3" stroke="white" opacity=".14"/></pattern>
+<g id="half">
+<path d="M154 45L73 76Q50 80 44 130L10 364L70 379L112 191L117 232L84 411Q141 432 200 412V66Z" fill="var(--fabric)"/>
+<path d="M154 45L73 76Q50 80 44 130L10 364L70 379L112 191L117 232L84 411Q141 432 200 412V66Z" fill="url(#weave)"/>
+<path d="M112 191L97 112M118 233L162 244L131 397" stroke="#15141d" stroke-width="2" opacity=".5" fill="none"/>
+<path d="M18 317L81 332L71 378L10 364Z" fill="#302833"/><path d="M15 332L77 347M14 341L76 356" stroke="#e3bf73" stroke-width="4"/>
+<path d="M154 45L112 80L153 89L125 103L200 234V111Z" fill="#15131f" opacity=".7"/>
+<path d="M154 45L112 80L153 89L125 103L200 234" stroke="#e3bf73" stroke-width="2" fill="none"/>
+<path d="M113 291L174 299" stroke="#1d1b21" stroke-width="9"/>
+</g>
+</defs>
+<path d="M153 45L154 25H246L247 45L200 175Z" fill="#302833"/>
+<use href="#half"/><use href="#half" transform="translate(400) scale(-1 1)"/>
+<path d="M200 234V412" stroke="#211f24" stroke-width="2"/>
+<g fill="#e3bf73" stroke="#4e3732" stroke-width="2"><circle cx="201" cy="242" r="7"/><circle cx="201" cy="282" r="7"/><circle cx="201" cy="322" r="7"/><circle cx="201" cy="362" r="7"/></g>
+</svg>
+<figcaption id="caption"></figcaption>
+</figure>
+<section><h2 data-en="Material">Матеріал</h2>
+<div id="swatches"><button data-en="Wool" id="wool">Вовна</button><button data-en="Linen" id="linen">Льон</button><button data-en="Silk" id="silk">Шовк</button></div>
+<p id="notes" aria-live="polite"></p>
+<label for="detail" data-en="Examine a detail">Розглянути деталь</label>
+<select id="detail"><option value="full" data-en="Full silhouette">Силует</option><option value="collar" data-en="Lapel">Лацкан</option><option value="cuff" data-en="Cuff">Манжета</option></select>
+<p id="description"></p></section>
+</main>
+<footer data-en="An imagined museum study · No official insignia">Вигадана музейна студія · Без офіційних відзнак</footer>
+</body></html>

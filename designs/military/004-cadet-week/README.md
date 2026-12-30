@@ -1,3 +1,1 @@
-# Cadet Week
-
-Serve index.html over local HTTP. Try Index and Pairing in both languages. State resets on reload.
+Open index.html. Choose one workshop per day. Deselect a choice to unlock its alternative or clear the full schedule. Use Tab and Enter to operate buttons. Language and theme switches retain your current view.

@@ -1,1 +1,1 @@
-003 · DesignAtlas original procedural SVG and code from scripts/collection. Fictional events counts. No external assets. Rights pending owner confirmation.
+Original DesignAtlas code and fictional educational content. System fonts only. No real institution, personal records or operational data. Owner license approval pending.

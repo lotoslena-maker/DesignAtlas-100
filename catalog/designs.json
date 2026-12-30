@@ -100,42 +100,42 @@
     "category": "military",
     "subcategory": "",
     "country": "International",
-    "style": "Panorama",
+    "style": "Community lounge",
     "status": "candidate",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
-      "uk": "Форум ветеранів · Наставництво / Кар’єра / Спорт",
-      "en": "Veterans Forum · Mentoring / Careers / Sports"
+      "uk": "Оберіть обговорення та залиште локальну відповідь у вигаданій спільноті.",
+      "en": "Join one of three fictional conversations. Replies and drafts stay in memory per thread until reload."
     },
     "languages": [
       "uk",
       "en"
     ],
     "features": [
-      "Threshold",
-      "Scrubber",
-      "theme-toggle",
-      "language-toggle"
+      "thread-switching",
+      "local-replies",
+      "language-toggle",
+      "theme-toggle"
     ],
     "entry": "designs/military/003-veterans-forum/index.html",
     "preview": "designs/military/003-veterans-forum/screen.png",
     "passport": "designs/military/003-veterans-forum/DESIGN.md",
     "palette": [
-      "#ffecec",
-      "#181921",
-      "#941449"
+      "#fbede7",
+      "#3c182e",
+      "#8a2359"
     ],
     "uniqueness": {
-      "composition": "Panorama",
-      "typography": "system-ui font-weight:300",
-      "navigation": "Scrubber",
-      "interaction": "Threshold",
-      "illustration": 3,
-      "components": "Carousel",
-      "responsive": "Index",
-      "style": "Ribbon"
+      "composition": "Room rail and nested discussion",
+      "typography": "Book serif masthead and bold author tags",
+      "navigation": "Three persistent discussion switches",
+      "components": "Speech bubbles with local composer",
+      "interaction": "Per-thread unsent drafts and safe text replies",
+      "style": "Soft asymmetric conversation balloons",
+      "architecture": "Community topics, authors and replies",
+      "responsive": "Rail folds into inline topic buttons"
     }
   },
   {
@@ -146,42 +146,42 @@
     "category": "military",
     "subcategory": "",
     "country": "International",
-    "style": "Column",
+    "style": "Campus timetable",
     "status": "candidate",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
-      "uk": "Тиждень курсанта · Етика / Історія / Мови",
-      "en": "Cadet Week · Ethics / History / Languages"
+      "uk": "Складіть тижневий план майстерень без збігів у часі.",
+      "en": "Choose one workshop per day. Deselect a choice to unlock its alternative or clear the full schedule."
     },
     "languages": [
       "uk",
       "en"
     ],
     "features": [
-      "Pairing",
-      "Index",
-      "theme-toggle",
-      "language-toggle"
+      "workshop-selection",
+      "conflict-prevention",
+      "language-toggle",
+      "theme-toggle"
     ],
     "entry": "designs/military/004-cadet-week/index.html",
     "preview": "designs/military/004-cadet-week/screen.png",
     "passport": "designs/military/004-cadet-week/DESIGN.md",
     "palette": [
-      "#eef3fe",
-      "#181921",
-      "#004897"
+      "#eff2fd",
+      "#102664",
+      "#1954b8"
     ],
     "uniqueness": {
-      "composition": "Column",
-      "typography": "serif text-transform:uppercase",
-      "navigation": "Index",
-      "interaction": "Pairing",
-      "illustration": 4,
-      "components": "Schedule",
-      "responsive": "Summary",
-      "style": "Periodical"
+      "composition": "Five parallel day columns and attendance banner",
+      "typography": "Dense heavy headline and monospace hours",
+      "navigation": "Chronological day and time pairs",
+      "components": "Conflict hatching and selection counter",
+      "interaction": "Mutually exclusive daily signups with reversible choices",
+      "style": "Electric campus noticeboard",
+      "architecture": "Five days each with two simultaneous arts workshops",
+      "responsive": "Day columns transpose to horizontal rows"
     }
   },
   {
@@ -192,42 +192,42 @@
     "category": "military",
     "subcategory": "",
     "country": "International",
-    "style": "Rail",
+    "style": "Maritime engraving",
     "status": "candidate",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
-      "uk": "Морський музей · Вітрила / Компаси / Макети",
-      "en": "Naval Museum · Sails / Compasses / Models"
+      "uk": "Огляньте три морські експонати та відкрийте пояснення куратора.",
+      "en": "Cycle through three fictional maritime artefacts and expand the curator’s note. Moving to the next object closes the note."
     },
     "languages": [
       "uk",
       "en"
     ],
     "features": [
-      "Breakdown",
-      "Shuffle",
-      "theme-toggle",
-      "language-toggle"
+      "object-carousel",
+      "curator-notes",
+      "language-toggle",
+      "theme-toggle"
     ],
     "entry": "designs/military/005-naval-museum/index.html",
     "preview": "designs/military/005-naval-museum/screen.png",
     "passport": "designs/military/005-naval-museum/DESIGN.md",
     "palette": [
-      "#faf4eb",
-      "#181921",
-      "#684221"
+      "#f3e9d7",
+      "#163b44",
+      "#803a1c"
     ],
     "uniqueness": {
-      "composition": "Rail",
-      "typography": "Arial font-weight:400",
-      "navigation": "Shuffle",
-      "interaction": "Breakdown",
-      "illustration": 5,
-      "components": "Ratio",
-      "responsive": "Split toolbar",
-      "style": "Instrument"
+      "composition": "Framed exhibit beside museum label",
+      "typography": "Classical serif captions and spaced plate numbers",
+      "navigation": "Wrapped previous and next navigation",
+      "components": "Three original vector plates and expandable commentary",
+      "interaction": "Browse artefacts with contextual close-on-change notes",
+      "style": "Brass outlines on blue drafting grid",
+      "architecture": "Object, visual description and material interpretation",
+      "responsive": "Framed plate stacked above wall label"
     }
   },
   {
@@ -238,42 +238,42 @@
     "category": "military",
     "subcategory": "",
     "country": "International",
-    "style": "Billboard",
+    "style": "Park wayfinding",
     "status": "candidate",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
-      "uk": "Відкритий кампус · Бібліотека / Актова-зала / Сад",
-      "en": "Open Campus · Library / Hall / Garden"
+      "uk": "Пройдіть віртуальну екскурсію трьома локаціями вигаданого кампусу.",
+      "en": "Tour three stops on an illustrated fictional campus map."
     },
     "languages": [
       "uk",
       "en"
     ],
     "features": [
-      "Visit time",
-      "Itinerary",
-      "theme-toggle",
-      "language-toggle"
+      "map-pins",
+      "cyclic-tour",
+      "language-toggle",
+      "theme-toggle"
     ],
     "entry": "designs/military/006-open-campus/index.html",
     "preview": "designs/military/006-open-campus/screen.png",
     "passport": "designs/military/006-open-campus/DESIGN.md",
     "palette": [
-      "#f2edfc",
-      "#181921",
-      "#5f2186"
+      "#fffdf2",
+      "#103e32",
+      "#ffe06b"
     ],
     "uniqueness": {
-      "composition": "Billboard",
-      "typography": "Georgia letter-spacing:.02em",
-      "navigation": "Itinerary",
-      "interaction": "Visit time",
-      "illustration": 6,
-      "components": "Compare",
-      "responsive": "Field notebook",
-      "style": "Cut paper"
+      "composition": "Panoramic park map and pocket guide",
+      "typography": "Soft rounded sans with bold wayfinding numerals",
+      "navigation": "Map markers and cyclic next stop",
+      "interaction": "Visit locations by spatial position and track exploration",
+      "components": "Axonometric buildings, numbered pins, progress log",
+      "responsive": "Map first above pocket guide",
+      "style": "Painted park signage",
+      "architecture": "Spatial selection to individual stop notes"
     }
   },
   {
@@ -284,42 +284,42 @@
     "category": "military",
     "subcategory": "",
     "country": "International",
-    "style": "Dossier",
+    "style": "Community portrait archive",
     "status": "candidate",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
-      "uk": "Книга пошани · Викладачі / Випускники / Куратори",
-      "en": "Honour Roll · Teachers / Graduates / Curators"
+      "uk": "Три вигадані історії про служіння громаді й уривки особистих листів.",
+      "en": "Three fictional accounts of community service with excerpts from personal letters."
     },
     "languages": [
       "uk",
       "en"
     ],
     "features": [
-      "Allocation",
-      "Cycle",
-      "theme-toggle",
-      "language-toggle"
+      "portrait-wall",
+      "letter-reveal",
+      "language-toggle",
+      "theme-toggle"
     ],
     "entry": "designs/military/007-honour-roll/index.html",
     "preview": "designs/military/007-honour-roll/screen.png",
     "passport": "designs/military/007-honour-roll/DESIGN.md",
     "palette": [
-      "#f6ffcd",
-      "#181921",
-      "#364908"
+      "#332923",
+      "#fff1d3",
+      "#edc68b"
     ],
     "uniqueness": {
-      "composition": "Dossier",
-      "typography": "monospace text-transform:uppercase",
-      "navigation": "Cycle",
-      "interaction": "Allocation",
-      "illustration": 7,
-      "components": "Folds",
-      "responsive": "Poster",
-      "style": "Gallery wall"
+      "composition": "Triptych above a full-width biographical record",
+      "typography": "Book serif with italic archival correspondence",
+      "navigation": "Portrait selection followed by letter disclosure",
+      "interaction": "Read a citation then reveal first-person recollection",
+      "components": "Geometric busts, framed captions, letter excerpt",
+      "responsive": "Three compact faces remain together above stacked citation",
+      "style": "Walnut gallery with parchment notes",
+      "architecture": "People indexed by contribution and testimony"
     }
   },
   {
@@ -330,42 +330,43 @@
     "category": "military",
     "subcategory": "",
     "country": "International",
-    "style": "Badge",
+    "style": "Brass gig flyer",
     "status": "candidate",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
-      "uk": "Фестиваль оркестрів · Джаз / Марш / Вальс",
-      "en": "Brass Festival · Jazz / March / Waltz"
+      "uk": "Фільтруйте виступи за жанрами й складайте власну програму фестивалю без аудіо.",
+      "en": "Filter performances by genre and assemble a silent festival itinerary."
     },
     "languages": [
       "uk",
       "en"
     ],
     "features": [
-      "Progress",
-      "Legend",
-      "theme-toggle",
-      "language-toggle"
+      "genre-filter",
+      "itinerary",
+      "duration-counter",
+      "language-toggle",
+      "theme-toggle"
     ],
     "entry": "designs/military/008-brass-festival/index.html",
     "preview": "designs/military/008-brass-festival/screen.png",
     "passport": "designs/military/008-brass-festival/DESIGN.md",
     "palette": [
-      "#fffaf2",
-      "#181921",
-      "#b62c00"
+      "#efeaff",
+      "#180c39",
+      "#ffdf23"
     ],
     "uniqueness": {
-      "composition": "Badge",
-      "typography": "system-ui font-style:italic",
-      "navigation": "Legend",
-      "interaction": "Progress",
-      "illustration": 8,
-      "components": "Abacus",
-      "responsive": "Scoreboard",
-      "style": "Scoreboard"
+      "composition": "Diagonal trumpet banner over gig rows and bright running ticket",
+      "typography": "Heavy compressed uppercase sans and tabular times",
+      "navigation": "Genre filter with multi-selection across categories",
+      "interaction": "Accumulate performance minutes and reset a personal bill",
+      "components": "Trumpet burst, timetable, running ticket",
+      "responsive": "Ticket precedes filter on narrow screens",
+      "style": "Acid yellow and indigo screen print",
+      "architecture": "Genre to performance to personal bill"
     }
   },
   {
@@ -376,42 +377,43 @@
     "category": "military",
     "subcategory": "",
     "country": "International",
-    "style": "Console",
+    "style": "Library desk",
     "status": "candidate",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
-      "uk": "Публічна бібліотека · Біографії / Есе / Поезія",
-      "en": "Public Library · Biographies / Essays / Poetry"
+      "uk": "Відфільтруйте книжки та складіть читацький листок для трьох видань.",
+      "en": "Filter the collection and build a reading slip for up to three available books."
     },
     "languages": [
       "uk",
       "en"
     ],
     "features": [
-      "Notebook",
-      "Scale",
-      "theme-toggle",
-      "language-toggle"
+      "subject-filter",
+      "availability",
+      "reading-slip",
+      "language-toggle",
+      "theme-toggle"
     ],
     "entry": "designs/military/009-public-library/index.html",
     "preview": "designs/military/009-public-library/screen.png",
     "passport": "designs/military/009-public-library/DESIGN.md",
     "palette": [
-      "#def9fa",
-      "#181921",
-      "#035464"
+      "#102747",
+      "#f7f9f9",
+      "#243bb1"
     ],
     "uniqueness": {
-      "composition": "Console",
-      "typography": "serif font-weight:400",
-      "navigation": "Scale",
-      "interaction": "Notebook",
-      "illustration": 9,
-      "components": "Calendar",
-      "responsive": "Chapter",
-      "style": "Field notes"
+      "composition": "Catalog beside a detachable reading slip",
+      "typography": "Bold sans title and monospaced identifiers",
+      "navigation": "Subject and stock filters preserve the slip",
+      "components": "Miniature book spines, barcode and itemized picks",
+      "interaction": "Up to three selections removable from either pane",
+      "style": "Blue municipal signage and yellow paper",
+      "architecture": "Shelf inventory and a cross-category reading list",
+      "responsive": "Spines hide and slip follows the filtered rows"
     }
   },
   {
@@ -422,42 +424,42 @@
     "category": "military",
     "subcategory": "",
     "country": "International",
-    "style": "Folio",
+    "style": "Couture exhibition",
     "status": "candidate",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
-      "uk": "Галерея строїв · Вовна / Льон / Шовк",
-      "en": "Uniform Gallery · Wool / Linen / Silk"
+      "uk": "Змініть тканину урочистого одягу й роздивіться лацкан та манжету.",
+      "en": "Change the fabric of an imagined ceremonial coat and magnify its lapel and cuff."
     },
     "languages": [
       "uk",
       "en"
     ],
     "features": [
-      "Fabric sample",
-      "Alphabet",
-      "theme-toggle",
-      "language-toggle"
+      "fabric-swatches",
+      "detail-lens",
+      "language-toggle",
+      "theme-toggle"
     ],
     "entry": "designs/military/010-uniform-gallery/index.html",
     "preview": "designs/military/010-uniform-gallery/screen.png",
     "passport": "designs/military/010-uniform-gallery/DESIGN.md",
     "palette": [
-      "#f7f7f7",
-      "#181921",
-      "#252525"
+      "#362426",
+      "#f8f4ee",
+      "#833f37"
     ],
     "uniqueness": {
-      "composition": "Folio",
-      "typography": "Arial text-transform:uppercase",
-      "navigation": "Alphabet",
-      "interaction": "Fabric sample",
-      "illustration": 10,
-      "components": "Timeline",
-      "responsive": "Journal",
-      "style": "Mosaic"
+      "composition": "Title and inspector flank an arched garment display",
+      "typography": "Large italic serif with small sans exhibit label",
+      "navigation": "Material samples and a detail directory",
+      "components": "Original illustrated coat and textile swatches",
+      "interaction": "Change texture, color and SVG viewing window",
+      "style": "Neutral atelier with gold trim and botanical tones",
+      "architecture": "Specimen, material properties and construction details",
+      "responsive": "Heading spans a tablet spread and garment stacks over mobile controls"
     }
   },
   {

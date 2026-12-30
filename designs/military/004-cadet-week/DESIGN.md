@@ -1,14 +1,16 @@
-# 004 · Тиждень курсанта / Cadet Week
+# 004 · Cadet Week
 
-Cadet Week · Ethics / History / Languages
+Складіть тижневий план майстерень без збігів у часі.
 
-- composition: Column
-- typography: serif text-transform:uppercase
-- navigation: Index
-- interaction: Pairing
-- illustration: 4
-- components: Schedule
-- responsive: Summary
-- style: Periodical
+Choose one workshop per day. Deselect a choice to unlock its alternative or clear the full schedule.
 
-Shared collection runtime. Independent review pending.
+- **composition** — Five parallel day columns and attendance banner
+- **typography** — Dense heavy headline and monospace hours
+- **navigation** — Chronological day and time pairs
+- **components** — Conflict hatching and selection counter
+- **interaction** — Mutually exclusive daily signups with reversible choices
+- **style** — Electric campus noticeboard
+- **architecture** — Five days each with two simultaneous arts workshops
+- **responsive** — Day columns transpose to horizontal rows
+
+Candidate. Independent review pending.

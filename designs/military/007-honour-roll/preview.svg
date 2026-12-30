@@ -1,6 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
-<rect width="800" height="450" fill="#f6ffcd"/><g fill="#181921" font-family="monospace">
-<text x="36" y="64" font-size="24">007 / Dossier</text>
-<text x="36" y="232" font-size="40">Honour Roll</text>
-<text x="36" y="398" font-size="22">Cycle · Allocation</text></g>
-<g transform="translate(454 55)" color="#364908"><svg width="330" height="330" viewBox="-165 -165 330 330" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4"><g transform="rotate(0) scale(1.0)"><ellipse cy="80" rx="24" ry="70"/></g><g transform="rotate(20) scale(0.954)"><ellipse cy="80" rx="24" ry="70"/></g><g transform="rotate(40) scale(0.908)"><ellipse cy="80" rx="24" ry="70"/></g><g transform="rotate(60) scale(0.862)"><ellipse cy="80" rx="24" ry="70"/></g><g transform="rotate(80) scale(0.8160000000000001)"><ellipse cy="80" rx="24" ry="70"/></g><g transform="rotate(100) scale(0.77)"><ellipse cy="80" rx="24" ry="70"/></g><g transform="rotate(120) scale(0.724)"><ellipse cy="80" rx="24" ry="70"/></g><g transform="rotate(140) scale(0.6779999999999999)"><ellipse cy="80" rx="24" ry="70"/></g><g transform="rotate(160) scale(0.632)"><ellipse cy="80" rx="24" ry="70"/></g><g transform="rotate(180) scale(0.5860000000000001)"><ellipse cy="80" rx="24" ry="70"/></g><g transform="rotate(200) scale(0.54)"><ellipse cy="80" rx="24" ry="70"/></g><g transform="rotate(220) scale(0.494)"><ellipse cy="80" rx="24" ry="70"/></g></svg></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 218">
+<rect width="180" height="218" fill="#d4bfa3"/>
+<circle cx="90" cy="88" r="77" fill="#f1dfbf"/>
+<path d="M70 118H110L117 184H63Z" fill="#bd805e"/>
+<ellipse cx="90" cy="91" rx="51" ry="64" fill="#bd805e"/>
+<path d="M90 41L141 93Q136 147 90 155L90 108L78 108L90 71" fill="#69382c" opacity=".22"/>
+<path d="M20 165V81Q15 6 91 8Q176 11 159 87V171L130 128L128 87L81 46L45 88L52 146" fill="#42252a"/>
+<path stroke="#302126" stroke-width="4" d="M56 86L78 84M104 84L125 86M78 123Q90 129 102 123" fill="none"/>
+<path d="M0 218Q8 169 65 158L90 182L115 158Q172 169 180 218" fill="#9c4933"/>
+<path d="M59 161L72 192L90 182L108 192L121 161L113 153L90 177L67 153Z" fill="#fff4de"/>
+</svg>
