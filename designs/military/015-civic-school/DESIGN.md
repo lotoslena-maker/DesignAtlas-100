@@ -1,14 +1,7 @@
-# 015 · Школа громадянства / Civic School
+# 015 · Civic School
 
-Civic School · Law / Debate / Media
+A town square comic teaches participation through consequences. An initial consultation choice sets the second dilemma. Four endings cover inclusive planning, missing voices, time sharing and conflict resolution. Replay supports discussion without a score. Keyboard focus moves to the new headline after decisions. Mobile centers the square and stacks the choices.
 
-- composition: Column
-- typography: system-ui font-style:italic
-- navigation: Shuffle
-- interaction: Quiz
-- illustration: 7
-- components: Schedule
-- responsive: Tool first
-- style: Gallery wall
+Спробуйте різні маршрути. Чиї голоси не врахували? Як відкрите обговорення може змінити проєкт? Коли варто переглянути рішення?
 
-Shared collection runtime. Independent review pending.
+Candidate. Independent review pending.

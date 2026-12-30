@@ -63,6 +63,19 @@ async def inspect(page, url, design):
     elif design == "065":
         await page.press("#union", "Enter")
         await expect(page.locator("#answer")).to_have_text("{1, 2, 3, 4, 5, 6}")
+    elif design == "015":
+        await page.press("#choiceB", "Enter")
+        await page.press("#choiceA", "Enter")
+        await expect(page.locator("#scene")).to_have_text("A shared stage")
+    elif design == "077":
+        await page.press("#roof", "Enter")
+        await page.press("#vote", "Enter")
+        await expect(page.locator("#selection")).to_contain_text("A rooftop orchard")
+    elif design == "081":
+        await page.press("#clear", "Enter")
+        await expect(page.locator("#filled")).to_have_text("0")
+        await page.press("#restore", "Enter")
+        await expect(page.locator("#filled")).to_have_text("40")
     elif design == "046":
         await page.press("#s3", "Enter")
         await expect(page.locator("#station")).to_have_text("Delta")

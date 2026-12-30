@@ -1,1 +1,1 @@
-077 · DesignAtlas original procedural SVG and code from scripts/collection. Fictional classes counts. No external assets. Rights pending owner confirmation.
+Original DesignAtlas microfiction, CSS covers and code. No external assets. Rights pending owner confirmation.

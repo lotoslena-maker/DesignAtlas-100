@@ -1,56 +1,7 @@
 "use strict";
-const title=[
-  "Школа громадянства",
-  "Civic School"
-];
-const labels=[
-  [
-    "Право",
-    "Law"
-  ],
-  [
-    "Дебати",
-    "Debate"
-  ],
-  [
-    "Медіа",
-    "Media"
-  ]
-];
-const points=[
-  31,
-  60,
-  89
-];
-const unit=[
-  " подій",
-  " events"
-];
-function navigation(nav){
- function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-nav.append(button(local('Інша тема ↗','Surprise me ↗'),()=>choose(current+1+Math.floor(Math.random()*2))))
-}
-function paintPanel(area,days,total){
-const list=element('ol');names().forEach((name,k)=>{const row=element('li');row.append(element('time',days[k]+' · '+(10+k*2)+':00'),button(name,()=>choose(k),k===current));list.append(row)});area.append(list);
-}
-const byId = id => document.getElementById(id);
-const root = document.documentElement;
-let lang = 0, current = 0;
-const saved = new Set();
-const values = [1,1,1];
-const local = (uk,en) => lang ? en : uk;
-const item = i => labels[i][lang];
-const names = () => [0,1,2].map(item);
-function amount(n){
-  const forms={
-    ' подій':['подія','події','event'], ' балів':['бал','бали','pt'],
-    ' зразків':['зразок','зразки','sample'], ' занять':['заняття','заняття','class'],
-    ' робіт':['робота','роботи','work'], ' фото':['фото','фото','photo']
-  }[unit[0]];
-  const rule=new Intl.PluralRules(root.lang).select(n);
-  if(lang)return n+(rule==='one'?' '+forms[2]:unit[1]);
-  return n+(rule==='one'?' '+forms[0]:rule==='few'?' '+forms[1]:unit[0]);
-}
+const root=document.documentElement;
+const byId=id=>document.getElementById(id);
+const local=(uk,en)=>root.lang==="uk"?uk:en;
 function theme(value){
   root.dataset.theme = value === 'dark' ? 'dark' : 'light';
   byId('theme').textContent = root.dataset.theme === 'dark' ? local('Світла','Light') : local('Темна','Dark');
@@ -63,55 +14,47 @@ window.addEventListener('message',e=>{
   if(e.data?.type==='designatlas:theme-query')theme(root.dataset.theme);
 });
 byId('theme').onclick=()=>theme(root.dataset.theme==='dark'?'light':'dark');
-byId('language').onclick=()=>{lang=1-lang;render()};
-function button(label,fn,pressed){
-  const b=document.createElement('button');
-  b.textContent=label;
-  b.onclick=fn;
-  if(pressed!==undefined)b.setAttribute('aria-pressed',pressed);
-  return b;
-}
-function element(tag,text){
-  const node=document.createElement(tag);
-  if(text!==undefined)node.textContent=text;
-  return node;
-}
-function choose(i){
-  current=(i+3)%3;
-  byId('subject').textContent=item(current);
-  byId('score').textContent=amount(points[current]);
-  byId('art').style.transform='rotate('+current*120+'deg)';
-  byId('meter').style.width=points[current]+'%';
-  document.querySelectorAll('[data-index]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.index===current));
-  const control=byId('selector');
-  if(control)control.value=current;
-  const jump=document.querySelector('#nav input[type=number]');
-  if(jump)jump.value=current+1;
-  const area=byId('panel');
-  const active=area.contains(document.activeElement);
-  area.replaceChildren();
-  paintPanel(area,local(['Пн','Ср','Пт'],['Mon','Wed','Fri']),points.reduce((a,b)=>a+b));
-  if(active)(area.querySelector('button[aria-pressed=true]') || area.querySelector('button,input'))?.focus({preventScroll:true});
-  action();
-}
-function render(){
-  root.lang=local('uk','en');
-  document.title=byId('title').textContent=title[lang];
-  byId('language').textContent=local('EN','UA');
-  byId('note').textContent=local('Демо · умовні дані','Demo · illustrative data');
+const scenes={
+  "":[["Кому належить площа?","Whose square is it?"],
+      ["Міська рада дала школі кошти на одну зміну. Музиканти хочуть сцену, а старші сусіди просять тиші. З чого почнете?","The town funds one school project. Musicians want a stage. Older neighbours want quiet. Where will you begin?"],
+      ["Опитати сусідів","Survey neighbours"],["Зібрати музикантів","Meet the musicians"]],
+  A:[["Хто не відповів?","Who is missing?"],
+     ["Більшість в онлайн-опитуванні підтримує лавки. Мешканці без інтернету не голосували.","An online majority wants benches. Residents without internet could not vote."],
+     ["Провести очну зустріч","Hold an open meeting"],["Встановити лавки","Install benches"]],
+  B:[["Звук після уроків","After-school sound"],
+     ["Гурт пропонує безкоштовні концерти. Поруч є читальня. Як узгодити інтереси?","A band offers free concerts next to a reading room. How will you reconcile their needs?"],
+     ["Узгодити години виступів","Agree on concert hours"],["Дозволити виступи щодня","Allow daily concerts"]],
+  AA:[["Нове коло розмови","A wider circle"],
+      ["На зустрічі попросили місця для крісел колісних біля лавок. Відкрите обговорення допомогло виявити бар’єр до початку робіт.","Residents ask for wheelchair spaces beside benches. Open discussion reveals an access barrier before construction."]],
+  AB:[["Тихіша площа","A quieter square"],
+      ["Лавки вже є, та гурт не зміг висловитися. Оприлюдніть підсумки й запропонуйте зустріч для перегляду рішення.","The benches are in, but the band had no say. Publish the results and offer a review meeting."]],
+  BA:[["Спільна сцена","A shared stage"],
+      ["Читачі й музиканти обрали суботній час. Через місяць перевірте, чи працює домовленість.","Readers and musicians choose a Saturday slot. Check back in a month to see whether the compromise works."]],
+  BB:[["Час слухати","Time to listen"],
+      ["Заняття в читальні зриваються. Запросіть обидві групи скласти пробний розклад і домовтеся про дату перегляду.","Study sessions are disrupted. Invite both groups to draft a trial schedule and agree on a review date."]]
+};
+let path="";
+function render(focus=false){
+  const [title,story,a,b]=scenes[path];
+  byId("chapter").textContent=(path.length+1)+" / 3";
+  byId("scene").textContent=local(...title);
+  byId("story").textContent=local(...story);
+  byId("choiceA").hidden=byId("choiceB").hidden=!a;
+  if(a){
+    byId("choiceA").textContent="A · "+local(...a);
+    byId("choiceB").textContent="B · "+local(...b);
+  }
+  byId("restart").hidden=!!a;
+  byId("restart").textContent=local("Інший шлях ↻","Try another path ↻");
+  byId("language").textContent=local("EN","UA");
+  document.title=local("Школа громадянства","Civic School");
+  byId("note").textContent=local("Навчальна історія · Вигадана громада","Learning story · Fictional town");
+  const art=path.length<2?"meeting":path[0]==="A"?"seats":"stage";
+  for(const id of ["meeting","seats","stage"])byId(id).setAttribute("display",id===art?"inline":"none");
   theme(root.dataset.theme);
-  const nav=byId('nav');
-  nav.replaceChildren();
-  navigation(nav);
-  choose(current);
+  if(focus)byId("scene").focus();
 }
-function action(){
-  const box=byId('task'), out=byId('result');
-  const focus=[...box.querySelectorAll('button,input,summary')].indexOf(document.activeElement);
-  box.replaceChildren();
-  out.textContent='';
-  const i=current, n=points[i];
-  box.append(local('Де найбільше?','Which has the most?'));names().forEach((x,k)=>box.append(button(x,()=>out.textContent=(points[k]===Math.max(...points)?local('Так! ','Correct! '):local('Ще раз · ','Retry · '))+x+' '+points[k])));
-  if(focus>=0)box.querySelectorAll('button,input,summary')[focus]?.focus({preventScroll:true});
-}
+byId("language").onclick=()=>{root.lang=local("en","uk");render()};
+for(const key of ["A","B"])byId("choice"+key).onclick=()=>{path+=key;render(true)};
+byId("restart").onclick=()=>{path="";render(true)};
 render();

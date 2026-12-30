@@ -9,7 +9,6 @@
 12 Alumni Circle|Коло випускників|Reunions Зустрічі Clubs Клуби Projects Проєкти
 13 Academy Press|Вісник академії|Campus Кампус Research Дослідження Opinion Думки
 14 Memory Trail|Стежка пам’яті|Chapel Каплиця Monument Пам’ятник Grove Гай
-15 Civic School|Школа громадянства|Law Право Debate Дебати Media Медіа
 16 Sports Union|Спортивна спілка|Rowing Веслування Running Біг Swimming Плавання
 17 Restoration Lab|Реставраційна майстерня|Paper Папір Bronze Бронза Wood Дерево
 18 Service Voices|Голоси служби|Interviews Інтерв’ю Podcasts Подкасти Readings Читання
@@ -65,11 +64,9 @@
 74 Study Planner|План навчання|Review Повторення Practice Практика Exam Іспит
 75 Music Class|Музичний клас|Piano Фортепіано Violin Скрипка Guitar Гітара
 76 Code Camp|Табір коду|Markup Розмітка Styles Стилі Scripts Скрипти
-77 Book Club|Книжковий клуб|Fantasy Фентезі Mystery Детектив Memoirs Мемуари
 78 World Geography|Географія світу|Asia Азія Africa Африка Europe Європа
 79 Film Academy|Кіноакадемія|Script Сценарій Camera Камера Editing Монтаж
 80 Teacher Room|Учительська|Lessons Уроки Homework Завдання Grades Оцінки
-81 Folk Patterns|Народні візерунки|Stars Зірки Flowers Квіти Birds Птахи
 82 Dnipro Journey|Подорож Дніпром|Kyiv Київ Kaniv Канів Cherkasy Черкаси
 83 Pottery House|Дім гончарства|Bowls Миски Jugs Глечики Tiles Кахлі
 84 Ukrainian Stage|Українська сцена|Dance Танець Song Пісня Theatre Театр

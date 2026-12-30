@@ -1,1 +1,1 @@
-Explore Civic School with Column composition, Shuffle navigation and a Quiz tool. Use original artwork and fictional data.
+Illustrate a civic school comic about choosing the future of a shared public square. Provide two decisions, four endings, bilingual text and keyboard replay.

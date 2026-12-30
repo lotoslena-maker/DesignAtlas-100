@@ -1,1 +1,1 @@
-Explore Folk Patterns with Column composition, Tabs navigation and a Allocation tool. Use original artwork and fictional data.
+Build an original bilingual 9 by 9 cross-stitch sampler with optional reflected edits, keyboard navigation and a live repeating textile border.

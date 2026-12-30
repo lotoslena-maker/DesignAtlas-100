@@ -1,56 +1,8 @@
 "use strict";
-const title=[
-  "Народні візерунки",
-  "Folk Patterns"
-];
-const labels=[
-  [
-    "Зірки",
-    "Stars"
-  ],
-  [
-    "Квіти",
-    "Flowers"
-  ],
-  [
-    "Птахи",
-    "Birds"
-  ]
-];
-const points=[
-  33,
-  62,
-  91
-];
-const unit=[
-  " робіт",
-  " works"
-];
-function navigation(nav){
- function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-names().forEach((x,k)=>add(x,k))
-}
-function paintPanel(area,days,total){
-const grid=element('div');days.forEach((day,k)=>{const cell=element('div');cell.append(element('small',day),button(item(k),()=>choose(k),k===current));grid.append(cell)});area.append(grid);
-}
-const byId = id => document.getElementById(id);
-const root = document.documentElement;
-let lang = 0, current = 0;
-const saved = new Set();
-const values = [1,1,1];
-const local = (uk,en) => lang ? en : uk;
-const item = i => labels[i][lang];
-const names = () => [0,1,2].map(item);
-function amount(n){
-  const forms={
-    ' подій':['подія','події','event'], ' балів':['бал','бали','pt'],
-    ' зразків':['зразок','зразки','sample'], ' занять':['заняття','заняття','class'],
-    ' робіт':['робота','роботи','work'], ' фото':['фото','фото','photo']
-  }[unit[0]];
-  const rule=new Intl.PluralRules(root.lang).select(n);
-  if(lang)return n+(rule==='one'?' '+forms[2]:unit[1]);
-  return n+(rule==='one'?' '+forms[0]:rule==='few'?' '+forms[1]:unit[0]);
-}
+const root=document.documentElement;
+const byId=id=>document.getElementById(id);
+let lang=0;
+const local=(uk,en)=>lang?en:uk;
 function theme(value){
   root.dataset.theme = value === 'dark' ? 'dark' : 'light';
   byId('theme').textContent = root.dataset.theme === 'dark' ? local('Світла','Light') : local('Темна','Dark');
@@ -64,54 +16,69 @@ window.addEventListener('message',e=>{
 });
 byId('theme').onclick=()=>theme(root.dataset.theme==='dark'?'light':'dark');
 byId('language').onclick=()=>{lang=1-lang;render()};
-function button(label,fn,pressed){
-  const b=document.createElement('button');
-  b.textContent=label;
-  b.onclick=fn;
-  if(pressed!==undefined)b.setAttribute('aria-pressed',pressed);
+const original=[
+  '100010001',
+  '011101110',
+  '010010010',
+  '010111010',
+  '101101101',
+  '010111010',
+  '010010010',
+  '011101110',
+  '100010001'
+].join('');
+const pattern=Array.from(original,v=>v==="1");
+const mirror=byId("mirror");
+const tiles=Array.from({length:7},()=>{
+  const tile=document.createElement("div");
+  byId("cloth").append(tile);
+  return pattern.map(()=>tile.appendChild(document.createElement("i")));
+});
+const cells=pattern.map((_,i)=>{
+  const b=document.createElement("button");
+  b.tabIndex=i===0?0:-1;
+  b.id="cell-"+i;
+  b.onclick=()=>{
+    pattern[i]=!pattern[i];
+    if(mirror.checked)pattern[i+8-2*(i%9)]=pattern[i];
+    paint();
+  };
+  b.onfocus=()=>cells.forEach(cell=>cell.tabIndex=cell===b?0:-1);
+  b.onkeydown=e=>{
+    const target={
+      ArrowUp:i-9,ArrowDown:i+9,ArrowLeft:i%9?i-1:i,ArrowRight:i%9===8?i:i+1,
+      Home:i-i%9,End:i-i%9+8
+    }[e.key];
+    if(Number.isInteger(target)){
+      e.preventDefault();
+      cells[target]?.focus();
+    }
+  };
+  byId("grid").append(b);
   return b;
+});
+function paint(){
+  pattern.forEach((on,i)=>{
+    cells[i].setAttribute("aria-pressed",on);
+    tiles.forEach(tile=>tile[i].classList.toggle("on",on));
+  });
+  byId("filled").textContent=pattern.filter(Boolean).length;
 }
-function element(tag,text){
-  const node=document.createElement(tag);
-  if(text!==undefined)node.textContent=text;
-  return node;
-}
-function choose(i){
-  current=(i+3)%3;
-  byId('subject').textContent=item(current);
-  byId('score').textContent=amount(points[current]);
-  byId('art').style.transform='rotate('+current*120+'deg)';
-  byId('meter').style.width=points[current]+'%';
-  document.querySelectorAll('[data-index]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.index===current));
-  const control=byId('selector');
-  if(control)control.value=current;
-  const jump=document.querySelector('#nav input[type=number]');
-  if(jump)jump.value=current+1;
-  const area=byId('panel');
-  const active=area.contains(document.activeElement);
-  area.replaceChildren();
-  paintPanel(area,local(['Пн','Ср','Пт'],['Mon','Wed','Fri']),points.reduce((a,b)=>a+b));
-  if(active)(area.querySelector('button[aria-pressed=true]') || area.querySelector('button,input'))?.focus({preventScroll:true});
-  action();
-}
+byId("clear").onclick=()=>{pattern.fill(false);paint()};
+byId("restore").onclick=()=>{pattern.forEach((_,i)=>pattern[i]=original[i]==="1");paint()};
 function render(){
-  root.lang=local('uk','en');
-  document.title=byId('title').textContent=title[lang];
-  byId('language').textContent=local('EN','UA');
-  byId('note').textContent=local('Демо · умовні дані','Demo · illustrative data');
+  root.lang=local("uk","en");
+  byId("language").textContent=local("EN","UA");
   theme(root.dataset.theme);
-  const nav=byId('nav');
-  nav.replaceChildren();
-  navigation(nav);
-  choose(current);
-}
-function action(){
-  const box=byId('task'), out=byId('result');
-  const focus=[...box.querySelectorAll('button,input,summary')].indexOf(document.activeElement);
-  box.replaceChildren();
-  out.textContent='';
-  const i=current, n=points[i];
-  box.append(local('Вибрано','Selected'),button('−',()=>{values[i]=Math.max(0,values[i]-1);action()}),button('+',()=>{values[i]=Math.min(n,values[i]+1);action()}));out.textContent=values[i]+' / '+amount(n)+' · Σ '+values.reduce((a,b)=>a+b);
-  if(focus>=0)box.querySelectorAll('button,input,summary')[focus]?.focus({preventScroll:true});
+  document.title=document.querySelector("h1").textContent=local("Народні візерунки","Folk patterns");
+  byId("help").textContent=local("Натисніть клітинку, щоб додати або прибрати стібок. На клавіатурі використовуйте стрілки та пробіл.","Click a square to add or remove a stitch. Use arrow keys to move and Space to toggle.");
+  byId("sym").textContent=local("Віддзеркалювати зміни","Mirror edits");
+  byId("clear").textContent=local("Очистити","Clear");
+  byId("restore").textContent=local("Відновити","Restore");
+  byId("repeat").textContent=local("ОРНАМЕНТ НА ТКАНИНІ","REPEATING BORDER");
+  byId("label").textContent=local("Стібків","Stitches");
+  byId("grid").setAttribute("aria-label",local("Полотно","Canvas"));
+  cells.forEach((b,i)=>b.setAttribute("aria-label",local("Рядок ","Row ")+(Math.floor(i/9)+1)+local(", стовпець ",", column ")+(i%9+1)));
 }
 render();
+paint();

@@ -1,3 +1,3 @@
 # Folk Patterns
 
-Serve index.html over local HTTP. Try Tabs and Allocation in both languages. State resets on reload.
+Serve locally over HTTP. Clear the canvas, then Tab into the grid. Use arrows to navigate and Space to toggle. Home and End move to row edges. Mirroring applies to subsequent edits. Restore resets the motif. Changes are held only until reload.

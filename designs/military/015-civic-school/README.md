@@ -1,3 +1,1 @@
-# Civic School
-
-Serve index.html over local HTTP. Try Shuffle and Quiz in both languages. State resets on reload.
+Open index.html. Use Tab and Enter to try AA, AB, BA and BB. Restart after each ending. Switching language or theme preserves the chapter.

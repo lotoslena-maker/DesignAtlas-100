@@ -654,22 +654,22 @@
     "category": "military",
     "subcategory": "",
     "country": "International",
-    "style": "Column",
+    "style": "Civic comic",
     "status": "candidate",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
-      "uk": "Школа громадянства · Право / Дебати / Медіа",
-      "en": "Civic School · Law / Debate / Media"
+      "uk": "Проведіть шкільний проєкт від обговорення міської площі до одного з чотирьох фіналів.",
+      "en": "Guide a school project through a town square debate with four possible endings."
     },
     "languages": [
       "uk",
       "en"
     ],
     "features": [
-      "Quiz",
-      "Shuffle",
+      "branching-story",
+      "replay",
       "theme-toggle",
       "language-toggle"
     ],
@@ -677,19 +677,19 @@
     "preview": "designs/military/015-civic-school/screen.png",
     "passport": "designs/military/015-civic-school/DESIGN.md",
     "palette": [
-      "#f7f7f7",
-      "#181921",
-      "#252525"
+      "#ffe148",
+      "#161830",
+      "#fff5d1"
     ],
     "uniqueness": {
-      "composition": "Column",
-      "typography": "system-ui font-style:italic",
-      "navigation": "Shuffle",
-      "interaction": "Quiz",
-      "illustration": 7,
-      "components": "Schedule",
-      "responsive": "Tool first",
-      "style": "Gallery wall"
+      "composition": "Comic strip over a decision panel with tilted chapter stamp",
+      "typography": "Heavy tightly tracked newspaper headlines and ticket numerals",
+      "navigation": "Two sequential choices then a replay loop",
+      "components": "Town scene with outcome-specific street furniture and dialogue choices",
+      "interaction": "Branching civic deliberation and consequence comparison",
+      "responsive": "Mobile crop centers the square over stacked options",
+      "style": "Thick ink contours and offset block shadows",
+      "architecture": "Seven narrative nodes mapping public participation to outcomes"
     }
   },
   {
@@ -3510,42 +3510,43 @@
     "category": "education",
     "subcategory": "",
     "country": "International",
-    "style": "Poster",
+    "style": "Microfiction shelf",
     "status": "candidate",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
-      "uk": "Книжковий клуб · Фентезі / Детектив / Мемуари",
-      "en": "Book Club · Fantasy / Mystery / Memoirs"
+      "uk": "Три авторські мініатюри, запитання для обговорення й вибір книжки місяця.",
+      "en": "Read three original stories, reveal discussion prompts and vote for the next book."
     },
     "languages": [
       "uk",
       "en"
     ],
     "features": [
-      "Threshold",
-      "Cycle",
-      "theme-toggle",
-      "language-toggle"
+      "shelf",
+      "discussion",
+      "single-vote",
+      "language-toggle",
+      "theme-toggle"
     ],
     "entry": "designs/education/077-book-club/index.html",
     "preview": "designs/education/077-book-club/screen.png",
     "passport": "designs/education/077-book-club/DESIGN.md",
     "palette": [
-      "#def9fa",
-      "#181921",
-      "#035464"
+      "#f7f2e7",
+      "#262427",
+      "#803d27"
     ],
     "uniqueness": {
-      "composition": "Poster",
-      "typography": "Georgia letter-spacing:.02em",
-      "navigation": "Cycle",
-      "interaction": "Threshold",
-      "illustration": 10,
-      "components": "Ratio",
-      "responsive": "Tool first",
-      "style": "Mosaic"
+      "composition": "Physical shelf over a split reading spread",
+      "typography": "Serif drop cap and cover titles",
+      "navigation": "Illustrated covers directly select a reading",
+      "components": "Shelf, reader, discussion disclosure and vote receipt",
+      "interaction": "Transfer or withdraw a single local vote",
+      "responsive": "Compact row of covers with one-column reading",
+      "architecture": "Story, discussion, then monthly choice",
+      "style": "Printed bindings with geometric illustrations"
     }
   },
   {
@@ -3694,42 +3695,43 @@
     "category": "patriotic",
     "subcategory": "",
     "country": "International",
-    "style": "Column",
+    "style": "Cross-stitch sampler",
     "status": "candidate",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "author": "DesignAtlas 100",
     "license": "Original, owner approval pending",
     "description": {
-      "uk": "Народні візерунки · Зірки / Квіти / Птахи",
-      "en": "Folk Patterns · Stars / Flowers / Birds"
+      "uk": "Вишивайте стібки на сітці 9 × 9, віддзеркалюйте зміни й переглядайте орнамент на тканині.",
+      "en": "Edit a 9 × 9 motif, mirror stitches and see a repeating textile border."
     },
     "languages": [
       "uk",
       "en"
     ],
     "features": [
-      "Allocation",
-      "Tabs",
-      "theme-toggle",
-      "language-toggle"
+      "editable-grid",
+      "mirror-edits",
+      "live-border",
+      "language-toggle",
+      "theme-toggle"
     ],
     "entry": "designs/patriotic/081-folk-patterns/index.html",
     "preview": "designs/patriotic/081-folk-patterns/screen.png",
     "passport": "designs/patriotic/081-folk-patterns/DESIGN.md",
     "palette": [
-      "#e7f6ef",
-      "#181921",
-      "#065744"
+      "#fff7e8",
+      "#102d38",
+      "#ad1730"
     ],
     "uniqueness": {
-      "composition": "Column",
-      "typography": "Arial text-transform:uppercase",
-      "navigation": "Tabs",
-      "interaction": "Allocation",
-      "illustration": 3,
-      "components": "Calendar",
-      "responsive": "Split toolbar",
-      "style": "Ribbon"
+      "composition": "Tool column beside square sampler above a continuous woven border",
+      "typography": "Heavy tightly spaced rounded system headings and monospaced captions",
+      "navigation": "Roving cell focus with directional keys and row boundaries",
+      "interaction": "Toggle individual or mirrored stitches and preview repeated motifs",
+      "components": "Cross-stitch matrix, reflection checkbox and repeated textile swatches",
+      "responsive": "Controls above a touch canvas with three repeats instead of seven",
+      "style": "Red thread on warm flax cross-stitch",
+      "architecture": "Editing controls to motif matrix to textile output"
     }
   },
   {

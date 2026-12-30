@@ -6,22 +6,22 @@
   "category": "military",
   "subcategory": "",
   "country": "International",
-  "style": "Column",
+  "style": "Civic comic",
   "status": "candidate",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": "DesignAtlas 100",
   "license": "Original, owner approval pending",
   "description": {
-    "uk": "Школа громадянства · Право / Дебати / Медіа",
-    "en": "Civic School · Law / Debate / Media"
+    "uk": "Проведіть шкільний проєкт від обговорення міської площі до одного з чотирьох фіналів.",
+    "en": "Guide a school project through a town square debate with four possible endings."
   },
   "languages": [
     "uk",
     "en"
   ],
   "features": [
-    "Quiz",
-    "Shuffle",
+    "branching-story",
+    "replay",
     "theme-toggle",
     "language-toggle"
   ],
@@ -29,18 +29,18 @@
   "preview": "designs/military/015-civic-school/screen.png",
   "passport": "designs/military/015-civic-school/DESIGN.md",
   "palette": [
-    "#f7f7f7",
-    "#181921",
-    "#252525"
+    "#ffe148",
+    "#161830",
+    "#fff5d1"
   ],
   "uniqueness": {
-    "composition": "Column",
-    "typography": "system-ui font-style:italic",
-    "navigation": "Shuffle",
-    "interaction": "Quiz",
-    "illustration": 7,
-    "components": "Schedule",
-    "responsive": "Tool first",
-    "style": "Gallery wall"
+    "composition": "Comic strip over a decision panel with tilted chapter stamp",
+    "typography": "Heavy tightly tracked newspaper headlines and ticket numerals",
+    "navigation": "Two sequential choices then a replay loop",
+    "components": "Town scene with outcome-specific street furniture and dialogue choices",
+    "interaction": "Branching civic deliberation and consequence comparison",
+    "responsive": "Mobile crop centers the square over stacked options",
+    "style": "Thick ink contours and offset block shadows",
+    "architecture": "Seven narrative nodes mapping public participation to outcomes"
   }
 }

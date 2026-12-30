@@ -1,14 +1,12 @@
-# 077 · Книжковий клуб / Book Club
+# Book Club / 077
 
-Book Club · Fantasy / Mystery / Memoirs
+- composition — Physical shelf over a split reading spread
+- typography — Serif drop cap and cover titles
+- navigation — Illustrated covers directly select a reading
+- components — Shelf, reader, discussion disclosure and vote receipt
+- interaction — Transfer or withdraw a single local vote
+- responsive — Compact row of covers with one-column reading
+- architecture — Story, discussion, then monthly choice
+- style — Printed bindings with geometric illustrations
 
-- composition: Poster
-- typography: Georgia letter-spacing:.02em
-- navigation: Cycle
-- interaction: Threshold
-- illustration: 10
-- components: Ratio
-- responsive: Tool first
-- style: Mosaic
-
-Shared collection runtime. Independent review pending.
+Candidate pending independent acceptance.

@@ -6,41 +6,42 @@
   "category": "patriotic",
   "subcategory": "",
   "country": "International",
-  "style": "Column",
+  "style": "Cross-stitch sampler",
   "status": "candidate",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": "DesignAtlas 100",
   "license": "Original, owner approval pending",
   "description": {
-    "uk": "Народні візерунки · Зірки / Квіти / Птахи",
-    "en": "Folk Patterns · Stars / Flowers / Birds"
+    "uk": "Вишивайте стібки на сітці 9 × 9, віддзеркалюйте зміни й переглядайте орнамент на тканині.",
+    "en": "Edit a 9 × 9 motif, mirror stitches and see a repeating textile border."
   },
   "languages": [
     "uk",
     "en"
   ],
   "features": [
-    "Allocation",
-    "Tabs",
-    "theme-toggle",
-    "language-toggle"
+    "editable-grid",
+    "mirror-edits",
+    "live-border",
+    "language-toggle",
+    "theme-toggle"
   ],
   "entry": "designs/patriotic/081-folk-patterns/index.html",
   "preview": "designs/patriotic/081-folk-patterns/screen.png",
   "passport": "designs/patriotic/081-folk-patterns/DESIGN.md",
   "palette": [
-    "#e7f6ef",
-    "#181921",
-    "#065744"
+    "#fff7e8",
+    "#102d38",
+    "#ad1730"
   ],
   "uniqueness": {
-    "composition": "Column",
-    "typography": "Arial text-transform:uppercase",
-    "navigation": "Tabs",
-    "interaction": "Allocation",
-    "illustration": 3,
-    "components": "Calendar",
-    "responsive": "Split toolbar",
-    "style": "Ribbon"
+    "composition": "Tool column beside square sampler above a continuous woven border",
+    "typography": "Heavy tightly spaced rounded system headings and monospaced captions",
+    "navigation": "Roving cell focus with directional keys and row boundaries",
+    "interaction": "Toggle individual or mirrored stitches and preview repeated motifs",
+    "components": "Cross-stitch matrix, reflection checkbox and repeated textile swatches",
+    "responsive": "Controls above a touch canvas with three repeats instead of seven",
+    "style": "Red thread on warm flax cross-stitch",
+    "architecture": "Editing controls to motif matrix to textile output"
   }
 }

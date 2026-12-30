@@ -1,1 +1,1 @@
-Explore Book Club with Poster composition, Cycle navigation and a Threshold tool. Use original artwork and fictional data.
+Design a bilingual microfiction shelf with original geometric covers and a reversible local vote.

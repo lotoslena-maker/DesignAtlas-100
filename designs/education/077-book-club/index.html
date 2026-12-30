@@ -2,9 +2,19 @@
 <html lang="uk" data-theme="light"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Книжковий клуб</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script></head>
-<body><header><strong>077 / BOOK CLUB</strong><button id="language">EN</button><button id="theme">Темна</button></header>
-<main><h1 id="title">Книжковий клуб</h1><nav id="nav"></nav>
-<figure><div id="art"><svg viewBox="-165 -165 330 330" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4"><g transform="rotate(0) scale(1.0)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(23) scale(0.954)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(46) scale(0.908)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(69) scale(0.862)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(92) scale(0.8160000000000001)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(115) scale(0.77)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(138) scale(0.724)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(161) scale(0.6779999999999999)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(184) scale(0.632)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(207) scale(0.5860000000000001)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(230) scale(0.54)"><circle cy="-110" r="40"/><circle r="64"/></g><g transform="rotate(253) scale(0.494)"><circle cy="-110" r="40"/><circle r="64"/></g></svg></div><div id="panel" class="Ratio"></div></figure>
-<article aria-live="polite"><h2 id="subject"></h2><div id="score"></div><div id="meter"></div></article>
-<section><div id="task"></div><output id="result"></output></section></main>
-<footer id="note"></footer></body></html>
+<body>
+<header><b>❦ 77</b><span data-en="A small press">Мала друкарня</span><button id="language">EN</button><button id="theme">Темна</button></header>
+<main>
+<h1 data-en="Book club">Книжковий клуб</h1>
+<p data-en="Read a sample, then cast one vote for next month’s book.">Прочитайте уривок і віддайте один голос за книжку наступного місяця.</p>
+<div id="shelf">
+<button id="sea" data-en="Salt under the door">Сіль під дверима</button>
+<button id="roof" data-en="A rooftop orchard">Сад на даху</button>
+<button id="night" data-en="The last tram">Останній трамвай</button>
+</div>
+<article aria-live="polite">
+<div><small id="edition"></small><h2 id="title"></h2><button id="vote"></button></div>
+<div><p id="sample"></p><button id="more" data-en="Discussion question">Питання до зустрічі</button><p id="question" hidden></p></div>
+</article>
+<footer><span data-en="Local simulation · Original microfiction">Локальна симуляція · Авторська мікропроза</span><strong id="selection" role="status"></strong></footer>
+</main></body></html>

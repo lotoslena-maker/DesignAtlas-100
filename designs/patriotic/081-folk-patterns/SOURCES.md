@@ -1,1 +1,1 @@
-081 · DesignAtlas original procedural SVG and code from scripts/collection. Fictional works counts. No external assets. Rights pending owner confirmation.
+Original cross-stitch geometry and motif for DesignAtlas 100. No historical attribution claimed. System fonts and local code. No third-party assets. License pending owner approval.

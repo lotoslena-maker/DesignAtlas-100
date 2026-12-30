@@ -6,41 +6,42 @@
   "category": "education",
   "subcategory": "",
   "country": "International",
-  "style": "Poster",
+  "style": "Microfiction shelf",
   "status": "candidate",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": "DesignAtlas 100",
   "license": "Original, owner approval pending",
   "description": {
-    "uk": "Книжковий клуб · Фентезі / Детектив / Мемуари",
-    "en": "Book Club · Fantasy / Mystery / Memoirs"
+    "uk": "Три авторські мініатюри, запитання для обговорення й вибір книжки місяця.",
+    "en": "Read three original stories, reveal discussion prompts and vote for the next book."
   },
   "languages": [
     "uk",
     "en"
   ],
   "features": [
-    "Threshold",
-    "Cycle",
-    "theme-toggle",
-    "language-toggle"
+    "shelf",
+    "discussion",
+    "single-vote",
+    "language-toggle",
+    "theme-toggle"
   ],
   "entry": "designs/education/077-book-club/index.html",
   "preview": "designs/education/077-book-club/screen.png",
   "passport": "designs/education/077-book-club/DESIGN.md",
   "palette": [
-    "#def9fa",
-    "#181921",
-    "#035464"
+    "#f7f2e7",
+    "#262427",
+    "#803d27"
   ],
   "uniqueness": {
-    "composition": "Poster",
-    "typography": "Georgia letter-spacing:.02em",
-    "navigation": "Cycle",
-    "interaction": "Threshold",
-    "illustration": 10,
-    "components": "Ratio",
-    "responsive": "Tool first",
-    "style": "Mosaic"
+    "composition": "Physical shelf over a split reading spread",
+    "typography": "Serif drop cap and cover titles",
+    "navigation": "Illustrated covers directly select a reading",
+    "components": "Shelf, reader, discussion disclosure and vote receipt",
+    "interaction": "Transfer or withdraw a single local vote",
+    "responsive": "Compact row of covers with one-column reading",
+    "architecture": "Story, discussion, then monthly choice",
+    "style": "Printed bindings with geometric illustrations"
   }
 }
