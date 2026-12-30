@@ -21,12 +21,12 @@
   ],
   "features": [
     "Notebook",
-    "Cycle",
+    "History",
     "theme-toggle",
     "language-toggle"
   ],
   "entry": "designs/military/027-family-centre/index.html",
-  "preview": "designs/military/027-family-centre/preview.svg",
+  "preview": "designs/military/027-family-centre/screen.png",
   "passport": "designs/military/027-family-centre/DESIGN.md",
   "palette": [
     "#f2edfc",
@@ -36,7 +36,7 @@
   "uniqueness": {
     "composition": "Rail",
     "typography": "monospace letter-spacing:-.08em",
-    "navigation": "Cycle",
+    "navigation": "History",
     "interaction": "Notebook",
     "illustration": 0,
     "components": "Abacus",

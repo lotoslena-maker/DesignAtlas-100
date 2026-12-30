@@ -20,13 +20,13 @@
     "en"
   ],
   "features": [
-    "Pairing",
-    "Stepper",
+    "Fare calculator",
+    "Itinerary",
     "theme-toggle",
     "language-toggle"
   ],
   "entry": "designs/analytics/042-city-pulse/index.html",
-  "preview": "designs/analytics/042-city-pulse/preview.svg",
+  "preview": "designs/analytics/042-city-pulse/screen.png",
   "passport": "designs/analytics/042-city-pulse/DESIGN.md",
   "palette": [
     "#faf4eb",
@@ -36,8 +36,8 @@
   "uniqueness": {
     "composition": "Console",
     "typography": "Arial text-transform:uppercase",
-    "navigation": "Stepper",
-    "interaction": "Pairing",
+    "navigation": "Itinerary",
+    "interaction": "Fare calculator",
     "illustration": 7,
     "components": "Abacus",
     "responsive": "Compact banner"

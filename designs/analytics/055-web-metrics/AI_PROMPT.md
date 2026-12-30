@@ -1,1 +1,1 @@
-Explore Web Metrics with Poster composition, Shuffle navigation and a Proportion tool. Use original artwork and fictional data.
+Explore Web Metrics with Poster composition, Select navigation and a Conversion estimate tool. Use original artwork and fictional data.

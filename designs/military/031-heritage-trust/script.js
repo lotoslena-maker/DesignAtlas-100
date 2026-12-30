@@ -28,10 +28,10 @@ const unit=[
 ];
 function navigation(nav){
  function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-names().forEach((x,k)=>add(x,k))
+const history=[];const back=button(local('Повернутися','Go back'),()=>{if(history.length)choose(history.pop());draw();back.disabled=!history.length;if(back.disabled)links.querySelector("button").focus()});back.disabled=true;const links=element('div');function visit(k){history.push(current);back.disabled=false;choose(k);draw();links.querySelector('button').focus()}function draw(){links.replaceChildren();names().forEach((name,k)=>{if(k!==current)links.append(button('↗ '+name,()=>visit(k)))})}draw();nav.append(links,back)
 }
 function paintPanel(area,days,total){
-const table=element('table');const row=table.insertRow();[local('Тема','Topic'),local('Значення','Value'),'%'].forEach(x=>row.append(element('th',x)));names().forEach((name,k)=>{const r=table.insertRow();r.append(element('th',name),element('td',points[k]),element('td',Math.round(100*points[k]/total)+'%'))});area.append(table);
+const view=element('div');const records=[[local('Листи','Letters'),local('Рукописи','Manuscripts')],[local('Ратуша','Town hall'),local('Читальня','Reading room')],[local('Графіка','Graphics'),local('Афіші','Playbills')]][current];let page=0;function show(){view.replaceChildren(element('small','HT / 0'+(current+1)+' · '+(page+1)+'/2'),element('strong',records[page]),element('p',String(1910+current*13+page*4)))}show();area.append(view,button(local('Наступний запис','Next record'),()=>{page=1-page;show()}));
 }
 const byId = id => document.getElementById(id);
 const root = document.documentElement;

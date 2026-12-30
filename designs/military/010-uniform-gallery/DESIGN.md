@@ -5,7 +5,7 @@ Uniform Gallery · Wool / Linen / Silk
 - composition: Folio
 - typography: Arial text-transform:uppercase
 - navigation: Alphabet
-- interaction: Proportion
+- interaction: Fabric sample
 - illustration: 10
 - components: Timeline
 - responsive: Journal

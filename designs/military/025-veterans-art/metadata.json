@@ -21,12 +21,12 @@
   ],
   "features": [
     "Allocation",
-    "Shuffle",
+    "Deck",
     "theme-toggle",
     "language-toggle"
   ],
   "entry": "designs/military/025-veterans-art/index.html",
-  "preview": "designs/military/025-veterans-art/preview.svg",
+  "preview": "designs/military/025-veterans-art/screen.png",
   "passport": "designs/military/025-veterans-art/DESIGN.md",
   "palette": [
     "#eef3fe",
@@ -36,7 +36,7 @@
   "uniqueness": {
     "composition": "Panorama",
     "typography": "Georgia font-style:italic",
-    "navigation": "Shuffle",
+    "navigation": "Deck",
     "interaction": "Allocation",
     "illustration": 9,
     "components": "Compare",

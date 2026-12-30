@@ -20,13 +20,13 @@
     "en"
   ],
   "features": [
-    "Share",
+    "Recall test",
     "Cycle",
     "theme-toggle",
     "language-toggle"
   ],
   "entry": "designs/science/057-neural-atlas/index.html",
-  "preview": "designs/science/057-neural-atlas/preview.svg",
+  "preview": "designs/science/057-neural-atlas/screen.png",
   "passport": "designs/science/057-neural-atlas/DESIGN.md",
   "palette": [
     "#f7f7f7",
@@ -37,7 +37,7 @@
     "composition": "Ledger",
     "typography": "Georgia font-style:italic",
     "navigation": "Cycle",
-    "interaction": "Share",
+    "interaction": "Recall test",
     "illustration": 6,
     "components": "Search",
     "responsive": "Chapter"

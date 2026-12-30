@@ -26,7 +26,7 @@
     "language-toggle"
   ],
   "entry": "designs/analytics/050-orchard-yield/index.html",
-  "preview": "designs/analytics/050-orchard-yield/preview.svg",
+  "preview": "designs/analytics/050-orchard-yield/screen.png",
   "passport": "designs/analytics/050-orchard-yield/DESIGN.md",
   "palette": [
     "#fffaf2",

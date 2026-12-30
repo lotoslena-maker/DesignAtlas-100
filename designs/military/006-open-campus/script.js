@@ -28,7 +28,7 @@ const unit=[
 ];
 function navigation(nav){
  function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-const sorted=[...points].sort((a,b)=>a-b);const move=step=>choose(points.indexOf(sorted[(sorted.indexOf(points[current])+step+3)%3]));nav.append(button(local('↓ Менше','↓ Lower'),()=>move(-1)),element('span',local('За значенням','By value')),button(local('↑ Більше','↑ Higher'),()=>move(1)))
+const itinerary=[];const log=element('small');const advance=button(local('Додати зупинку','Add stop'),()=>{itinerary.push(item(current));log.textContent=itinerary.join(' → ');choose(current+1);advance.disabled=itinerary.length===3});nav.append(advance,button(local('Очистити маршрут','Clear route'),()=>{itinerary.length=0;log.textContent='';advance.disabled=false;choose(0)}),log)
 }
 function paintPanel(area,days,total){
 const select=element('select');select.setAttribute('aria-label',local('Інша тема','Other topic'));names().forEach((name,k)=>{if(k!==current)select.add(new Option(name,k))});const delta=element('strong');select.onchange=()=>{const n=points[current]-points[+select.value];delta.textContent=(n>0?'+':'')+amount(n)};area.append(element('span',item(current)+' vs '),select,delta);select.onchange();
@@ -111,7 +111,7 @@ function action(){
   box.replaceChildren();
   out.textContent='';
   const i=current, n=points[i];
-  box.append(local('Де найбільше?','Which has the most?'));names().forEach((x,k)=>box.append(button(x,()=>out.textContent=(points[k]===Math.max(...points)?local('Так! ','Correct! '):local('Ще раз · ','Retry · '))+x+' '+points[k])));
+  box.append(button(local('Обрати час','Choose a slot'),()=>{values[i]=values[i]%3+1;out.textContent=item(i)+' · '+(8+values[i]*2)+':00–'+(9+values[i]*2)+':00'}));
   if(focus>=0)box.querySelectorAll('button,input,summary')[focus]?.focus({preventScroll:true});
 }
 render();

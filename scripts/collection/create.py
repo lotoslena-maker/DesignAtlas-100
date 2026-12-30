@@ -49,9 +49,21 @@ def create(record):
     if num==48:
         panel,body=rows('panels')[1]
     mobile,order,rules=rows('mobile')[(b+a*8)%11]
+    if num==31:
+        panel,body=rows('panels')[11]
+    mobile_override={6:11,13:12,23:13,37:11}
+    if num in mobile_override:
+        mobile,order,rules=rows('mobile')[mobile_override[num]]
     style,grid,extra=rows('layouts')[layout]
     control,navjs=rows('nav')[nav]
+    workflows={6:11,13:12,17:15,18:15,25:13,27:12,31:12,32:14,42:11,51:11,55:2,82:11}
+    if num in workflows:
+        control,navjs=rows('nav')[workflows[num]]
     feature,action=rows('actions')[task]
+    for line in read('special.txt').splitlines():
+        key,name,code_js=line.split('|',2)
+        if int(key)==num:
+            feature,action=name,code_js
     family=['Georgia','Arial','monospace','system-ui','serif','Arial','Georgia','monospace','system-ui','serif','Arial'][font]
     fontcss=['font-style:italic','font-weight:900','letter-spacing:-.08em','font-weight:300','text-transform:uppercase','font-weight:400','letter-spacing:.02em','text-transform:uppercase','font-style:italic','font-weight:400','text-transform:uppercase'][font]
     corners=['0','6px','18px','42px','0 32px','20px 0','3px','10px 30px','40px 5px','15%','12px'][edge]

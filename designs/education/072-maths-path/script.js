@@ -111,7 +111,7 @@ function action(){
   box.replaceChildren();
   out.textContent='';
   const i=current, n=points[i];
-  box.append(local('Вибрано','Selected'),button('−',()=>{values[i]=Math.max(0,values[i]-1);action()}),button('+',()=>{values[i]=Math.min(n,values[i]+1);action()}));out.textContent=values[i]+' / '+amount(n)+' · Σ '+values.reduce((a,b)=>a+b);
+  const x=2+i*4,y=3+i;box.append(x+' × '+y+' = ');[x*y+1,x*y,x*y-1].forEach(answer=>box.append(button(answer,()=>out.textContent=answer===x*y?local('Правильно','Correct'):local('Ще раз','Try again'))));
   if(focus>=0)box.querySelectorAll('button,input,summary')[focus]?.focus({preventScroll:true});
 }
 render();

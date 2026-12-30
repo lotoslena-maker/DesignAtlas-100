@@ -4,7 +4,7 @@ Veterans Art · Prints / Ceramics / Photos
 
 - composition: Panorama
 - typography: Georgia font-style:italic
-- navigation: Shuffle
+- navigation: Deck
 - interaction: Allocation
 - illustration: 9
 - components: Compare

@@ -4,10 +4,10 @@ Open Campus · Library / Hall / Garden
 
 - composition: Billboard
 - typography: Georgia letter-spacing:.02em
-- navigation: Extremes
-- interaction: Quiz
+- navigation: Itinerary
+- interaction: Visit time
 - illustration: 6
 - components: Compare
-- responsive: Reading order
+- responsive: Field notebook
 
 Shared collection runtime. Independent review pending.

@@ -28,7 +28,7 @@ const unit=[
 ];
 function navigation(nav){
  function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-nav.append(button(local('Інша тема ↗','Surprise me ↗'),()=>choose(current+1+Math.floor(Math.random()*2))))
+const s=document.createElement('select');s.id='selector';s.setAttribute('aria-label',title[lang]);names().forEach((x,k)=>s.add(new Option(x,k)));s.onchange=()=>choose(+s.value);nav.append(s)
 }
 function paintPanel(area,days,total){
 names().forEach((name,k)=>{const bar=element('div');bar.append(element('span',name+' · '+points[k]));const fill=element('i');fill.style.width=points[k]+'%';bar.append(fill);area.append(bar)});
@@ -111,7 +111,7 @@ function action(){
   box.replaceChildren();
   out.textContent='';
   const i=current, n=points[i];
-  box.append(button(local('Частка від суми','Share of total'),()=>{values[0]*=-1;action()},values[0]<0));const sum=points.reduce((a,b)=>a+b);out.textContent=item(i)+' · '+(values[0]<0?(100*n/sum).toFixed(1)+'%':n+' / '+sum);
+  const visits=element('input');visits.type='number';visits.min=100;visits.max=100000;visits.value=1000;const l=element('label',local('Сеанси ','Sessions '));l.append(visits);box.append(l);visits.oninput=()=>out.textContent=visits.value && visits.checkValidity()?item(i)+' · '+(n*100/visits.value).toFixed(2)+'%':'—';visits.oninput();
   if(focus>=0)box.querySelectorAll('button,input,summary')[focus]?.focus({preventScroll:true});
 }
 render();

@@ -4,7 +4,7 @@ Restoration Lab · Paper / Bronze / Wood
 
 - composition: Billboard
 - typography: Arial text-transform:uppercase
-- navigation: Cycle
+- navigation: Queue
 - interaction: Progress
 - illustration: 9
 - components: Histogram

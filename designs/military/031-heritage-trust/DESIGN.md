@@ -4,10 +4,10 @@ Heritage Trust · Archives / Buildings / Exhibitions
 
 - composition: Console
 - typography: Georgia letter-spacing:.02em
-- navigation: Tabs
+- navigation: History
 - interaction: Ranking
 - illustration: 4
-- components: Leaderboard
+- components: Collection
 - responsive: Index
 
 Shared collection runtime. Independent review pending.

@@ -28,7 +28,7 @@ const unit=[
 ];
 function navigation(nav){
  function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-nav.append(button(local('Наступна тема ↻','Cycle topics ↻'),()=>choose(current+1)))
+const history=[];const back=button(local('Повернутися','Go back'),()=>{if(history.length)choose(history.pop());draw();back.disabled=!history.length;if(back.disabled)links.querySelector("button").focus()});back.disabled=true;const links=element('div');function visit(k){history.push(current);back.disabled=false;choose(k);draw();links.querySelector('button').focus()}function draw(){links.replaceChildren();names().forEach((name,k)=>{if(k!==current)links.append(button('↗ '+name,()=>visit(k)))})}draw();nav.append(links,back)
 }
 function paintPanel(area,days,total){
 const board=element('div');board.setAttribute('aria-hidden','true');for(let i=0;i<100;i++)board.append(element(i<points[current]?'b':'i'));area.append(board,element('span',points[current]+' / 100'));

@@ -21,12 +21,12 @@
   ],
   "features": [
     "Progress",
-    "Stepper",
+    "Itinerary",
     "theme-toggle",
     "language-toggle"
   ],
   "entry": "designs/patriotic/082-dnipro-journey/index.html",
-  "preview": "designs/patriotic/082-dnipro-journey/preview.svg",
+  "preview": "designs/patriotic/082-dnipro-journey/screen.png",
   "passport": "designs/patriotic/082-dnipro-journey/DESIGN.md",
   "palette": [
     "#ffecec",
@@ -36,7 +36,7 @@
   "uniqueness": {
     "composition": "Rail",
     "typography": "Georgia font-style:italic",
-    "navigation": "Stepper",
+    "navigation": "Itinerary",
     "interaction": "Progress",
     "illustration": 4,
     "components": "Timeline",

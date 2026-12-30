@@ -8,6 +8,6 @@ Memorial Park · Oaks / Fountains / Arches
 - interaction: Breakdown
 - illustration: 7
 - components: Search
-- responsive: Reading order
+- responsive: Trail
 
 Shared collection runtime. Independent review pending.

@@ -21,12 +21,12 @@
   ],
   "features": [
     "Ranking",
-    "Tabs",
+    "History",
     "theme-toggle",
     "language-toggle"
   ],
   "entry": "designs/military/031-heritage-trust/index.html",
-  "preview": "designs/military/031-heritage-trust/preview.svg",
+  "preview": "designs/military/031-heritage-trust/screen.png",
   "passport": "designs/military/031-heritage-trust/DESIGN.md",
   "palette": [
     "#f7f7f7",
@@ -36,10 +36,10 @@
   "uniqueness": {
     "composition": "Console",
     "typography": "Georgia letter-spacing:.02em",
-    "navigation": "Tabs",
+    "navigation": "History",
     "interaction": "Ranking",
     "illustration": 4,
-    "components": "Leaderboard",
+    "components": "Collection",
     "responsive": "Index"
   }
 }

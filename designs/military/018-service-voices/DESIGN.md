@@ -4,7 +4,7 @@ Service Voices · Interviews / Podcasts / Readings
 
 - composition: Dossier
 - typography: Georgia font-style:italic
-- navigation: Legend
+- navigation: Queue
 - interaction: Notebook
 - illustration: 10
 - components: Carousel

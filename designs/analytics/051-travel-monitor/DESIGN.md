@@ -4,7 +4,7 @@ Travel Monitor · Rail / Air / Sea
 
 - composition: Dossier
 - typography: Arial font-weight:900
-- navigation: Tabs
+- navigation: Itinerary
 - interaction: Pairing
 - illustration: 8
 - components: Histogram

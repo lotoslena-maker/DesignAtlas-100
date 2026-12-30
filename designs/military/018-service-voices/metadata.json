@@ -21,12 +21,12 @@
   ],
   "features": [
     "Notebook",
-    "Legend",
+    "Queue",
     "theme-toggle",
     "language-toggle"
   ],
   "entry": "designs/military/018-service-voices/index.html",
-  "preview": "designs/military/018-service-voices/preview.svg",
+  "preview": "designs/military/018-service-voices/screen.png",
   "passport": "designs/military/018-service-voices/DESIGN.md",
   "palette": [
     "#e7f6ef",
@@ -36,7 +36,7 @@
   "uniqueness": {
     "composition": "Dossier",
     "typography": "Georgia font-style:italic",
-    "navigation": "Legend",
+    "navigation": "Queue",
     "interaction": "Notebook",
     "illustration": 10,
     "components": "Carousel",

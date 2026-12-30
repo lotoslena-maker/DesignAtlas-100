@@ -4,7 +4,7 @@ Dnipro Journey · Kyiv / Kaniv / Cherkasy
 
 - composition: Rail
 - typography: Georgia font-style:italic
-- navigation: Stepper
+- navigation: Itinerary
 - interaction: Progress
 - illustration: 4
 - components: Timeline

@@ -20,13 +20,13 @@
     "en"
   ],
   "features": [
-    "Quiz",
-    "Extremes",
+    "Visit time",
+    "Itinerary",
     "theme-toggle",
     "language-toggle"
   ],
   "entry": "designs/military/006-open-campus/index.html",
-  "preview": "designs/military/006-open-campus/preview.svg",
+  "preview": "designs/military/006-open-campus/screen.png",
   "passport": "designs/military/006-open-campus/DESIGN.md",
   "palette": [
     "#f2edfc",
@@ -36,10 +36,10 @@
   "uniqueness": {
     "composition": "Billboard",
     "typography": "Georgia letter-spacing:.02em",
-    "navigation": "Extremes",
-    "interaction": "Quiz",
+    "navigation": "Itinerary",
+    "interaction": "Visit time",
     "illustration": 6,
     "components": "Compare",
-    "responsive": "Reading order"
+    "responsive": "Field notebook"
   }
 }

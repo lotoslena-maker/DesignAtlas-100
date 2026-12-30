@@ -21,12 +21,12 @@
   ],
   "features": [
     "Progress",
-    "Cycle",
+    "Queue",
     "theme-toggle",
     "language-toggle"
   ],
   "entry": "designs/military/017-restoration-lab/index.html",
-  "preview": "designs/military/017-restoration-lab/preview.svg",
+  "preview": "designs/military/017-restoration-lab/screen.png",
   "passport": "designs/military/017-restoration-lab/DESIGN.md",
   "palette": [
     "#f4f4ff",
@@ -36,7 +36,7 @@
   "uniqueness": {
     "composition": "Billboard",
     "typography": "Arial text-transform:uppercase",
-    "navigation": "Cycle",
+    "navigation": "Queue",
     "interaction": "Progress",
     "illustration": 9,
     "components": "Histogram",

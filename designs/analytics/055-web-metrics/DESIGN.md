@@ -4,8 +4,8 @@ Web Metrics · Clicks / Views / Saves
 
 - composition: Poster
 - typography: serif font-weight:400
-- navigation: Shuffle
-- interaction: Proportion
+- navigation: Select
+- interaction: Conversion estimate
 - illustration: 4
 - components: Histogram
 - responsive: Poster

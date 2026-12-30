@@ -28,7 +28,7 @@ const unit=[
 ];
 function navigation(nav){
  function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-nav.append(button(local('← Назад','← Back'),()=>choose(current-1)),button(local('Далі →','Next →'),()=>choose(current+1)))
+const tune=element('input');tune.type='range';tune.min=88;tune.max=108;tune.value=88;const l=element('label','FM ');const freq=element('span','88 MHz');tune.oninput=()=>{choose(Math.round((+tune.value-88)/10));freq.textContent=tune.value+' MHz'};l.append(freq,tune);nav.append(button(local('Сканувати','Scan'),()=>{tune.value=88+10*((current+1)%3);tune.oninput()}),l)
 }
 function paintPanel(area,days,total){
 names().forEach((name,k)=>{const bar=element('div');bar.append(element('span',name+' · '+points[k]));const fill=element('i');fill.style.width=points[k]+'%';bar.append(fill);area.append(bar)});

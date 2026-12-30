@@ -5,7 +5,7 @@ Maths Path · Algebra / Geometry / Statistics
 - composition: Billboard
 - typography: system-ui font-style:italic
 - navigation: Stepper
-- interaction: Allocation
+- interaction: Practice sum
 - illustration: 2
 - components: Search
 - responsive: Journal

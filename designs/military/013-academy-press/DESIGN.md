@@ -4,10 +4,10 @@ Academy Press · Campus / Research / Opinion
 
 - composition: Ledger
 - typography: Georgia letter-spacing:.02em
-- navigation: Scrubber
+- navigation: History
 - interaction: Pairing
 - illustration: 5
 - components: Calendar
-- responsive: Journal
+- responsive: Reader
 
 Shared collection runtime. Independent review pending.

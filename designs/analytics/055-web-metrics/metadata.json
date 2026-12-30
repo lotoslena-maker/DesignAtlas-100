@@ -20,13 +20,13 @@
     "en"
   ],
   "features": [
-    "Proportion",
-    "Shuffle",
+    "Conversion estimate",
+    "Select",
     "theme-toggle",
     "language-toggle"
   ],
   "entry": "designs/analytics/055-web-metrics/index.html",
-  "preview": "designs/analytics/055-web-metrics/preview.svg",
+  "preview": "designs/analytics/055-web-metrics/screen.png",
   "passport": "designs/analytics/055-web-metrics/DESIGN.md",
   "palette": [
     "#fffaf2",
@@ -36,8 +36,8 @@
   "uniqueness": {
     "composition": "Poster",
     "typography": "serif font-weight:400",
-    "navigation": "Shuffle",
-    "interaction": "Proportion",
+    "navigation": "Select",
+    "interaction": "Conversion estimate",
     "illustration": 4,
     "components": "Histogram",
     "responsive": "Poster"

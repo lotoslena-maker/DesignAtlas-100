@@ -5,7 +5,7 @@ Neural Atlas · Vision / Speech / Memory
 - composition: Ledger
 - typography: Georgia font-style:italic
 - navigation: Cycle
-- interaction: Share
+- interaction: Recall test
 - illustration: 6
 - components: Search
 - responsive: Chapter

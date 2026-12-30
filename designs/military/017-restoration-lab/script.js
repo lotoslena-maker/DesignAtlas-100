@@ -28,7 +28,7 @@ const unit=[
 ];
 function navigation(nav){
  function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-nav.append(button(local('Наступна тема ↻','Cycle topics ↻'),()=>choose(current+1)))
+const queue=element('ol');let order=[1,2,0];function paint(){queue.replaceChildren();order.forEach(k=>queue.append(element('li',item(k))))}paint();nav.append(button(local('Наступний у черзі','Next in queue'),()=>{const k=order.shift();choose(k);order.push(k);paint()}),button(local('Пропустити перший','Skip first'),()=>{order.push(order.shift());paint()}),queue)
 }
 function paintPanel(area,days,total){
 names().forEach((name,k)=>{const bar=element('div');bar.append(element('span',name+' · '+points[k]));const fill=element('i');fill.style.width=points[k]+'%';bar.append(fill);area.append(bar)});

@@ -20,13 +20,13 @@
     "en"
   ],
   "features": [
-    "Pairing",
+    "Recipe scaling",
     "Cycle",
     "theme-toggle",
     "language-toggle"
   ],
   "entry": "designs/family/098-family-kitchen/index.html",
-  "preview": "designs/family/098-family-kitchen/preview.svg",
+  "preview": "designs/family/098-family-kitchen/screen.png",
   "passport": "designs/family/098-family-kitchen/DESIGN.md",
   "palette": [
     "#ffecec",
@@ -37,7 +37,7 @@
     "composition": "Folio",
     "typography": "serif font-weight:400",
     "navigation": "Cycle",
-    "interaction": "Pairing",
+    "interaction": "Recipe scaling",
     "illustration": 1,
     "components": "Schedule",
     "responsive": "Scoreboard"

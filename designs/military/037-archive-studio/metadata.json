@@ -26,7 +26,7 @@
     "language-toggle"
   ],
   "entry": "designs/military/037-archive-studio/index.html",
-  "preview": "designs/military/037-archive-studio/preview.svg",
+  "preview": "designs/military/037-archive-studio/screen.png",
   "passport": "designs/military/037-archive-studio/DESIGN.md",
   "palette": [
     "#fff4da",
@@ -40,6 +40,6 @@
     "interaction": "Proportion",
     "illustration": 2,
     "components": "Carousel",
-    "responsive": "Reading order"
+    "responsive": "Field notebook"
   }
 }

@@ -21,12 +21,12 @@
   ],
   "features": [
     "Threshold",
-    "Stepper",
+    "Station",
     "theme-toggle",
     "language-toggle"
   ],
   "entry": "designs/military/032-academy-radio/index.html",
-  "preview": "designs/military/032-academy-radio/preview.svg",
+  "preview": "designs/military/032-academy-radio/screen.png",
   "passport": "designs/military/032-academy-radio/DESIGN.md",
   "palette": [
     "#fff4da",
@@ -36,7 +36,7 @@
   "uniqueness": {
     "composition": "Folio",
     "typography": "monospace text-transform:uppercase",
-    "navigation": "Stepper",
+    "navigation": "Station",
     "interaction": "Threshold",
     "illustration": 5,
     "components": "Histogram",

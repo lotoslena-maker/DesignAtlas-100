@@ -8,6 +8,6 @@ Archive Studio · Scanning / Indexing / Storage
 - interaction: Proportion
 - illustration: 2
 - components: Carousel
-- responsive: Reading order
+- responsive: Field notebook
 
 Shared collection runtime. Independent review pending.

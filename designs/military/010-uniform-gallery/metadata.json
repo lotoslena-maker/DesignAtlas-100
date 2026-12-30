@@ -20,13 +20,13 @@
     "en"
   ],
   "features": [
-    "Proportion",
+    "Fabric sample",
     "Alphabet",
     "theme-toggle",
     "language-toggle"
   ],
   "entry": "designs/military/010-uniform-gallery/index.html",
-  "preview": "designs/military/010-uniform-gallery/preview.svg",
+  "preview": "designs/military/010-uniform-gallery/screen.png",
   "passport": "designs/military/010-uniform-gallery/DESIGN.md",
   "palette": [
     "#f7f7f7",
@@ -37,7 +37,7 @@
     "composition": "Folio",
     "typography": "Arial text-transform:uppercase",
     "navigation": "Alphabet",
-    "interaction": "Proportion",
+    "interaction": "Fabric sample",
     "illustration": 10,
     "components": "Timeline",
     "responsive": "Journal"

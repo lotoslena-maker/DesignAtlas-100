@@ -21,12 +21,12 @@
   ],
   "features": [
     "Pairing",
-    "Scrubber",
+    "History",
     "theme-toggle",
     "language-toggle"
   ],
   "entry": "designs/military/013-academy-press/index.html",
-  "preview": "designs/military/013-academy-press/preview.svg",
+  "preview": "designs/military/013-academy-press/screen.png",
   "passport": "designs/military/013-academy-press/DESIGN.md",
   "palette": [
     "#fffaf2",
@@ -36,10 +36,10 @@
   "uniqueness": {
     "composition": "Ledger",
     "typography": "Georgia letter-spacing:.02em",
-    "navigation": "Scrubber",
+    "navigation": "History",
     "interaction": "Pairing",
     "illustration": 5,
     "components": "Calendar",
-    "responsive": "Journal"
+    "responsive": "Reader"
   }
 }

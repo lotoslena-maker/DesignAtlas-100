@@ -111,7 +111,7 @@ function action(){
   box.replaceChildren();
   out.textContent='';
   const i=current, n=points[i];
-  box.append(local('Порівняти з','Compare with'));names().forEach((x,k)=>{if(k!==i)box.append(button(x,()=>out.textContent=item(i)+' − '+x+' = '+amount((n-points[k]))))});
+  const portions=element('input');portions.type='range';portions.min=1;portions.max=10;portions.value=values[i];const l=element('label',local('Порції ','Servings '));l.append(portions);box.append(l);portions.oninput=()=>{values[i]=+portions.value;out.textContent=portions.value+' × '+[300,180,120][i]+local(' г = ',' g = ')+portions.value*[300,180,120][i]+local(' г',' g')};portions.oninput();
   if(focus>=0)box.querySelectorAll('button,input,summary')[focus]?.focus({preventScroll:true});
 }
 render();

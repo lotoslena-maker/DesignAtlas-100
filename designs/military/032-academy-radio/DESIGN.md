@@ -4,7 +4,7 @@ Academy Radio · News / Music / Talks
 
 - composition: Folio
 - typography: monospace text-transform:uppercase
-- navigation: Stepper
+- navigation: Station
 - interaction: Threshold
 - illustration: 5
 - components: Histogram

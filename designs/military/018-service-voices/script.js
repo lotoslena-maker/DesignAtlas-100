@@ -28,7 +28,7 @@ const unit=[
 ];
 function navigation(nav){
  function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-const strip=element('div');strip.className='legend';names().forEach((x,k)=>{const b=button(x+' · '+points[k],()=>choose(k));b.dataset.index=k;b.style.borderInlineStartWidth=(points[k]/5)+'px';strip.append(b)});nav.append(strip)
+const queue=element('ol');let order=[1,2,0];function paint(){queue.replaceChildren();order.forEach(k=>queue.append(element('li',item(k))))}paint();nav.append(button(local('Наступний у черзі','Next in queue'),()=>{const k=order.shift();choose(k);order.push(k);paint()}),button(local('Пропустити перший','Skip first'),()=>{order.push(order.shift());paint()}),queue)
 }
 function paintPanel(area,days,total){
 const panel=element('div');panel.append(element('small',(current+1)+' / 3'),element('strong',item(current)),button(local('Гортати →','Turn page →'),()=>choose(current+1)));area.append(panel);

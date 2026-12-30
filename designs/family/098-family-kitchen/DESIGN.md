@@ -5,7 +5,7 @@ Family Kitchen · Soup / Salad / Pie
 - composition: Folio
 - typography: serif font-weight:400
 - navigation: Cycle
-- interaction: Pairing
+- interaction: Recipe scaling
 - illustration: 1
 - components: Schedule
 - responsive: Scoreboard

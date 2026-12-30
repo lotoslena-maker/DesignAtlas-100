@@ -18,7 +18,7 @@
   "languages":["uk","en"],
   "features":["responsive","theme-toggle","language-toggle","metric-selector","month-slider","data-table"],
   "entry":"designs/analytics/041-intelligence-dashboard/index.html",
-  "preview":"designs/analytics/041-intelligence-dashboard/preview.svg",
+  "preview":"designs/analytics/041-intelligence-dashboard/screen.png",
   "passport":"designs/analytics/041-intelligence-dashboard/DESIGN.md",
   "palette":["#0a151b","#11242c","#f0f8f8","#aac1ca","#a1f58c"],
   "uniqueness":{

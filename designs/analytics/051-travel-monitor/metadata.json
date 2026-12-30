@@ -21,12 +21,12 @@
   ],
   "features": [
     "Pairing",
-    "Tabs",
+    "Itinerary",
     "theme-toggle",
     "language-toggle"
   ],
   "entry": "designs/analytics/051-travel-monitor/index.html",
-  "preview": "designs/analytics/051-travel-monitor/preview.svg",
+  "preview": "designs/analytics/051-travel-monitor/screen.png",
   "passport": "designs/analytics/051-travel-monitor/DESIGN.md",
   "palette": [
     "#def9fa",
@@ -36,7 +36,7 @@
   "uniqueness": {
     "composition": "Dossier",
     "typography": "Arial font-weight:900",
-    "navigation": "Tabs",
+    "navigation": "Itinerary",
     "interaction": "Pairing",
     "illustration": 8,
     "components": "Histogram",

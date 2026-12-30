@@ -111,7 +111,7 @@ function action(){
   box.replaceChildren();
   out.textContent='';
   const i=current, n=points[i];
-  box.append(button(local('Частка від суми','Share of total'),()=>{values[0]*=-1;action()},values[0]<0));const sum=points.reduce((a,b)=>a+b);out.textContent=item(i)+' · '+(values[0]<0?(100*n/sum).toFixed(1)+'%':n+' / '+sum);
+  const sample=element('strong');sample.style.cssText='display:block;width:9rem;height:3rem;border:1px solid';box.append(button(local('Змінити плетіння','Change weave'),()=>{values[i]++;const angle=values[i]%2?45:90;sample.style.background='repeating-linear-gradient('+angle+'deg,currentColor 0 2px,transparent 2px '+(4+i*2)+'px)';out.textContent=item(i)+' · '+angle+'°'}),sample);
   if(focus>=0)box.querySelectorAll('button,input,summary')[focus]?.focus({preventScroll:true});
 }
 render();

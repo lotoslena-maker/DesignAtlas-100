@@ -111,7 +111,7 @@ function action(){
   box.replaceChildren();
   out.textContent='';
   const i=current, n=points[i];
-  const range=document.createElement('input');range.type='range';range.min=1;range.max=100;range.value=values[i];range.oninput=()=>{values[i]=+range.value;out.textContent=range.value+'% ≈ '+amount(Math.round(n*range.value/100))};const l=document.createElement('label');l.append(local('Частка ','Fraction '),range);box.append(l);range.oninput();
+  const seq=[2,0,1];box.append(element('span',seq.map(item).join(' · ')),button(local('Сховати й перевірити','Hide and recall'),()=>{box.replaceChildren();out.textContent=local('Що було другим?','Which came second?');names().forEach((name,k)=>box.append(button(name,()=>out.textContent=k===seq[1]?local('Правильно','Correct'):local('Ще раз','Try again'))));box.querySelector('button').focus()}));
   if(focus>=0)box.querySelectorAll('button,input,summary')[focus]?.focus({preventScroll:true});
 }
 render();

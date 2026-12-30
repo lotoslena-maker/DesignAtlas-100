@@ -1,1 +1,1 @@
-Explore Open Campus with Billboard composition, Extremes navigation and a Quiz tool. Use original artwork and fictional data.
+Explore Open Campus with Billboard composition, Itinerary navigation and a Visit time tool. Use original artwork and fictional data.

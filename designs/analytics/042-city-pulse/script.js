@@ -28,7 +28,7 @@ const unit=[
 ];
 function navigation(nav){
  function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-nav.append(button(local('← Назад','← Back'),()=>choose(current-1)),button(local('Далі →','Next →'),()=>choose(current+1)))
+const itinerary=[];const log=element('small');const advance=button(local('Додати зупинку','Add stop'),()=>{itinerary.push(item(current));log.textContent=itinerary.join(' → ');choose(current+1);advance.disabled=itinerary.length===3});nav.append(advance,button(local('Очистити маршрут','Clear route'),()=>{itinerary.length=0;log.textContent='';advance.disabled=false;choose(0)}),log)
 }
 function paintPanel(area,days,total){
 const board=element('div');board.setAttribute('aria-hidden','true');for(let i=0;i<100;i++)board.append(element(i<points[current]?'b':'i'));area.append(board,element('span',points[current]+' / 100'));
@@ -111,7 +111,7 @@ function action(){
   box.replaceChildren();
   out.textContent='';
   const i=current, n=points[i];
-  box.append(local('Порівняти з','Compare with'));names().forEach((x,k)=>{if(k!==i)box.append(button(x,()=>out.textContent=item(i)+' − '+x+' = '+amount((n-points[k]))))});
+  const rides=element('input');rides.type='range';rides.min=1;rides.max=30;rides.value=values[i];const l=element('label',local('Поїздки ','Trips '));l.append(rides);box.append(l);rides.oninput=()=>{values[i]=+rides.value;const price=[12,15,18][i];out.textContent=rides.value+' × '+price+' = '+price*rides.value+' ₴'};rides.oninput();
   if(focus>=0)box.querySelectorAll('button,input,summary')[focus]?.focus({preventScroll:true});
 }
 render();

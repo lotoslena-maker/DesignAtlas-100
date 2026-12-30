@@ -9,3 +9,6 @@ Poster|t f n s a|h1{text-align:center;font-size:clamp(2rem,10vw,4.8rem)}nav{just
 Scoreboard|t a n f s|article{text-align:center}#meter{margin:auto}#score{font-size:2.8rem}
 Chapter|t n f s a|section{background:var(--paper);border-inline-start:4px solid;padding-inline-start:1rem}
 Journal|t n a s f|main{gap:1.8rem}article{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center}
+Field notebook|t a f n s|article{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}nav{border-left:4px dotted;padding-left:1rem}
+Reader|t s n a f|section{border:1px solid;padding:1rem}article{text-align:right}
+Trail|t f a n s|nav{flex-direction:column;align-items:stretch}figure{border-radius:3rem 0}

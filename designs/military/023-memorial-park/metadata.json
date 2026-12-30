@@ -26,7 +26,7 @@
     "language-toggle"
   ],
   "entry": "designs/military/023-memorial-park/index.html",
-  "preview": "designs/military/023-memorial-park/preview.svg",
+  "preview": "designs/military/023-memorial-park/screen.png",
   "passport": "designs/military/023-memorial-park/DESIGN.md",
   "palette": [
     "#e7f6ef",
@@ -40,6 +40,6 @@
     "interaction": "Breakdown",
     "illustration": 7,
     "components": "Search",
-    "responsive": "Reading order"
+    "responsive": "Trail"
   }
 }

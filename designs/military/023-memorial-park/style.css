@@ -23,7 +23,7 @@ output{display:block;min-height:3.5em;padding-top:1rem;font-weight:600;color:var
 footer{padding:2rem 0;font-size:.9rem}
 h1{font-family:serif;font-weight:400}
 @media(min-width:960px){main{grid-template-areas:"t t" "n n" "f a" "f s"}h1{text-align:center}nav{justify-content:center}figure{border-radius:50%}}
-@media(max-width:959px){main{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "n" "a" "s" "f"}header strong{width:100%}}
+@media(max-width:959px){main{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "f" "a" "n" "s"}header strong{width:100%}}
 figure{position:relative;isolation:isolate;min-height:16rem}
 #art{width:100%;position:absolute;inset:0;display:grid;place-items:center;z-index:-1;opacity:.075}
 #panel{width:100%;padding:clamp(1rem,2vw,2.5rem);min-width:0;overflow-wrap:anywhere}
@@ -57,4 +57,4 @@ figure{position:relative;isolation:isolate;min-height:16rem}
 #nav label input[type=range]{cursor:pointer}
 #nav input[type=number]{width:5em}
 
-@media(max-width:959px){main{gap:1rem}h1{font-family:Georgia,serif}figure{border:6px double var(--paper)}}
+@media(max-width:959px){nav{flex-direction:column;align-items:stretch}figure{border-radius:3rem 0}}

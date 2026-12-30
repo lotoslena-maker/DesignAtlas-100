@@ -27,7 +27,7 @@
       "interactive-tabs"
     ],
     "entry": "designs/military/001-ukrainian-shield/index.html",
-    "preview": "designs/military/001-ukrainian-shield/preview.svg",
+    "preview": "designs/military/001-ukrainian-shield/screen.png",
     "passport": "designs/military/001-ukrainian-shield/DESIGN.md",
     "palette": [
       "#111A16",
@@ -73,7 +73,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/002-service-archive/index.html",
-    "preview": "designs/military/002-service-archive/preview.svg",
+    "preview": "designs/military/002-service-archive/screen.png",
     "passport": "designs/military/002-service-archive/DESIGN.md",
     "palette": [
       "#e7f6ef",
@@ -118,7 +118,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/003-veterans-forum/index.html",
-    "preview": "designs/military/003-veterans-forum/preview.svg",
+    "preview": "designs/military/003-veterans-forum/screen.png",
     "passport": "designs/military/003-veterans-forum/DESIGN.md",
     "palette": [
       "#ffecec",
@@ -163,7 +163,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/004-cadet-week/index.html",
-    "preview": "designs/military/004-cadet-week/preview.svg",
+    "preview": "designs/military/004-cadet-week/screen.png",
     "passport": "designs/military/004-cadet-week/DESIGN.md",
     "palette": [
       "#eef3fe",
@@ -208,7 +208,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/005-naval-museum/index.html",
-    "preview": "designs/military/005-naval-museum/preview.svg",
+    "preview": "designs/military/005-naval-museum/screen.png",
     "passport": "designs/military/005-naval-museum/DESIGN.md",
     "palette": [
       "#faf4eb",
@@ -247,13 +247,13 @@
       "en"
     ],
     "features": [
-      "Quiz",
-      "Extremes",
+      "Visit time",
+      "Itinerary",
       "theme-toggle",
       "language-toggle"
     ],
     "entry": "designs/military/006-open-campus/index.html",
-    "preview": "designs/military/006-open-campus/preview.svg",
+    "preview": "designs/military/006-open-campus/screen.png",
     "passport": "designs/military/006-open-campus/DESIGN.md",
     "palette": [
       "#f2edfc",
@@ -263,11 +263,11 @@
     "uniqueness": {
       "composition": "Billboard",
       "typography": "Georgia letter-spacing:.02em",
-      "navigation": "Extremes",
-      "interaction": "Quiz",
+      "navigation": "Itinerary",
+      "interaction": "Visit time",
       "illustration": 6,
       "components": "Compare",
-      "responsive": "Reading order"
+      "responsive": "Field notebook"
     }
   },
   {
@@ -298,7 +298,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/007-honour-roll/index.html",
-    "preview": "designs/military/007-honour-roll/preview.svg",
+    "preview": "designs/military/007-honour-roll/screen.png",
     "passport": "designs/military/007-honour-roll/DESIGN.md",
     "palette": [
       "#f6ffcd",
@@ -343,7 +343,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/008-brass-festival/index.html",
-    "preview": "designs/military/008-brass-festival/preview.svg",
+    "preview": "designs/military/008-brass-festival/screen.png",
     "passport": "designs/military/008-brass-festival/DESIGN.md",
     "palette": [
       "#fffaf2",
@@ -388,7 +388,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/009-public-library/index.html",
-    "preview": "designs/military/009-public-library/preview.svg",
+    "preview": "designs/military/009-public-library/screen.png",
     "passport": "designs/military/009-public-library/DESIGN.md",
     "palette": [
       "#def9fa",
@@ -427,13 +427,13 @@
       "en"
     ],
     "features": [
-      "Proportion",
+      "Fabric sample",
       "Alphabet",
       "theme-toggle",
       "language-toggle"
     ],
     "entry": "designs/military/010-uniform-gallery/index.html",
-    "preview": "designs/military/010-uniform-gallery/preview.svg",
+    "preview": "designs/military/010-uniform-gallery/screen.png",
     "passport": "designs/military/010-uniform-gallery/DESIGN.md",
     "palette": [
       "#f7f7f7",
@@ -444,7 +444,7 @@
       "composition": "Folio",
       "typography": "Arial text-transform:uppercase",
       "navigation": "Alphabet",
-      "interaction": "Proportion",
+      "interaction": "Fabric sample",
       "illustration": 10,
       "components": "Timeline",
       "responsive": "Journal"
@@ -480,7 +480,7 @@
       "native-accordion"
     ],
     "entry": "designs/military/011-swedish-nordic/index.html",
-    "preview": "designs/military/011-swedish-nordic/preview.svg",
+    "preview": "designs/military/011-swedish-nordic/screen.png",
     "passport": "designs/military/011-swedish-nordic/DESIGN.md",
     "palette": [
       "#F6F5F0",
@@ -526,7 +526,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/012-alumni-circle/index.html",
-    "preview": "designs/military/012-alumni-circle/preview.svg",
+    "preview": "designs/military/012-alumni-circle/screen.png",
     "passport": "designs/military/012-alumni-circle/DESIGN.md",
     "palette": [
       "#f6ffcd",
@@ -566,12 +566,12 @@
     ],
     "features": [
       "Pairing",
-      "Scrubber",
+      "History",
       "theme-toggle",
       "language-toggle"
     ],
     "entry": "designs/military/013-academy-press/index.html",
-    "preview": "designs/military/013-academy-press/preview.svg",
+    "preview": "designs/military/013-academy-press/screen.png",
     "passport": "designs/military/013-academy-press/DESIGN.md",
     "palette": [
       "#fffaf2",
@@ -581,11 +581,11 @@
     "uniqueness": {
       "composition": "Ledger",
       "typography": "Georgia letter-spacing:.02em",
-      "navigation": "Scrubber",
+      "navigation": "History",
       "interaction": "Pairing",
       "illustration": 5,
       "components": "Calendar",
-      "responsive": "Journal"
+      "responsive": "Reader"
     }
   },
   {
@@ -616,7 +616,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/014-memory-trail/index.html",
-    "preview": "designs/military/014-memory-trail/preview.svg",
+    "preview": "designs/military/014-memory-trail/screen.png",
     "passport": "designs/military/014-memory-trail/DESIGN.md",
     "palette": [
       "#def9fa",
@@ -661,7 +661,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/015-civic-school/index.html",
-    "preview": "designs/military/015-civic-school/preview.svg",
+    "preview": "designs/military/015-civic-school/screen.png",
     "passport": "designs/military/015-civic-school/DESIGN.md",
     "palette": [
       "#f7f7f7",
@@ -706,7 +706,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/016-sports-union/index.html",
-    "preview": "designs/military/016-sports-union/preview.svg",
+    "preview": "designs/military/016-sports-union/screen.png",
     "passport": "designs/military/016-sports-union/DESIGN.md",
     "palette": [
       "#fff4da",
@@ -746,12 +746,12 @@
     ],
     "features": [
       "Progress",
-      "Cycle",
+      "Queue",
       "theme-toggle",
       "language-toggle"
     ],
     "entry": "designs/military/017-restoration-lab/index.html",
-    "preview": "designs/military/017-restoration-lab/preview.svg",
+    "preview": "designs/military/017-restoration-lab/screen.png",
     "passport": "designs/military/017-restoration-lab/DESIGN.md",
     "palette": [
       "#f4f4ff",
@@ -761,7 +761,7 @@
     "uniqueness": {
       "composition": "Billboard",
       "typography": "Arial text-transform:uppercase",
-      "navigation": "Cycle",
+      "navigation": "Queue",
       "interaction": "Progress",
       "illustration": 9,
       "components": "Histogram",
@@ -791,12 +791,12 @@
     ],
     "features": [
       "Notebook",
-      "Legend",
+      "Queue",
       "theme-toggle",
       "language-toggle"
     ],
     "entry": "designs/military/018-service-voices/index.html",
-    "preview": "designs/military/018-service-voices/preview.svg",
+    "preview": "designs/military/018-service-voices/screen.png",
     "passport": "designs/military/018-service-voices/DESIGN.md",
     "palette": [
       "#e7f6ef",
@@ -806,7 +806,7 @@
     "uniqueness": {
       "composition": "Dossier",
       "typography": "Georgia font-style:italic",
-      "navigation": "Legend",
+      "navigation": "Queue",
       "interaction": "Notebook",
       "illustration": 10,
       "components": "Carousel",
@@ -841,7 +841,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/019-maritime-college/index.html",
-    "preview": "designs/military/019-maritime-college/preview.svg",
+    "preview": "designs/military/019-maritime-college/screen.png",
     "passport": "designs/military/019-maritime-college/DESIGN.md",
     "palette": [
       "#ffecec",
@@ -886,7 +886,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/020-volunteer-house/index.html",
-    "preview": "designs/military/020-volunteer-house/preview.svg",
+    "preview": "designs/military/020-volunteer-house/screen.png",
     "passport": "designs/military/020-volunteer-house/DESIGN.md",
     "palette": [
       "#eef3fe",
@@ -931,7 +931,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/021-peace-studies/index.html",
-    "preview": "designs/military/021-peace-studies/preview.svg",
+    "preview": "designs/military/021-peace-studies/screen.png",
     "passport": "designs/military/021-peace-studies/DESIGN.md",
     "palette": [
       "#faf4eb",
@@ -976,7 +976,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/022-academy-cinema/index.html",
-    "preview": "designs/military/022-academy-cinema/preview.svg",
+    "preview": "designs/military/022-academy-cinema/screen.png",
     "passport": "designs/military/022-academy-cinema/DESIGN.md",
     "palette": [
       "#f4f4ff",
@@ -1021,7 +1021,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/023-memorial-park/index.html",
-    "preview": "designs/military/023-memorial-park/preview.svg",
+    "preview": "designs/military/023-memorial-park/screen.png",
     "passport": "designs/military/023-memorial-park/DESIGN.md",
     "palette": [
       "#e7f6ef",
@@ -1035,7 +1035,7 @@
       "interaction": "Breakdown",
       "illustration": 7,
       "components": "Search",
-      "responsive": "Reading order"
+      "responsive": "Trail"
     }
   },
   {
@@ -1066,7 +1066,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/024-open-lectures/index.html",
-    "preview": "designs/military/024-open-lectures/preview.svg",
+    "preview": "designs/military/024-open-lectures/screen.png",
     "passport": "designs/military/024-open-lectures/DESIGN.md",
     "palette": [
       "#ffecec",
@@ -1106,12 +1106,12 @@
     ],
     "features": [
       "Allocation",
-      "Shuffle",
+      "Deck",
       "theme-toggle",
       "language-toggle"
     ],
     "entry": "designs/military/025-veterans-art/index.html",
-    "preview": "designs/military/025-veterans-art/preview.svg",
+    "preview": "designs/military/025-veterans-art/screen.png",
     "passport": "designs/military/025-veterans-art/DESIGN.md",
     "palette": [
       "#eef3fe",
@@ -1121,7 +1121,7 @@
     "uniqueness": {
       "composition": "Panorama",
       "typography": "Georgia font-style:italic",
-      "navigation": "Shuffle",
+      "navigation": "Deck",
       "interaction": "Allocation",
       "illustration": 9,
       "components": "Compare",
@@ -1156,7 +1156,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/026-medal-cabinet/index.html",
-    "preview": "designs/military/026-medal-cabinet/preview.svg",
+    "preview": "designs/military/026-medal-cabinet/screen.png",
     "passport": "designs/military/026-medal-cabinet/DESIGN.md",
     "palette": [
       "#faf4eb",
@@ -1196,12 +1196,12 @@
     ],
     "features": [
       "Notebook",
-      "Cycle",
+      "History",
       "theme-toggle",
       "language-toggle"
     ],
     "entry": "designs/military/027-family-centre/index.html",
-    "preview": "designs/military/027-family-centre/preview.svg",
+    "preview": "designs/military/027-family-centre/screen.png",
     "passport": "designs/military/027-family-centre/DESIGN.md",
     "palette": [
       "#f2edfc",
@@ -1211,7 +1211,7 @@
     "uniqueness": {
       "composition": "Rail",
       "typography": "monospace letter-spacing:-.08em",
-      "navigation": "Cycle",
+      "navigation": "History",
       "interaction": "Notebook",
       "illustration": 0,
       "components": "Abacus",
@@ -1246,7 +1246,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/028-museum-night/index.html",
-    "preview": "designs/military/028-museum-night/preview.svg",
+    "preview": "designs/military/028-museum-night/screen.png",
     "passport": "designs/military/028-museum-night/DESIGN.md",
     "palette": [
       "#f6ffcd",
@@ -1291,7 +1291,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/029-cadet-exchange/index.html",
-    "preview": "designs/military/029-cadet-exchange/preview.svg",
+    "preview": "designs/military/029-cadet-exchange/screen.png",
     "passport": "designs/military/029-cadet-exchange/DESIGN.md",
     "palette": [
       "#fffaf2",
@@ -1336,7 +1336,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/030-campus-choir/index.html",
-    "preview": "designs/military/030-campus-choir/preview.svg",
+    "preview": "designs/military/030-campus-choir/screen.png",
     "passport": "designs/military/030-campus-choir/DESIGN.md",
     "palette": [
       "#def9fa",
@@ -1376,12 +1376,12 @@
     ],
     "features": [
       "Ranking",
-      "Tabs",
+      "History",
       "theme-toggle",
       "language-toggle"
     ],
     "entry": "designs/military/031-heritage-trust/index.html",
-    "preview": "designs/military/031-heritage-trust/preview.svg",
+    "preview": "designs/military/031-heritage-trust/screen.png",
     "passport": "designs/military/031-heritage-trust/DESIGN.md",
     "palette": [
       "#f7f7f7",
@@ -1391,10 +1391,10 @@
     "uniqueness": {
       "composition": "Console",
       "typography": "Georgia letter-spacing:.02em",
-      "navigation": "Tabs",
+      "navigation": "History",
       "interaction": "Ranking",
       "illustration": 4,
-      "components": "Leaderboard",
+      "components": "Collection",
       "responsive": "Index"
     }
   },
@@ -1421,12 +1421,12 @@
     ],
     "features": [
       "Threshold",
-      "Stepper",
+      "Station",
       "theme-toggle",
       "language-toggle"
     ],
     "entry": "designs/military/032-academy-radio/index.html",
-    "preview": "designs/military/032-academy-radio/preview.svg",
+    "preview": "designs/military/032-academy-radio/screen.png",
     "passport": "designs/military/032-academy-radio/DESIGN.md",
     "palette": [
       "#fff4da",
@@ -1436,7 +1436,7 @@
     "uniqueness": {
       "composition": "Folio",
       "typography": "monospace text-transform:uppercase",
-      "navigation": "Stepper",
+      "navigation": "Station",
       "interaction": "Threshold",
       "illustration": 5,
       "components": "Histogram",
@@ -1471,7 +1471,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/033-public-ethics/index.html",
-    "preview": "designs/military/033-public-ethics/preview.svg",
+    "preview": "designs/military/033-public-ethics/screen.png",
     "passport": "designs/military/033-public-ethics/DESIGN.md",
     "palette": [
       "#f6ffcd",
@@ -1516,7 +1516,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/034-aviation-history/index.html",
-    "preview": "designs/military/034-aviation-history/preview.svg",
+    "preview": "designs/military/034-aviation-history/screen.png",
     "passport": "designs/military/034-aviation-history/DESIGN.md",
     "palette": [
       "#fffaf2",
@@ -1561,7 +1561,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/035-service-theatre/index.html",
-    "preview": "designs/military/035-service-theatre/preview.svg",
+    "preview": "designs/military/035-service-theatre/screen.png",
     "passport": "designs/military/035-service-theatre/DESIGN.md",
     "palette": [
       "#def9fa",
@@ -1606,7 +1606,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/036-student-council/index.html",
-    "preview": "designs/military/036-student-council/preview.svg",
+    "preview": "designs/military/036-student-council/screen.png",
     "passport": "designs/military/036-student-council/DESIGN.md",
     "palette": [
       "#f7f7f7",
@@ -1651,7 +1651,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/037-archive-studio/index.html",
-    "preview": "designs/military/037-archive-studio/preview.svg",
+    "preview": "designs/military/037-archive-studio/screen.png",
     "passport": "designs/military/037-archive-studio/DESIGN.md",
     "palette": [
       "#fff4da",
@@ -1665,7 +1665,7 @@
       "interaction": "Proportion",
       "illustration": 2,
       "components": "Carousel",
-      "responsive": "Reading order"
+      "responsive": "Field notebook"
     }
   },
   {
@@ -1696,7 +1696,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/038-museum-guides/index.html",
-    "preview": "designs/military/038-museum-guides/preview.svg",
+    "preview": "designs/military/038-museum-guides/screen.png",
     "passport": "designs/military/038-museum-guides/DESIGN.md",
     "palette": [
       "#f4f4ff",
@@ -1741,7 +1741,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/039-campus-access/index.html",
-    "preview": "designs/military/039-campus-access/preview.svg",
+    "preview": "designs/military/039-campus-access/screen.png",
     "passport": "designs/military/039-campus-access/DESIGN.md",
     "palette": [
       "#e7f6ef",
@@ -1786,7 +1786,7 @@
       "language-toggle"
     ],
     "entry": "designs/military/040-veterans-fair/index.html",
-    "preview": "designs/military/040-veterans-fair/preview.svg",
+    "preview": "designs/military/040-veterans-fair/screen.png",
     "passport": "designs/military/040-veterans-fair/DESIGN.md",
     "palette": [
       "#ffecec",
@@ -1833,7 +1833,7 @@
       "data-table"
     ],
     "entry": "designs/analytics/041-intelligence-dashboard/index.html",
-    "preview": "designs/analytics/041-intelligence-dashboard/preview.svg",
+    "preview": "designs/analytics/041-intelligence-dashboard/screen.png",
     "passport": "designs/analytics/041-intelligence-dashboard/DESIGN.md",
     "palette": [
       "#0a151b",
@@ -1873,13 +1873,13 @@
       "en"
     ],
     "features": [
-      "Pairing",
-      "Stepper",
+      "Fare calculator",
+      "Itinerary",
       "theme-toggle",
       "language-toggle"
     ],
     "entry": "designs/analytics/042-city-pulse/index.html",
-    "preview": "designs/analytics/042-city-pulse/preview.svg",
+    "preview": "designs/analytics/042-city-pulse/screen.png",
     "passport": "designs/analytics/042-city-pulse/DESIGN.md",
     "palette": [
       "#faf4eb",
@@ -1889,8 +1889,8 @@
     "uniqueness": {
       "composition": "Console",
       "typography": "Arial text-transform:uppercase",
-      "navigation": "Stepper",
-      "interaction": "Pairing",
+      "navigation": "Itinerary",
+      "interaction": "Fare calculator",
       "illustration": 7,
       "components": "Abacus",
       "responsive": "Compact banner"
@@ -1924,7 +1924,7 @@
       "language-toggle"
     ],
     "entry": "designs/analytics/043-energy-mix/index.html",
-    "preview": "designs/analytics/043-energy-mix/preview.svg",
+    "preview": "designs/analytics/043-energy-mix/screen.png",
     "passport": "designs/analytics/043-energy-mix/DESIGN.md",
     "palette": [
       "#f2edfc",
@@ -1969,7 +1969,7 @@
       "language-toggle"
     ],
     "entry": "designs/analytics/044-reading-index/index.html",
-    "preview": "designs/analytics/044-reading-index/preview.svg",
+    "preview": "designs/analytics/044-reading-index/screen.png",
     "passport": "designs/analytics/044-reading-index/DESIGN.md",
     "palette": [
       "#e7f6ef",
@@ -2014,7 +2014,7 @@
       "language-toggle"
     ],
     "entry": "designs/analytics/045-market-basket/index.html",
-    "preview": "designs/analytics/045-market-basket/preview.svg",
+    "preview": "designs/analytics/045-market-basket/screen.png",
     "passport": "designs/analytics/045-market-basket/DESIGN.md",
     "palette": [
       "#ffecec",
@@ -2059,7 +2059,7 @@
       "language-toggle"
     ],
     "entry": "designs/analytics/046-river-watch/index.html",
-    "preview": "designs/analytics/046-river-watch/preview.svg",
+    "preview": "designs/analytics/046-river-watch/screen.png",
     "passport": "designs/analytics/046-river-watch/DESIGN.md",
     "palette": [
       "#eef3fe",
@@ -2104,7 +2104,7 @@
       "language-toggle"
     ],
     "entry": "designs/analytics/047-audience-lab/index.html",
-    "preview": "designs/analytics/047-audience-lab/preview.svg",
+    "preview": "designs/analytics/047-audience-lab/screen.png",
     "passport": "designs/analytics/047-audience-lab/DESIGN.md",
     "palette": [
       "#faf4eb",
@@ -2149,7 +2149,7 @@
       "language-toggle"
     ],
     "entry": "designs/analytics/048-budget-lens/index.html",
-    "preview": "designs/analytics/048-budget-lens/preview.svg",
+    "preview": "designs/analytics/048-budget-lens/screen.png",
     "passport": "designs/analytics/048-budget-lens/DESIGN.md",
     "palette": [
       "#f2edfc",
@@ -2194,7 +2194,7 @@
       "language-toggle"
     ],
     "entry": "designs/analytics/049-climate-ledger/index.html",
-    "preview": "designs/analytics/049-climate-ledger/preview.svg",
+    "preview": "designs/analytics/049-climate-ledger/screen.png",
     "passport": "designs/analytics/049-climate-ledger/DESIGN.md",
     "palette": [
       "#f6ffcd",
@@ -2239,7 +2239,7 @@
       "language-toggle"
     ],
     "entry": "designs/analytics/050-orchard-yield/index.html",
-    "preview": "designs/analytics/050-orchard-yield/preview.svg",
+    "preview": "designs/analytics/050-orchard-yield/screen.png",
     "passport": "designs/analytics/050-orchard-yield/DESIGN.md",
     "palette": [
       "#fffaf2",
@@ -2279,12 +2279,12 @@
     ],
     "features": [
       "Pairing",
-      "Tabs",
+      "Itinerary",
       "theme-toggle",
       "language-toggle"
     ],
     "entry": "designs/analytics/051-travel-monitor/index.html",
-    "preview": "designs/analytics/051-travel-monitor/preview.svg",
+    "preview": "designs/analytics/051-travel-monitor/screen.png",
     "passport": "designs/analytics/051-travel-monitor/DESIGN.md",
     "palette": [
       "#def9fa",
@@ -2294,7 +2294,7 @@
     "uniqueness": {
       "composition": "Dossier",
       "typography": "Arial font-weight:900",
-      "navigation": "Tabs",
+      "navigation": "Itinerary",
       "interaction": "Pairing",
       "illustration": 8,
       "components": "Histogram",
@@ -2329,7 +2329,7 @@
       "language-toggle"
     ],
     "entry": "designs/analytics/052-waste-audit/index.html",
-    "preview": "designs/analytics/052-waste-audit/preview.svg",
+    "preview": "designs/analytics/052-waste-audit/screen.png",
     "passport": "designs/analytics/052-waste-audit/DESIGN.md",
     "palette": [
       "#f7f7f7",
@@ -2374,7 +2374,7 @@
       "language-toggle"
     ],
     "entry": "designs/analytics/053-rental-board/index.html",
-    "preview": "designs/analytics/053-rental-board/preview.svg",
+    "preview": "designs/analytics/053-rental-board/screen.png",
     "passport": "designs/analytics/053-rental-board/DESIGN.md",
     "palette": [
       "#fff4da",
@@ -2419,7 +2419,7 @@
       "language-toggle"
     ],
     "entry": "designs/analytics/054-skills-survey/index.html",
-    "preview": "designs/analytics/054-skills-survey/preview.svg",
+    "preview": "designs/analytics/054-skills-survey/screen.png",
     "passport": "designs/analytics/054-skills-survey/DESIGN.md",
     "palette": [
       "#f4f4ff",
@@ -2458,13 +2458,13 @@
       "en"
     ],
     "features": [
-      "Proportion",
-      "Shuffle",
+      "Conversion estimate",
+      "Select",
       "theme-toggle",
       "language-toggle"
     ],
     "entry": "designs/analytics/055-web-metrics/index.html",
-    "preview": "designs/analytics/055-web-metrics/preview.svg",
+    "preview": "designs/analytics/055-web-metrics/screen.png",
     "passport": "designs/analytics/055-web-metrics/DESIGN.md",
     "palette": [
       "#fffaf2",
@@ -2474,8 +2474,8 @@
     "uniqueness": {
       "composition": "Poster",
       "typography": "serif font-weight:400",
-      "navigation": "Shuffle",
-      "interaction": "Proportion",
+      "navigation": "Select",
+      "interaction": "Conversion estimate",
       "illustration": 4,
       "components": "Histogram",
       "responsive": "Poster"
@@ -2509,7 +2509,7 @@
       "language-toggle"
     ],
     "entry": "designs/science/056-orbit-lab/index.html",
-    "preview": "designs/science/056-orbit-lab/preview.svg",
+    "preview": "designs/science/056-orbit-lab/screen.png",
     "passport": "designs/science/056-orbit-lab/DESIGN.md",
     "palette": [
       "#def9fa",
@@ -2548,13 +2548,13 @@
       "en"
     ],
     "features": [
-      "Share",
+      "Recall test",
       "Cycle",
       "theme-toggle",
       "language-toggle"
     ],
     "entry": "designs/science/057-neural-atlas/index.html",
-    "preview": "designs/science/057-neural-atlas/preview.svg",
+    "preview": "designs/science/057-neural-atlas/screen.png",
     "passport": "designs/science/057-neural-atlas/DESIGN.md",
     "palette": [
       "#f7f7f7",
@@ -2565,7 +2565,7 @@
       "composition": "Ledger",
       "typography": "Georgia font-style:italic",
       "navigation": "Cycle",
-      "interaction": "Share",
+      "interaction": "Recall test",
       "illustration": 6,
       "components": "Search",
       "responsive": "Chapter"
@@ -2599,7 +2599,7 @@
       "language-toggle"
     ],
     "entry": "designs/science/058-mineral-desk/index.html",
-    "preview": "designs/science/058-mineral-desk/preview.svg",
+    "preview": "designs/science/058-mineral-desk/screen.png",
     "passport": "designs/science/058-mineral-desk/DESIGN.md",
     "palette": [
       "#fff4da",
@@ -2644,7 +2644,7 @@
       "language-toggle"
     ],
     "entry": "designs/science/059-deep-ocean/index.html",
-    "preview": "designs/science/059-deep-ocean/preview.svg",
+    "preview": "designs/science/059-deep-ocean/screen.png",
     "passport": "designs/science/059-deep-ocean/DESIGN.md",
     "palette": [
       "#f4f4ff",
@@ -2689,7 +2689,7 @@
       "language-toggle"
     ],
     "entry": "designs/science/060-stellar-survey/index.html",
-    "preview": "designs/science/060-stellar-survey/preview.svg",
+    "preview": "designs/science/060-stellar-survey/screen.png",
     "passport": "designs/science/060-stellar-survey/DESIGN.md",
     "palette": [
       "#e7f6ef",
@@ -2734,7 +2734,7 @@
       "language-toggle"
     ],
     "entry": "designs/science/061-light-spectrum/index.html",
-    "preview": "designs/science/061-light-spectrum/preview.svg",
+    "preview": "designs/science/061-light-spectrum/screen.png",
     "passport": "designs/science/061-light-spectrum/DESIGN.md",
     "palette": [
       "#ffecec",
@@ -2779,7 +2779,7 @@
       "language-toggle"
     ],
     "entry": "designs/science/062-ai-bench/index.html",
-    "preview": "designs/science/062-ai-bench/preview.svg",
+    "preview": "designs/science/062-ai-bench/screen.png",
     "passport": "designs/science/062-ai-bench/DESIGN.md",
     "palette": [
       "#eef3fe",
@@ -2824,7 +2824,7 @@
       "language-toggle"
     ],
     "entry": "designs/science/063-cloud-types/index.html",
-    "preview": "designs/science/063-cloud-types/preview.svg",
+    "preview": "designs/science/063-cloud-types/screen.png",
     "passport": "designs/science/063-cloud-types/DESIGN.md",
     "palette": [
       "#faf4eb",
@@ -2869,7 +2869,7 @@
       "language-toggle"
     ],
     "entry": "designs/science/064-sound-lab/index.html",
-    "preview": "designs/science/064-sound-lab/preview.svg",
+    "preview": "designs/science/064-sound-lab/screen.png",
     "passport": "designs/science/064-sound-lab/DESIGN.md",
     "palette": [
       "#f2edfc",
@@ -2914,7 +2914,7 @@
       "language-toggle"
     ],
     "entry": "designs/science/065-logic-garden/index.html",
-    "preview": "designs/science/065-logic-garden/preview.svg",
+    "preview": "designs/science/065-logic-garden/screen.png",
     "passport": "designs/science/065-logic-garden/DESIGN.md",
     "palette": [
       "#f6ffcd",
@@ -2959,7 +2959,7 @@
       "language-toggle"
     ],
     "entry": "designs/science/066-glacier-log/index.html",
-    "preview": "designs/science/066-glacier-log/preview.svg",
+    "preview": "designs/science/066-glacier-log/screen.png",
     "passport": "designs/science/066-glacier-log/DESIGN.md",
     "palette": [
       "#ffecec",
@@ -3004,7 +3004,7 @@
       "language-toggle"
     ],
     "entry": "designs/science/067-robot-studio/index.html",
-    "preview": "designs/science/067-robot-studio/preview.svg",
+    "preview": "designs/science/067-robot-studio/screen.png",
     "passport": "designs/science/067-robot-studio/DESIGN.md",
     "palette": [
       "#eef3fe",
@@ -3049,7 +3049,7 @@
       "language-toggle"
     ],
     "entry": "designs/science/068-lunar-notes/index.html",
-    "preview": "designs/science/068-lunar-notes/preview.svg",
+    "preview": "designs/science/068-lunar-notes/screen.png",
     "passport": "designs/science/068-lunar-notes/DESIGN.md",
     "palette": [
       "#faf4eb",
@@ -3094,7 +3094,7 @@
       "language-toggle"
     ],
     "entry": "designs/science/069-fossil-cabinet/index.html",
-    "preview": "designs/science/069-fossil-cabinet/preview.svg",
+    "preview": "designs/science/069-fossil-cabinet/screen.png",
     "passport": "designs/science/069-fossil-cabinet/DESIGN.md",
     "palette": [
       "#f2edfc",
@@ -3139,7 +3139,7 @@
       "language-toggle"
     ],
     "entry": "designs/science/070-model-cards/index.html",
-    "preview": "designs/science/070-model-cards/preview.svg",
+    "preview": "designs/science/070-model-cards/screen.png",
     "passport": "designs/science/070-model-cards/DESIGN.md",
     "palette": [
       "#f6ffcd",
@@ -3184,7 +3184,7 @@
       "language-toggle"
     ],
     "entry": "designs/education/071-language-club/index.html",
-    "preview": "designs/education/071-language-club/preview.svg",
+    "preview": "designs/education/071-language-club/screen.png",
     "passport": "designs/education/071-language-club/DESIGN.md",
     "palette": [
       "#fffaf2",
@@ -3223,13 +3223,13 @@
       "en"
     ],
     "features": [
-      "Allocation",
+      "Practice sum",
       "Stepper",
       "theme-toggle",
       "language-toggle"
     ],
     "entry": "designs/education/072-maths-path/index.html",
-    "preview": "designs/education/072-maths-path/preview.svg",
+    "preview": "designs/education/072-maths-path/screen.png",
     "passport": "designs/education/072-maths-path/DESIGN.md",
     "palette": [
       "#def9fa",
@@ -3240,7 +3240,7 @@
       "composition": "Billboard",
       "typography": "system-ui font-style:italic",
       "navigation": "Stepper",
-      "interaction": "Allocation",
+      "interaction": "Practice sum",
       "illustration": 2,
       "components": "Search",
       "responsive": "Journal"
@@ -3274,7 +3274,7 @@
       "language-toggle"
     ],
     "entry": "designs/education/073-art-school/index.html",
-    "preview": "designs/education/073-art-school/preview.svg",
+    "preview": "designs/education/073-art-school/screen.png",
     "passport": "designs/education/073-art-school/DESIGN.md",
     "palette": [
       "#f7f7f7",
@@ -3319,7 +3319,7 @@
       "language-toggle"
     ],
     "entry": "designs/education/074-study-planner/index.html",
-    "preview": "designs/education/074-study-planner/preview.svg",
+    "preview": "designs/education/074-study-planner/screen.png",
     "passport": "designs/education/074-study-planner/DESIGN.md",
     "palette": [
       "#fff4da",
@@ -3364,7 +3364,7 @@
       "language-toggle"
     ],
     "entry": "designs/education/075-music-class/index.html",
-    "preview": "designs/education/075-music-class/preview.svg",
+    "preview": "designs/education/075-music-class/screen.png",
     "passport": "designs/education/075-music-class/DESIGN.md",
     "palette": [
       "#f4f4ff",
@@ -3409,7 +3409,7 @@
       "language-toggle"
     ],
     "entry": "designs/education/076-code-camp/index.html",
-    "preview": "designs/education/076-code-camp/preview.svg",
+    "preview": "designs/education/076-code-camp/screen.png",
     "passport": "designs/education/076-code-camp/DESIGN.md",
     "palette": [
       "#e7f6ef",
@@ -3454,7 +3454,7 @@
       "language-toggle"
     ],
     "entry": "designs/education/077-book-club/index.html",
-    "preview": "designs/education/077-book-club/preview.svg",
+    "preview": "designs/education/077-book-club/screen.png",
     "passport": "designs/education/077-book-club/DESIGN.md",
     "palette": [
       "#def9fa",
@@ -3499,7 +3499,7 @@
       "language-toggle"
     ],
     "entry": "designs/education/078-world-geography/index.html",
-    "preview": "designs/education/078-world-geography/preview.svg",
+    "preview": "designs/education/078-world-geography/screen.png",
     "passport": "designs/education/078-world-geography/DESIGN.md",
     "palette": [
       "#f7f7f7",
@@ -3544,7 +3544,7 @@
       "language-toggle"
     ],
     "entry": "designs/education/079-film-academy/index.html",
-    "preview": "designs/education/079-film-academy/preview.svg",
+    "preview": "designs/education/079-film-academy/screen.png",
     "passport": "designs/education/079-film-academy/DESIGN.md",
     "palette": [
       "#fff4da",
@@ -3589,7 +3589,7 @@
       "language-toggle"
     ],
     "entry": "designs/education/080-teacher-room/index.html",
-    "preview": "designs/education/080-teacher-room/preview.svg",
+    "preview": "designs/education/080-teacher-room/screen.png",
     "passport": "designs/education/080-teacher-room/DESIGN.md",
     "palette": [
       "#f4f4ff",
@@ -3634,7 +3634,7 @@
       "language-toggle"
     ],
     "entry": "designs/patriotic/081-folk-patterns/index.html",
-    "preview": "designs/patriotic/081-folk-patterns/preview.svg",
+    "preview": "designs/patriotic/081-folk-patterns/screen.png",
     "passport": "designs/patriotic/081-folk-patterns/DESIGN.md",
     "palette": [
       "#e7f6ef",
@@ -3674,12 +3674,12 @@
     ],
     "features": [
       "Progress",
-      "Stepper",
+      "Itinerary",
       "theme-toggle",
       "language-toggle"
     ],
     "entry": "designs/patriotic/082-dnipro-journey/index.html",
-    "preview": "designs/patriotic/082-dnipro-journey/preview.svg",
+    "preview": "designs/patriotic/082-dnipro-journey/screen.png",
     "passport": "designs/patriotic/082-dnipro-journey/DESIGN.md",
     "palette": [
       "#ffecec",
@@ -3689,7 +3689,7 @@
     "uniqueness": {
       "composition": "Rail",
       "typography": "Georgia font-style:italic",
-      "navigation": "Stepper",
+      "navigation": "Itinerary",
       "interaction": "Progress",
       "illustration": 4,
       "components": "Timeline",
@@ -3724,7 +3724,7 @@
       "language-toggle"
     ],
     "entry": "designs/patriotic/083-pottery-house/index.html",
-    "preview": "designs/patriotic/083-pottery-house/preview.svg",
+    "preview": "designs/patriotic/083-pottery-house/screen.png",
     "passport": "designs/patriotic/083-pottery-house/DESIGN.md",
     "palette": [
       "#eef3fe",
@@ -3769,7 +3769,7 @@
       "language-toggle"
     ],
     "entry": "designs/patriotic/084-ukrainian-stage/index.html",
-    "preview": "designs/patriotic/084-ukrainian-stage/preview.svg",
+    "preview": "designs/patriotic/084-ukrainian-stage/screen.png",
     "passport": "designs/patriotic/084-ukrainian-stage/DESIGN.md",
     "palette": [
       "#faf4eb",
@@ -3814,7 +3814,7 @@
       "language-toggle"
     ],
     "entry": "designs/patriotic/085-poetry-map/index.html",
-    "preview": "designs/patriotic/085-poetry-map/preview.svg",
+    "preview": "designs/patriotic/085-poetry-map/screen.png",
     "passport": "designs/patriotic/085-poetry-map/DESIGN.md",
     "palette": [
       "#f2edfc",
@@ -3859,7 +3859,7 @@
       "language-toggle"
     ],
     "entry": "designs/patriotic/086-carpathian-tales/index.html",
-    "preview": "designs/patriotic/086-carpathian-tales/preview.svg",
+    "preview": "designs/patriotic/086-carpathian-tales/screen.png",
     "passport": "designs/patriotic/086-carpathian-tales/DESIGN.md",
     "palette": [
       "#f6ffcd",
@@ -3904,7 +3904,7 @@
       "language-toggle"
     ],
     "entry": "designs/patriotic/087-city-heritage/index.html",
-    "preview": "designs/patriotic/087-city-heritage/preview.svg",
+    "preview": "designs/patriotic/087-city-heritage/screen.png",
     "passport": "designs/patriotic/087-city-heritage/DESIGN.md",
     "palette": [
       "#fffaf2",
@@ -3949,7 +3949,7 @@
       "language-toggle"
     ],
     "entry": "designs/patriotic/088-craft-route/index.html",
-    "preview": "designs/patriotic/088-craft-route/preview.svg",
+    "preview": "designs/patriotic/088-craft-route/screen.png",
     "passport": "designs/patriotic/088-craft-route/DESIGN.md",
     "palette": [
       "#eef3fe",
@@ -3994,7 +3994,7 @@
       "language-toggle"
     ],
     "entry": "designs/patriotic/089-harvest-feast/index.html",
-    "preview": "designs/patriotic/089-harvest-feast/preview.svg",
+    "preview": "designs/patriotic/089-harvest-feast/screen.png",
     "passport": "designs/patriotic/089-harvest-feast/DESIGN.md",
     "palette": [
       "#faf4eb",
@@ -4039,7 +4039,7 @@
       "language-toggle"
     ],
     "entry": "designs/patriotic/090-freedom-gallery/index.html",
-    "preview": "designs/patriotic/090-freedom-gallery/preview.svg",
+    "preview": "designs/patriotic/090-freedom-gallery/screen.png",
     "passport": "designs/patriotic/090-freedom-gallery/DESIGN.md",
     "palette": [
       "#f2edfc",
@@ -4084,7 +4084,7 @@
       "language-toggle"
     ],
     "entry": "designs/family/091-wedding-day/index.html",
-    "preview": "designs/family/091-wedding-day/preview.svg",
+    "preview": "designs/family/091-wedding-day/screen.png",
     "passport": "designs/family/091-wedding-day/DESIGN.md",
     "palette": [
       "#f6ffcd",
@@ -4129,7 +4129,7 @@
       "language-toggle"
     ],
     "entry": "designs/family/092-birthday-box/index.html",
-    "preview": "designs/family/092-birthday-box/preview.svg",
+    "preview": "designs/family/092-birthday-box/screen.png",
     "passport": "designs/family/092-birthday-box/DESIGN.md",
     "palette": [
       "#fffaf2",
@@ -4174,7 +4174,7 @@
       "language-toggle"
     ],
     "entry": "designs/family/093-family-album/index.html",
-    "preview": "designs/family/093-family-album/preview.svg",
+    "preview": "designs/family/093-family-album/screen.png",
     "passport": "designs/family/093-family-album/DESIGN.md",
     "palette": [
       "#def9fa",
@@ -4219,7 +4219,7 @@
       "language-toggle"
     ],
     "entry": "designs/family/094-winter-lights/index.html",
-    "preview": "designs/family/094-winter-lights/preview.svg",
+    "preview": "designs/family/094-winter-lights/screen.png",
     "passport": "designs/family/094-winter-lights/DESIGN.md",
     "palette": [
       "#f7f7f7",
@@ -4264,7 +4264,7 @@
       "language-toggle"
     ],
     "entry": "designs/family/095-picnic-basket/index.html",
-    "preview": "designs/family/095-picnic-basket/preview.svg",
+    "preview": "designs/family/095-picnic-basket/screen.png",
     "passport": "designs/family/095-picnic-basket/DESIGN.md",
     "palette": [
       "#fff4da",
@@ -4309,7 +4309,7 @@
       "language-toggle"
     ],
     "entry": "designs/family/096-garden-party/index.html",
-    "preview": "designs/family/096-garden-party/preview.svg",
+    "preview": "designs/family/096-garden-party/screen.png",
     "passport": "designs/family/096-garden-party/DESIGN.md",
     "palette": [
       "#f4f4ff",
@@ -4354,7 +4354,7 @@
       "language-toggle"
     ],
     "entry": "designs/family/097-baby-journal/index.html",
-    "preview": "designs/family/097-baby-journal/preview.svg",
+    "preview": "designs/family/097-baby-journal/screen.png",
     "passport": "designs/family/097-baby-journal/DESIGN.md",
     "palette": [
       "#e7f6ef",
@@ -4393,13 +4393,13 @@
       "en"
     ],
     "features": [
-      "Pairing",
+      "Recipe scaling",
       "Cycle",
       "theme-toggle",
       "language-toggle"
     ],
     "entry": "designs/family/098-family-kitchen/index.html",
-    "preview": "designs/family/098-family-kitchen/preview.svg",
+    "preview": "designs/family/098-family-kitchen/screen.png",
     "passport": "designs/family/098-family-kitchen/DESIGN.md",
     "palette": [
       "#ffecec",
@@ -4410,7 +4410,7 @@
       "composition": "Folio",
       "typography": "serif font-weight:400",
       "navigation": "Cycle",
-      "interaction": "Pairing",
+      "interaction": "Recipe scaling",
       "illustration": 1,
       "components": "Schedule",
       "responsive": "Scoreboard"
@@ -4444,7 +4444,7 @@
       "language-toggle"
     ],
     "entry": "designs/family/099-anniversary-trip/index.html",
-    "preview": "designs/family/099-anniversary-trip/preview.svg",
+    "preview": "designs/family/099-anniversary-trip/screen.png",
     "passport": "designs/family/099-anniversary-trip/DESIGN.md",
     "palette": [
       "#f7f7f7",
@@ -4489,7 +4489,7 @@
       "language-toggle"
     ],
     "entry": "designs/family/100-new-year/index.html",
-    "preview": "designs/family/100-new-year/preview.svg",
+    "preview": "designs/family/100-new-year/screen.png",
     "passport": "designs/family/100-new-year/DESIGN.md",
     "palette": [
       "#fff4da",

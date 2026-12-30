@@ -28,7 +28,7 @@ const unit=[
 ];
 function navigation(nav){
  function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-names().forEach((x,k)=>add(x,k))
+const itinerary=[];const log=element('small');const advance=button(local('Додати зупинку','Add stop'),()=>{itinerary.push(item(current));log.textContent=itinerary.join(' → ');choose(current+1);advance.disabled=itinerary.length===3});nav.append(advance,button(local('Очистити маршрут','Clear route'),()=>{itinerary.length=0;log.textContent='';advance.disabled=false;choose(0)}),log)
 }
 function paintPanel(area,days,total){
 names().forEach((name,k)=>{const bar=element('div');bar.append(element('span',name+' · '+points[k]));const fill=element('i');fill.style.width=points[k]+'%';bar.append(fill);area.append(bar)});
