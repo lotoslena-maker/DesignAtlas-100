@@ -1,0 +1,44 @@
+{
+  "id": "037",
+  "slug": "archive-studio",
+  "name": "Archive Studio",
+  "nameUk": "Архівна студія",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Column",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Архівна студія · Сканування / Індексація / Зберігання",
+    "en": "Archive Studio · Scanning / Indexing / Storage"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Proportion",
+    "Cycle",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/037-archive-studio/index.html",
+  "preview": "designs/military/037-archive-studio/preview.svg",
+  "passport": "designs/military/037-archive-studio/DESIGN.md",
+  "palette": [
+    "#fff4da",
+    "#181921",
+    "#953421"
+  ],
+  "uniqueness": {
+    "composition": "Column",
+    "typography": "Arial font-weight:400",
+    "navigation": "Cycle",
+    "interaction": "Proportion",
+    "illustration": 2,
+    "components": "40px 5px"
+  }
+}

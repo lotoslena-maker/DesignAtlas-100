@@ -1,0 +1,44 @@
+{
+  "id": "027",
+  "slug": "family-centre",
+  "name": "Family Centre",
+  "nameUk": "Родинний центр",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Rail",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Родинний центр · Консультації / Дозвілля / Підтримка",
+    "en": "Family Centre · Counselling / Leisure / Support"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Notebook",
+    "Cycle",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/027-family-centre/index.html",
+  "preview": "designs/military/027-family-centre/preview.svg",
+  "passport": "designs/military/027-family-centre/DESIGN.md",
+  "palette": [
+    "#f2edfc",
+    "#181921",
+    "#5f2186"
+  ],
+  "uniqueness": {
+    "composition": "Rail",
+    "typography": "monospace letter-spacing:-.08em",
+    "navigation": "Cycle",
+    "interaction": "Notebook",
+    "illustration": 0,
+    "components": "0 32px"
+  }
+}

@@ -1106,6 +1106,666 @@
     }
   },
   {
+    "id": "026",
+    "slug": "medal-cabinet",
+    "name": "Medal Cabinet",
+    "nameUk": "Кабінет нагород",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Column",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Кабінет нагород · Стрічки / Монети / Значки",
+      "en": "Medal Cabinet · Ribbons / Coins / Badges"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Progress",
+      "Extremes",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/026-medal-cabinet/index.html",
+    "preview": "designs/military/026-medal-cabinet/preview.svg",
+    "passport": "designs/military/026-medal-cabinet/DESIGN.md",
+    "palette": [
+      "#faf4eb",
+      "#181921",
+      "#684221"
+    ],
+    "uniqueness": {
+      "composition": "Column",
+      "typography": "Arial font-weight:900",
+      "navigation": "Extremes",
+      "interaction": "Progress",
+      "illustration": 10,
+      "components": "42px"
+    }
+  },
+  {
+    "id": "027",
+    "slug": "family-centre",
+    "name": "Family Centre",
+    "nameUk": "Родинний центр",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Rail",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Родинний центр · Консультації / Дозвілля / Підтримка",
+      "en": "Family Centre · Counselling / Leisure / Support"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Notebook",
+      "Cycle",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/027-family-centre/index.html",
+    "preview": "designs/military/027-family-centre/preview.svg",
+    "passport": "designs/military/027-family-centre/DESIGN.md",
+    "palette": [
+      "#f2edfc",
+      "#181921",
+      "#5f2186"
+    ],
+    "uniqueness": {
+      "composition": "Rail",
+      "typography": "monospace letter-spacing:-.08em",
+      "navigation": "Cycle",
+      "interaction": "Notebook",
+      "illustration": 0,
+      "components": "0 32px"
+    }
+  },
+  {
+    "id": "028",
+    "slug": "museum-night",
+    "name": "Museum Night",
+    "nameUk": "Ніч музеїв",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Billboard",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Ніч музеїв · Екскурсії / Майстерні / Концерти",
+      "en": "Museum Night · Tours / Workshops / Concerts"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Proportion",
+      "Legend",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/028-museum-night/index.html",
+    "preview": "designs/military/028-museum-night/preview.svg",
+    "passport": "designs/military/028-museum-night/DESIGN.md",
+    "palette": [
+      "#f6ffcd",
+      "#181921",
+      "#364908"
+    ],
+    "uniqueness": {
+      "composition": "Billboard",
+      "typography": "system-ui font-weight:300",
+      "navigation": "Legend",
+      "interaction": "Proportion",
+      "illustration": 1,
+      "components": "20px 0"
+    }
+  },
+  {
+    "id": "029",
+    "slug": "cadet-exchange",
+    "name": "Cadet Exchange",
+    "nameUk": "Обмін курсантів",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Dossier",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Обмін курсантів · Подорожі / Навчання / Житло",
+      "en": "Cadet Exchange · Travel / Tuition / Housing"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Shortlist",
+      "Scale",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/029-cadet-exchange/index.html",
+    "preview": "designs/military/029-cadet-exchange/preview.svg",
+    "passport": "designs/military/029-cadet-exchange/DESIGN.md",
+    "palette": [
+      "#fffaf2",
+      "#181921",
+      "#b62c00"
+    ],
+    "uniqueness": {
+      "composition": "Dossier",
+      "typography": "serif text-transform:uppercase",
+      "navigation": "Scale",
+      "interaction": "Shortlist",
+      "illustration": 2,
+      "components": "3px"
+    }
+  },
+  {
+    "id": "030",
+    "slug": "campus-choir",
+    "name": "Campus Choir",
+    "nameUk": "Хор академії",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Badge",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Хор академії · Фольклор / Опера / Хорал",
+      "en": "Campus Choir · Folk / Opera / Choral"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Share",
+      "Alphabet",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/030-campus-choir/index.html",
+    "preview": "designs/military/030-campus-choir/preview.svg",
+    "passport": "designs/military/030-campus-choir/DESIGN.md",
+    "palette": [
+      "#def9fa",
+      "#181921",
+      "#035464"
+    ],
+    "uniqueness": {
+      "composition": "Badge",
+      "typography": "Arial font-weight:400",
+      "navigation": "Alphabet",
+      "interaction": "Share",
+      "illustration": 3,
+      "components": "10px 30px"
+    }
+  },
+  {
+    "id": "031",
+    "slug": "heritage-trust",
+    "name": "Heritage Trust",
+    "nameUk": "Фонд спадщини",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Console",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Фонд спадщини · Архіви / Будівлі / Виставки",
+      "en": "Heritage Trust · Archives / Buildings / Exhibitions"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Ranking",
+      "Tabs",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/031-heritage-trust/index.html",
+    "preview": "designs/military/031-heritage-trust/preview.svg",
+    "passport": "designs/military/031-heritage-trust/DESIGN.md",
+    "palette": [
+      "#f7f7f7",
+      "#181921",
+      "#252525"
+    ],
+    "uniqueness": {
+      "composition": "Console",
+      "typography": "Georgia letter-spacing:.02em",
+      "navigation": "Tabs",
+      "interaction": "Ranking",
+      "illustration": 4,
+      "components": "40px 5px"
+    }
+  },
+  {
+    "id": "032",
+    "slug": "academy-radio",
+    "name": "Academy Radio",
+    "nameUk": "Радіо академії",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Folio",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Радіо академії · Новини / Музика / Розмови",
+      "en": "Academy Radio · News / Music / Talks"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Threshold",
+      "Stepper",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/032-academy-radio/index.html",
+    "preview": "designs/military/032-academy-radio/preview.svg",
+    "passport": "designs/military/032-academy-radio/DESIGN.md",
+    "palette": [
+      "#fff4da",
+      "#181921",
+      "#953421"
+    ],
+    "uniqueness": {
+      "composition": "Folio",
+      "typography": "monospace text-transform:uppercase",
+      "navigation": "Stepper",
+      "interaction": "Threshold",
+      "illustration": 5,
+      "components": "15%"
+    }
+  },
+  {
+    "id": "033",
+    "slug": "public-ethics",
+    "name": "Public Ethics",
+    "nameUk": "Публічна етика",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Poster",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Публічна етика · Доброчесність / Довіра / Повага",
+      "en": "Public Ethics · Integrity / Trust / Respect"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Quiz",
+      "Scrubber",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/033-public-ethics/index.html",
+    "preview": "designs/military/033-public-ethics/preview.svg",
+    "passport": "designs/military/033-public-ethics/DESIGN.md",
+    "palette": [
+      "#f6ffcd",
+      "#181921",
+      "#364908"
+    ],
+    "uniqueness": {
+      "composition": "Poster",
+      "typography": "Arial font-weight:900",
+      "navigation": "Scrubber",
+      "interaction": "Quiz",
+      "illustration": 9,
+      "components": "0 32px"
+    }
+  },
+  {
+    "id": "034",
+    "slug": "aviation-history",
+    "name": "Aviation History",
+    "nameUk": "Історія авіації",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Marquee",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Історія авіації · Аеростати / Планери / Дирижаблі",
+      "en": "Aviation History · Balloons / Gliders / Airships"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Allocation",
+      "Index",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/034-aviation-history/index.html",
+    "preview": "designs/military/034-aviation-history/preview.svg",
+    "passport": "designs/military/034-aviation-history/DESIGN.md",
+    "palette": [
+      "#fffaf2",
+      "#181921",
+      "#b62c00"
+    ],
+    "uniqueness": {
+      "composition": "Marquee",
+      "typography": "monospace letter-spacing:-.08em",
+      "navigation": "Index",
+      "interaction": "Allocation",
+      "illustration": 10,
+      "components": "20px 0"
+    }
+  },
+  {
+    "id": "035",
+    "slug": "service-theatre",
+    "name": "Service Theatre",
+    "nameUk": "Театр служби",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Ledger",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Театр служби · Драма / Комедія / Пантоміма",
+      "en": "Service Theatre · Drama / Comedy / Mime"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Progress",
+      "Shuffle",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/035-service-theatre/index.html",
+    "preview": "designs/military/035-service-theatre/preview.svg",
+    "passport": "designs/military/035-service-theatre/DESIGN.md",
+    "palette": [
+      "#def9fa",
+      "#181921",
+      "#035464"
+    ],
+    "uniqueness": {
+      "composition": "Ledger",
+      "typography": "system-ui font-weight:300",
+      "navigation": "Shuffle",
+      "interaction": "Progress",
+      "illustration": 0,
+      "components": "3px"
+    }
+  },
+  {
+    "id": "036",
+    "slug": "student-council",
+    "name": "Student Council",
+    "nameUk": "Курсантська рада",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Panorama",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Курсантська рада · Гранти / Вибори / Зустрічі",
+      "en": "Student Council · Grants / Elections / Meetings"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Notebook",
+      "Extremes",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/036-student-council/index.html",
+    "preview": "designs/military/036-student-council/preview.svg",
+    "passport": "designs/military/036-student-council/DESIGN.md",
+    "palette": [
+      "#f7f7f7",
+      "#181921",
+      "#252525"
+    ],
+    "uniqueness": {
+      "composition": "Panorama",
+      "typography": "serif text-transform:uppercase",
+      "navigation": "Extremes",
+      "interaction": "Notebook",
+      "illustration": 1,
+      "components": "10px 30px"
+    }
+  },
+  {
+    "id": "037",
+    "slug": "archive-studio",
+    "name": "Archive Studio",
+    "nameUk": "Архівна студія",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Column",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Архівна студія · Сканування / Індексація / Зберігання",
+      "en": "Archive Studio · Scanning / Indexing / Storage"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Proportion",
+      "Cycle",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/037-archive-studio/index.html",
+    "preview": "designs/military/037-archive-studio/preview.svg",
+    "passport": "designs/military/037-archive-studio/DESIGN.md",
+    "palette": [
+      "#fff4da",
+      "#181921",
+      "#953421"
+    ],
+    "uniqueness": {
+      "composition": "Column",
+      "typography": "Arial font-weight:400",
+      "navigation": "Cycle",
+      "interaction": "Proportion",
+      "illustration": 2,
+      "components": "40px 5px"
+    }
+  },
+  {
+    "id": "038",
+    "slug": "museum-guides",
+    "name": "Museum Guides",
+    "nameUk": "Гіди музею",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Rail",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Гіди музею · Діти / Дорослі / Групи",
+      "en": "Museum Guides · Children / Adults / Groups"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Shortlist",
+      "Legend",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/038-museum-guides/index.html",
+    "preview": "designs/military/038-museum-guides/preview.svg",
+    "passport": "designs/military/038-museum-guides/DESIGN.md",
+    "palette": [
+      "#f4f4ff",
+      "#181921",
+      "#3838ab"
+    ],
+    "uniqueness": {
+      "composition": "Rail",
+      "typography": "Georgia letter-spacing:.02em",
+      "navigation": "Legend",
+      "interaction": "Shortlist",
+      "illustration": 3,
+      "components": "15%"
+    }
+  },
+  {
+    "id": "039",
+    "slug": "campus-access",
+    "name": "Campus Access",
+    "nameUk": "Доступна академія",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Billboard",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Доступна академія · Пандуси / Ліфти / Вказівники",
+      "en": "Campus Access · Ramps / Lifts / Signs"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Share",
+      "Scale",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/039-campus-access/index.html",
+    "preview": "designs/military/039-campus-access/preview.svg",
+    "passport": "designs/military/039-campus-access/DESIGN.md",
+    "palette": [
+      "#e7f6ef",
+      "#181921",
+      "#065744"
+    ],
+    "uniqueness": {
+      "composition": "Billboard",
+      "typography": "monospace text-transform:uppercase",
+      "navigation": "Scale",
+      "interaction": "Share",
+      "illustration": 4,
+      "components": "12px"
+    }
+  },
+  {
+    "id": "040",
+    "slug": "veterans-fair",
+    "name": "Veterans Fair",
+    "nameUk": "Ярмарок ветеранів",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Dossier",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Ярмарок ветеранів · Ремесла / Їжа / Видавництво",
+      "en": "Veterans Fair · Craft / Food / Publishing"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Ranking",
+      "Alphabet",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/040-veterans-fair/index.html",
+    "preview": "designs/military/040-veterans-fair/preview.svg",
+    "passport": "designs/military/040-veterans-fair/DESIGN.md",
+    "palette": [
+      "#ffecec",
+      "#181921",
+      "#941449"
+    ],
+    "uniqueness": {
+      "composition": "Dossier",
+      "typography": "system-ui font-style:italic",
+      "navigation": "Alphabet",
+      "interaction": "Ranking",
+      "illustration": 5,
+      "components": "0"
+    }
+  },
+  {
     "id": "041",
     "slug": "intelligence-dashboard",
     "name": "Intelligence Dashboard",

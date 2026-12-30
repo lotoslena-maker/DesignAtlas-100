@@ -1,0 +1,44 @@
+{
+  "id": "028",
+  "slug": "museum-night",
+  "name": "Museum Night",
+  "nameUk": "Ніч музеїв",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Billboard",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Ніч музеїв · Екскурсії / Майстерні / Концерти",
+    "en": "Museum Night · Tours / Workshops / Concerts"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Proportion",
+    "Legend",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/028-museum-night/index.html",
+  "preview": "designs/military/028-museum-night/preview.svg",
+  "passport": "designs/military/028-museum-night/DESIGN.md",
+  "palette": [
+    "#f6ffcd",
+    "#181921",
+    "#364908"
+  ],
+  "uniqueness": {
+    "composition": "Billboard",
+    "typography": "system-ui font-weight:300",
+    "navigation": "Legend",
+    "interaction": "Proportion",
+    "illustration": 1,
+    "components": "20px 0"
+  }
+}

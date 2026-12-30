@@ -1,0 +1,44 @@
+{
+  "id": "035",
+  "slug": "service-theatre",
+  "name": "Service Theatre",
+  "nameUk": "Театр служби",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Ledger",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Театр служби · Драма / Комедія / Пантоміма",
+    "en": "Service Theatre · Drama / Comedy / Mime"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Progress",
+    "Shuffle",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/035-service-theatre/index.html",
+  "preview": "designs/military/035-service-theatre/preview.svg",
+  "passport": "designs/military/035-service-theatre/DESIGN.md",
+  "palette": [
+    "#def9fa",
+    "#181921",
+    "#035464"
+  ],
+  "uniqueness": {
+    "composition": "Ledger",
+    "typography": "system-ui font-weight:300",
+    "navigation": "Shuffle",
+    "interaction": "Progress",
+    "illustration": 0,
+    "components": "3px"
+  }
+}

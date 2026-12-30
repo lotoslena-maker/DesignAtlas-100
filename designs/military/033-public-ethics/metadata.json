@@ -1,0 +1,44 @@
+{
+  "id": "033",
+  "slug": "public-ethics",
+  "name": "Public Ethics",
+  "nameUk": "Публічна етика",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Poster",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Публічна етика · Доброчесність / Довіра / Повага",
+    "en": "Public Ethics · Integrity / Trust / Respect"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Quiz",
+    "Scrubber",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/033-public-ethics/index.html",
+  "preview": "designs/military/033-public-ethics/preview.svg",
+  "passport": "designs/military/033-public-ethics/DESIGN.md",
+  "palette": [
+    "#f6ffcd",
+    "#181921",
+    "#364908"
+  ],
+  "uniqueness": {
+    "composition": "Poster",
+    "typography": "Arial font-weight:900",
+    "navigation": "Scrubber",
+    "interaction": "Quiz",
+    "illustration": 9,
+    "components": "0 32px"
+  }
+}

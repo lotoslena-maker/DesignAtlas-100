@@ -1,0 +1,26 @@
+:root{--paper:#fffaf2;--ink:#181921;--accent:#b62c00;--edge:3px;}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);margin:0 auto;width:min(92%,1280px);font:1.05rem/1.45 system-ui;overflow-wrap:anywhere}
+[data-theme=dark]{--ink:#fffaf2;--paper:#121622;--accent:#90eed9}
+header,nav,#task{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+header{padding:1.25rem 0;border-bottom:1px solid;margin-bottom:3vw}
+header strong{margin-right:auto;letter-spacing:.12em;font: bold 1rem monospace}
+button,select,input,summary{max-width:100%;font:inherit;cursor:pointer;min-height:44px;accent-color:var(--accent)}
+button,select,summary{color:inherit;background:var(--paper);border:1px solid;padding:.65rem 1rem;border-radius:var(--edge)}
+button:hover,button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+main{display:grid;gap:clamp(16px,2.6vw,48px);align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+h1{grid-area:t;font-size:clamp(2.6rem,5.6vw,6.5rem);line-height:1;margin:0;letter-spacing:-.04em}
+figure{grid-area:f;display:grid;place-items:center;overflow:hidden;margin:0;background:var(--accent);color:var(--paper);border-radius:var(--edge)}
+svg{width:100%;height:clamp(230px,32vw,480px)}
+nav{grid-area:n}
+article{grid-area:a;border-block:2px solid;padding:1rem 0}
+h2{margin:0;font-size:1.45rem}
+#score{font: bold clamp(2rem,4vw,4rem)/1.4 monospace}
+#meter{height:9px;background:var(--accent)}
+section{grid-area:s}
+output{display:block;min-height:3.5em;padding-top:1rem;font-weight:600;color:var(--accent)}
+footer{padding:2rem 0;font-size:.9rem}
+h1{font-family:serif;text-transform:uppercase}
+@media(min-width:960px){main{grid-template-areas:"n n" "t f" "s f" "a a"}article{display:grid;grid-template-columns:1fr 1fr;align-items:center}nav{border-bottom:1px dashed;padding-bottom:1rem}}
+@media(max-width:959px){main{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "n" "f" "a" "s"}header strong{width:100%}}

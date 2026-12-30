@@ -1,0 +1,44 @@
+{
+  "id": "031",
+  "slug": "heritage-trust",
+  "name": "Heritage Trust",
+  "nameUk": "Фонд спадщини",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Console",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Фонд спадщини · Архіви / Будівлі / Виставки",
+    "en": "Heritage Trust · Archives / Buildings / Exhibitions"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Ranking",
+    "Tabs",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/031-heritage-trust/index.html",
+  "preview": "designs/military/031-heritage-trust/preview.svg",
+  "passport": "designs/military/031-heritage-trust/DESIGN.md",
+  "palette": [
+    "#f7f7f7",
+    "#181921",
+    "#252525"
+  ],
+  "uniqueness": {
+    "composition": "Console",
+    "typography": "Georgia letter-spacing:.02em",
+    "navigation": "Tabs",
+    "interaction": "Ranking",
+    "illustration": 4,
+    "components": "40px 5px"
+  }
+}

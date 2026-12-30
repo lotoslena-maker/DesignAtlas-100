@@ -1,0 +1,44 @@
+{
+  "id": "026",
+  "slug": "medal-cabinet",
+  "name": "Medal Cabinet",
+  "nameUk": "Кабінет нагород",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Column",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Кабінет нагород · Стрічки / Монети / Значки",
+    "en": "Medal Cabinet · Ribbons / Coins / Badges"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Progress",
+    "Extremes",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/026-medal-cabinet/index.html",
+  "preview": "designs/military/026-medal-cabinet/preview.svg",
+  "passport": "designs/military/026-medal-cabinet/DESIGN.md",
+  "palette": [
+    "#faf4eb",
+    "#181921",
+    "#684221"
+  ],
+  "uniqueness": {
+    "composition": "Column",
+    "typography": "Arial font-weight:900",
+    "navigation": "Extremes",
+    "interaction": "Progress",
+    "illustration": 10,
+    "components": "42px"
+  }
+}

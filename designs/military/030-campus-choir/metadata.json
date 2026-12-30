@@ -1,0 +1,44 @@
+{
+  "id": "030",
+  "slug": "campus-choir",
+  "name": "Campus Choir",
+  "nameUk": "Хор академії",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Badge",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Хор академії · Фольклор / Опера / Хорал",
+    "en": "Campus Choir · Folk / Opera / Choral"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Share",
+    "Alphabet",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/030-campus-choir/index.html",
+  "preview": "designs/military/030-campus-choir/preview.svg",
+  "passport": "designs/military/030-campus-choir/DESIGN.md",
+  "palette": [
+    "#def9fa",
+    "#181921",
+    "#035464"
+  ],
+  "uniqueness": {
+    "composition": "Badge",
+    "typography": "Arial font-weight:400",
+    "navigation": "Alphabet",
+    "interaction": "Share",
+    "illustration": 3,
+    "components": "10px 30px"
+  }
+}

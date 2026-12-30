@@ -1,0 +1,44 @@
+{
+  "id": "040",
+  "slug": "veterans-fair",
+  "name": "Veterans Fair",
+  "nameUk": "Ярмарок ветеранів",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Dossier",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Ярмарок ветеранів · Ремесла / Їжа / Видавництво",
+    "en": "Veterans Fair · Craft / Food / Publishing"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Ranking",
+    "Alphabet",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/040-veterans-fair/index.html",
+  "preview": "designs/military/040-veterans-fair/preview.svg",
+  "passport": "designs/military/040-veterans-fair/DESIGN.md",
+  "palette": [
+    "#ffecec",
+    "#181921",
+    "#941449"
+  ],
+  "uniqueness": {
+    "composition": "Dossier",
+    "typography": "system-ui font-style:italic",
+    "navigation": "Alphabet",
+    "interaction": "Ranking",
+    "illustration": 5,
+    "components": "0"
+  }
+}

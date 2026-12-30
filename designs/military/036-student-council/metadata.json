@@ -1,0 +1,44 @@
+{
+  "id": "036",
+  "slug": "student-council",
+  "name": "Student Council",
+  "nameUk": "Курсантська рада",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Panorama",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Курсантська рада · Гранти / Вибори / Зустрічі",
+    "en": "Student Council · Grants / Elections / Meetings"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Notebook",
+    "Extremes",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/036-student-council/index.html",
+  "preview": "designs/military/036-student-council/preview.svg",
+  "passport": "designs/military/036-student-council/DESIGN.md",
+  "palette": [
+    "#f7f7f7",
+    "#181921",
+    "#252525"
+  ],
+  "uniqueness": {
+    "composition": "Panorama",
+    "typography": "serif text-transform:uppercase",
+    "navigation": "Extremes",
+    "interaction": "Notebook",
+    "illustration": 1,
+    "components": "10px 30px"
+  }
+}

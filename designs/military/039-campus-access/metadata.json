@@ -1,0 +1,44 @@
+{
+  "id": "039",
+  "slug": "campus-access",
+  "name": "Campus Access",
+  "nameUk": "Доступна академія",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Billboard",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Доступна академія · Пандуси / Ліфти / Вказівники",
+    "en": "Campus Access · Ramps / Lifts / Signs"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Share",
+    "Scale",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/039-campus-access/index.html",
+  "preview": "designs/military/039-campus-access/preview.svg",
+  "passport": "designs/military/039-campus-access/DESIGN.md",
+  "palette": [
+    "#e7f6ef",
+    "#181921",
+    "#065744"
+  ],
+  "uniqueness": {
+    "composition": "Billboard",
+    "typography": "monospace text-transform:uppercase",
+    "navigation": "Scale",
+    "interaction": "Share",
+    "illustration": 4,
+    "components": "12px"
+  }
+}

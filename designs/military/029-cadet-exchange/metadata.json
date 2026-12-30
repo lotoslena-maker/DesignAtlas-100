@@ -1,0 +1,44 @@
+{
+  "id": "029",
+  "slug": "cadet-exchange",
+  "name": "Cadet Exchange",
+  "nameUk": "Обмін курсантів",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Dossier",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Обмін курсантів · Подорожі / Навчання / Житло",
+    "en": "Cadet Exchange · Travel / Tuition / Housing"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Shortlist",
+    "Scale",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/029-cadet-exchange/index.html",
+  "preview": "designs/military/029-cadet-exchange/preview.svg",
+  "passport": "designs/military/029-cadet-exchange/DESIGN.md",
+  "palette": [
+    "#fffaf2",
+    "#181921",
+    "#b62c00"
+  ],
+  "uniqueness": {
+    "composition": "Dossier",
+    "typography": "serif text-transform:uppercase",
+    "navigation": "Scale",
+    "interaction": "Shortlist",
+    "illustration": 2,
+    "components": "3px"
+  }
+}

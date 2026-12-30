@@ -1,0 +1,44 @@
+{
+  "id": "032",
+  "slug": "academy-radio",
+  "name": "Academy Radio",
+  "nameUk": "Радіо академії",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Folio",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Радіо академії · Новини / Музика / Розмови",
+    "en": "Academy Radio · News / Music / Talks"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Threshold",
+    "Stepper",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/032-academy-radio/index.html",
+  "preview": "designs/military/032-academy-radio/preview.svg",
+  "passport": "designs/military/032-academy-radio/DESIGN.md",
+  "palette": [
+    "#fff4da",
+    "#181921",
+    "#953421"
+  ],
+  "uniqueness": {
+    "composition": "Folio",
+    "typography": "monospace text-transform:uppercase",
+    "navigation": "Stepper",
+    "interaction": "Threshold",
+    "illustration": 5,
+    "components": "15%"
+  }
+}

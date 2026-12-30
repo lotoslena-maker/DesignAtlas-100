@@ -1,0 +1,44 @@
+{
+  "id": "034",
+  "slug": "aviation-history",
+  "name": "Aviation History",
+  "nameUk": "Історія авіації",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Marquee",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Історія авіації · Аеростати / Планери / Дирижаблі",
+    "en": "Aviation History · Balloons / Gliders / Airships"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Allocation",
+    "Index",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/034-aviation-history/index.html",
+  "preview": "designs/military/034-aviation-history/preview.svg",
+  "passport": "designs/military/034-aviation-history/DESIGN.md",
+  "palette": [
+    "#fffaf2",
+    "#181921",
+    "#b62c00"
+  ],
+  "uniqueness": {
+    "composition": "Marquee",
+    "typography": "monospace letter-spacing:-.08em",
+    "navigation": "Index",
+    "interaction": "Allocation",
+    "illustration": 10,
+    "components": "20px 0"
+  }
+}

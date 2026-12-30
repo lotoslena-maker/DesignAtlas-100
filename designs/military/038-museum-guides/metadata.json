@@ -1,0 +1,44 @@
+{
+  "id": "038",
+  "slug": "museum-guides",
+  "name": "Museum Guides",
+  "nameUk": "Гіди музею",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Rail",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Гіди музею · Діти / Дорослі / Групи",
+    "en": "Museum Guides · Children / Adults / Groups"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Shortlist",
+    "Legend",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/038-museum-guides/index.html",
+  "preview": "designs/military/038-museum-guides/preview.svg",
+  "passport": "designs/military/038-museum-guides/DESIGN.md",
+  "palette": [
+    "#f4f4ff",
+    "#181921",
+    "#3838ab"
+  ],
+  "uniqueness": {
+    "composition": "Rail",
+    "typography": "Georgia letter-spacing:.02em",
+    "navigation": "Legend",
+    "interaction": "Shortlist",
+    "illustration": 3,
+    "components": "15%"
+  }
+}
