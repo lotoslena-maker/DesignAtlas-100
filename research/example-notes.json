@@ -1,0 +1,18 @@
+[
+  {
+    "id": "example-1",
+    "url": "https://design-system.service.gov.uk/",
+    "observed": "2025-05-17",
+    "category": "education",
+    "pattern": "Synthetic example for testing only. A checklist links to separate task pages and shows progress.",
+    "proposal": "Sketch a field school journal where students reorder learning goals and inspect unfinished exercises."
+  },
+  {
+    "id": "example-2",
+    "url": "https://ourworldindata.org/",
+    "observed": "2025-05-30",
+    "category": "analytics",
+    "pattern": "Synthetic example for testing only. A chart and table expose equivalent monthly data.",
+    "proposal": "Compare seasonal changes in fictional garden counts using a calendar grid and accessible text."
+  }
+]
