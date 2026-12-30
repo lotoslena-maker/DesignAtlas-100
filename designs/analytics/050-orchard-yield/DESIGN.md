@@ -9,5 +9,6 @@ Orchard Yield · Apples / Pears / Plums
 - illustration: 7
 - components: Leaderboard
 - responsive: Split toolbar
+- style: Gallery wall
 
 Shared collection runtime. Independent review pending.

@@ -9,5 +9,6 @@ Picnic Basket · Snacks / Drinks / Desserts
 - illustration: 9
 - components: Abacus
 - responsive: Split toolbar
+- style: Field notes
 
 Shared collection runtime. Independent review pending.

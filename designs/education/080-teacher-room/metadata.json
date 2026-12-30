@@ -40,6 +40,7 @@
     "interaction": "Quiz",
     "illustration": 2,
     "components": "Abacus",
-    "responsive": "Summary"
+    "responsive": "Summary",
+    "style": "Museum label"
   }
 }

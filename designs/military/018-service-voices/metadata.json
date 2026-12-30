@@ -40,6 +40,7 @@
     "interaction": "Notebook",
     "illustration": 10,
     "components": "Carousel",
-    "responsive": "Summary"
+    "responsive": "Summary",
+    "style": "Mosaic"
   }
 }

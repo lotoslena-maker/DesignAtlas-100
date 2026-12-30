@@ -9,5 +9,6 @@ Carpathian Tales · Mountains / Rivers / Forests
 - illustration: 8
 - components: Carousel
 - responsive: Journal
+- style: Scoreboard
 
 Shared collection runtime. Independent review pending.

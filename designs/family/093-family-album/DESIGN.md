@@ -9,5 +9,6 @@ Family Album · Childhood / School / Holidays
 - illustration: 7
 - components: Compare
 - responsive: Index
+- style: Gallery wall
 
 Shared collection runtime. Independent review pending.

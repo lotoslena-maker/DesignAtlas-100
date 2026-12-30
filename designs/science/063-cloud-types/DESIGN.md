@@ -9,5 +9,6 @@ Cloud Types · Cirrus / Cumulus / Stratus
 - illustration: 1
 - components: Timeline
 - responsive: Summary
+- style: Block print
 
 Shared collection runtime. Independent review pending.

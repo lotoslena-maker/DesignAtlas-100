@@ -9,5 +9,6 @@ Budget Lens · Education / Health / Roads
 - illustration: 5
 - components: Leaderboard
 - responsive: Index
+- style: Instrument
 
 Shared collection runtime. Independent review pending.

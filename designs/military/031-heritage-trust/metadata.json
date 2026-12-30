@@ -40,6 +40,7 @@
     "interaction": "Ranking",
     "illustration": 4,
     "components": "Collection",
-    "responsive": "Index"
+    "responsive": "Index",
+    "style": "Periodical"
   }
 }

@@ -9,5 +9,6 @@ Logic Garden · Sets / Graphs / Trees
 - illustration: 3
 - components: Leaderboard
 - responsive: Reading order
+- style: Ribbon
 
 Shared collection runtime. Independent review pending.

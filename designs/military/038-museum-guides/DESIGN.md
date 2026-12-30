@@ -9,5 +9,6 @@ Museum Guides · Children / Adults / Groups
 - illustration: 3
 - components: Search
 - responsive: Poster
+- style: Ribbon
 
 Shared collection runtime. Independent review pending.

@@ -9,5 +9,6 @@ Restoration Lab · Paper / Bronze / Wood
 - illustration: 9
 - components: Histogram
 - responsive: Index
+- style: Field notes
 
 Shared collection runtime. Independent review pending.

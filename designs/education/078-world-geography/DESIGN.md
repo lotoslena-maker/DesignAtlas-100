@@ -9,5 +9,6 @@ World Geography · Asia / Africa / Europe
 - illustration: 0
 - components: Compare
 - responsive: Cover
+- style: Observatorium
 
 Shared collection runtime. Independent review pending.

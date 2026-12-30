@@ -9,5 +9,6 @@ Mineral Desk · Quartz / Topaz / Opal
 - illustration: 7
 - components: Ratio
 - responsive: Journal
+- style: Gallery wall
 
 Shared collection runtime. Independent review pending.

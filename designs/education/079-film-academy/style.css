@@ -58,3 +58,13 @@ figure{position:relative;isolation:isolate;min-height:16rem}
 #nav input[type=number]{width:5em}
 
 @media(max-width:959px){nav{display:grid;grid-template-columns:minmax(0,1fr)}nav button{text-align:left}}
+/* Block print */
+header{border:0;background:var(--ink);color:var(--paper);padding:1rem}
+header strong:before{content:"✦";margin-inline-end:1rem}
+h1{line-height:1.05;text-shadow:3px 3px var(--paper),4px 4px var(--accent)}
+button,select,summary,figure{border:2px solid var(--ink);border-radius:0;box-shadow:4px 4px 0 var(--ink)}
+button:active{box-shadow:none;transform:translate(3px,3px)}
+article{border:3px solid;padding:1rem}
+#meter{background:repeating-linear-gradient(110deg,currentColor 0 6px,transparent 6px 10px)}
+
+header button:focus-visible{outline-color:currentColor;outline-offset:-5px}

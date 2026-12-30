@@ -9,5 +9,6 @@ Lunar Notes · Craters / Plains / Peaks
 - illustration: 9
 - components: Schedule
 - responsive: Reading order
+- style: Field notes
 
 Shared collection runtime. Independent review pending.

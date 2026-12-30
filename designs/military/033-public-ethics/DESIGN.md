@@ -9,5 +9,6 @@ Public Ethics · Integrity / Trust / Respect
 - illustration: 9
 - components: Timeline
 - responsive: Cover
+- style: Field notes
 
 Shared collection runtime. Independent review pending.

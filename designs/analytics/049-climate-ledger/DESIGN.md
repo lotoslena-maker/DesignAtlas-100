@@ -9,5 +9,6 @@ Climate Ledger · Rain / Snow / Fog
 - illustration: 6
 - components: Schedule
 - responsive: Summary
+- style: Cut paper
 
 Shared collection runtime. Independent review pending.

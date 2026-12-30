@@ -40,6 +40,7 @@
     "interaction": "Threshold",
     "illustration": 3,
     "components": "Carousel",
-    "responsive": "Index"
+    "responsive": "Index",
+    "style": "Ribbon"
   }
 }

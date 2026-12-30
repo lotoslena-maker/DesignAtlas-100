@@ -9,5 +9,6 @@ Travel Monitor · Rail / Air / Sea
 - illustration: 8
 - components: Histogram
 - responsive: Reading order
+- style: Scoreboard
 
 Shared collection runtime. Independent review pending.

@@ -9,5 +9,6 @@ Craft Route · Weaving / Carving / Embroidery
 - illustration: 2
 - components: Leaderboard
 - responsive: Chapter
+- style: Museum label
 
 Shared collection runtime. Independent review pending.

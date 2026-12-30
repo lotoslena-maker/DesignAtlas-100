@@ -9,5 +9,6 @@ Family Kitchen · Soup / Salad / Pie
 - illustration: 1
 - components: Schedule
 - responsive: Scoreboard
+- style: Block print
 
 Shared collection runtime. Independent review pending.

@@ -9,5 +9,6 @@ Student Council · Grants / Elections / Meetings
 - illustration: 1
 - components: Histogram
 - responsive: Split toolbar
+- style: Block print
 
 Shared collection runtime. Independent review pending.

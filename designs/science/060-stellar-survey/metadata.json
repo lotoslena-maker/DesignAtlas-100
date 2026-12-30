@@ -40,6 +40,7 @@
     "interaction": "Pairing",
     "illustration": 9,
     "components": "Folds",
-    "responsive": "Tool first"
+    "responsive": "Tool first",
+    "style": "Field notes"
   }
 }

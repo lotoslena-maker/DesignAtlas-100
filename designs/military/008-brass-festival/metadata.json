@@ -40,6 +40,7 @@
     "interaction": "Progress",
     "illustration": 8,
     "components": "Abacus",
-    "responsive": "Scoreboard"
+    "responsive": "Scoreboard",
+    "style": "Scoreboard"
   }
 }

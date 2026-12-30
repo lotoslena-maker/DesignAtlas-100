@@ -40,6 +40,7 @@
     "interaction": "Breakdown",
     "illustration": 10,
     "components": "Abacus",
-    "responsive": "Cover"
+    "responsive": "Cover",
+    "style": "Mosaic"
   }
 }

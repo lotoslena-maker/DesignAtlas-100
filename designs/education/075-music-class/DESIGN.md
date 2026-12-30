@@ -9,5 +9,6 @@ Music Class · Piano / Violin / Guitar
 - illustration: 5
 - components: Folds
 - responsive: Cover
+- style: Instrument
 
 Shared collection runtime. Independent review pending.

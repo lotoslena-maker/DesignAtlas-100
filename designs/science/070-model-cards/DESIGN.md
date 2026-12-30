@@ -9,5 +9,6 @@ Model Cards · Text / Image / Audio
 - illustration: 0
 - components: Histogram
 - responsive: Scoreboard
+- style: Observatorium
 
 Shared collection runtime. Independent review pending.

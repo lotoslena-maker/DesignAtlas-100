@@ -9,5 +9,6 @@ Veterans Fair · Craft / Food / Publishing
 - illustration: 5
 - components: Compare
 - responsive: Chapter
+- style: Instrument
 
 Shared collection runtime. Independent review pending.

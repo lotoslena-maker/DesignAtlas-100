@@ -9,5 +9,6 @@ Uniform Gallery · Wool / Linen / Silk
 - illustration: 10
 - components: Timeline
 - responsive: Journal
+- style: Mosaic
 
 Shared collection runtime. Independent review pending.

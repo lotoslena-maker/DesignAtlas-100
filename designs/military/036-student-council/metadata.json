@@ -40,6 +40,7 @@
     "interaction": "Notebook",
     "illustration": 1,
     "components": "Histogram",
-    "responsive": "Split toolbar"
+    "responsive": "Split toolbar",
+    "style": "Block print"
   }
 }

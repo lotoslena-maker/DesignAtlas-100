@@ -9,5 +9,6 @@ AI Bench · Accuracy / Speed / Cost
 - illustration: 0
 - components: Calendar
 - responsive: Index
+- style: Observatorium
 
 Shared collection runtime. Independent review pending.

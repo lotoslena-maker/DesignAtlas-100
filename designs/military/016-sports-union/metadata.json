@@ -40,6 +40,7 @@
     "interaction": "Allocation",
     "illustration": 8,
     "components": "Leaderboard",
-    "responsive": "Cover"
+    "responsive": "Cover",
+    "style": "Scoreboard"
   }
 }

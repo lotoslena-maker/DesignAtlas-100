@@ -9,5 +9,6 @@ Wedding Day · Ceremony / Dinner / Dancing
 - illustration: 5
 - components: Search
 - responsive: Tool first
+- style: Instrument
 
 Shared collection runtime. Independent review pending.

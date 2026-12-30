@@ -9,5 +9,6 @@ Film Academy · Script / Camera / Editing
 - illustration: 1
 - components: Folds
 - responsive: Index
+- style: Block print
 
 Shared collection runtime. Independent review pending.

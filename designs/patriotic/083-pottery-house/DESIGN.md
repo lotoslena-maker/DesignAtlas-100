@@ -9,5 +9,6 @@ Pottery House · Bowls / Jugs / Tiles
 - illustration: 5
 - components: Schedule
 - responsive: Poster
+- style: Instrument
 
 Shared collection runtime. Independent review pending.

@@ -40,6 +40,7 @@
     "interaction": "Progress",
     "illustration": 6,
     "components": "Calendar",
-    "responsive": "Poster"
+    "responsive": "Poster",
+    "style": "Cut paper"
   }
 }

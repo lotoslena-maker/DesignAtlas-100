@@ -40,6 +40,7 @@
     "interaction": "Shortlist",
     "illustration": 2,
     "components": "Timeline",
-    "responsive": "Tool first"
+    "responsive": "Tool first",
+    "style": "Museum label"
   }
 }

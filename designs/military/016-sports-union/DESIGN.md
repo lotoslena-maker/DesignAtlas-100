@@ -9,5 +9,6 @@ Sports Union · Rowing / Running / Swimming
 - illustration: 8
 - components: Leaderboard
 - responsive: Cover
+- style: Scoreboard
 
 Shared collection runtime. Independent review pending.

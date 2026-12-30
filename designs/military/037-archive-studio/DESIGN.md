@@ -9,5 +9,6 @@ Archive Studio · Scanning / Indexing / Storage
 - illustration: 2
 - components: Carousel
 - responsive: Field notebook
+- style: Museum label
 
 Shared collection runtime. Independent review pending.

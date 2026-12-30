@@ -9,5 +9,6 @@ Public Library · Biographies / Essays / Poetry
 - illustration: 9
 - components: Calendar
 - responsive: Chapter
+- style: Field notes
 
 Shared collection runtime. Independent review pending.

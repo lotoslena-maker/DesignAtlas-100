@@ -40,6 +40,7 @@
     "interaction": "Threshold",
     "illustration": 0,
     "components": "Timeline",
-    "responsive": "Poster"
+    "responsive": "Poster",
+    "style": "Observatorium"
   }
 }

@@ -9,5 +9,6 @@ Academy Cinema · Shorts / Classics / Animation
 - illustration: 6
 - components: Carousel
 - responsive: Split toolbar
+- style: Cut paper
 
 Shared collection runtime. Independent review pending.

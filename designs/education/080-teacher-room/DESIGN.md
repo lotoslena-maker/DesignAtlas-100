@@ -9,5 +9,6 @@ Teacher Room · Lessons / Homework / Grades
 - illustration: 2
 - components: Abacus
 - responsive: Summary
+- style: Museum label
 
 Shared collection runtime. Independent review pending.

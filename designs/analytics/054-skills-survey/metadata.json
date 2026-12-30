@@ -40,6 +40,7 @@
     "interaction": "Allocation",
     "illustration": 0,
     "components": "Ratio",
-    "responsive": "Chapter"
+    "responsive": "Chapter",
+    "style": "Observatorium"
   }
 }

@@ -9,5 +9,6 @@ Aviation History · Balloons / Gliders / Airships
 - illustration: 10
 - components: Schedule
 - responsive: Index
+- style: Mosaic
 
 Shared collection runtime. Independent review pending.

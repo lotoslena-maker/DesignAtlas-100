@@ -9,5 +9,6 @@ Language Club · Spanish / Polish / French
 - illustration: 1
 - components: Carousel
 - responsive: Chapter
+- style: Block print
 
 Shared collection runtime. Independent review pending.

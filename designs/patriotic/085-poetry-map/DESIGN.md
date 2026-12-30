@@ -9,5 +9,6 @@ Poetry Map · Lviv / Kharkiv / Odesa
 - illustration: 7
 - components: Histogram
 - responsive: Chapter
+- style: Gallery wall
 
 Shared collection runtime. Independent review pending.

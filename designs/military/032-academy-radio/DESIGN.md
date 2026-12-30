@@ -9,5 +9,6 @@ Academy Radio · News / Music / Talks
 - illustration: 5
 - components: Histogram
 - responsive: Summary
+- style: Instrument
 
 Shared collection runtime. Independent review pending.

@@ -58,3 +58,14 @@ figure{position:relative;isolation:isolate;min-height:16rem}
 #nav input[type=number]{width:5em}
 
 @media(max-width:959px){section{border:1px solid;padding:1rem}article{text-align:right}}
+/* Instrument */
+body{font-family:ui-monospace,monospace;font-size:1rem}
+header strong:before{content:"● ";color:var(--accent)}
+header{border-bottom:1px dashed}
+article,section{border:1px solid;padding:1rem;box-shadow:inset 4px 0 var(--accent)}
+figure{border-radius:0;outline:1px solid var(--accent);outline-offset:5px}
+h2{font:1rem monospace;text-transform:uppercase;letter-spacing:.09em}
+button,select,summary{border-radius:2px;padding:.55rem .7rem}
+#meter{background:repeating-linear-gradient(90deg,currentColor 0 6px,transparent 6px 9px);height:18px}
+
+header button:focus-visible{outline-color:currentColor;outline-offset:-5px}

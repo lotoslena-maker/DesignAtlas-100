@@ -9,5 +9,6 @@ Cadet Exchange · Travel / Tuition / Housing
 - illustration: 2
 - components: Timeline
 - responsive: Tool first
+- style: Museum label
 
 Shared collection runtime. Independent review pending.

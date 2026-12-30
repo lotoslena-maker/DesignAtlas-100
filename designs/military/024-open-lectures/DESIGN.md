@@ -9,5 +9,6 @@ Open Lectures · Culture / Philosophy / Society
 - illustration: 8
 - components: Ratio
 - responsive: Poster
+- style: Scoreboard
 
 Shared collection runtime. Independent review pending.

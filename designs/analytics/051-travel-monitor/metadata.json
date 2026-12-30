@@ -40,6 +40,7 @@
     "interaction": "Pairing",
     "illustration": 8,
     "components": "Histogram",
-    "responsive": "Reading order"
+    "responsive": "Reading order",
+    "style": "Scoreboard"
   }
 }

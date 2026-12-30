@@ -40,6 +40,7 @@
     "interaction": "Breakdown",
     "illustration": 8,
     "components": "Calendar",
-    "responsive": "Tool first"
+    "responsive": "Tool first",
+    "style": "Scoreboard"
   }
 }

@@ -40,6 +40,7 @@
     "interaction": "Share",
     "illustration": 8,
     "components": "Carousel",
-    "responsive": "Journal"
+    "responsive": "Journal",
+    "style": "Scoreboard"
   }
 }

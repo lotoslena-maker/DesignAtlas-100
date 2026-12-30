@@ -9,5 +9,6 @@ Deep Ocean · Reefs / Trenches / Islands
 - illustration: 8
 - components: Compare
 - responsive: Compact banner
+- style: Scoreboard
 
 Shared collection runtime. Independent review pending.

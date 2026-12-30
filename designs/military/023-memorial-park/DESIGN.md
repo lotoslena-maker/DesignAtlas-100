@@ -9,5 +9,6 @@ Memorial Park · Oaks / Fountains / Arches
 - illustration: 7
 - components: Search
 - responsive: Trail
+- style: Gallery wall
 
 Shared collection runtime. Independent review pending.

@@ -40,6 +40,7 @@
     "interaction": "Allocation",
     "illustration": 3,
     "components": "Calendar",
-    "responsive": "Split toolbar"
+    "responsive": "Split toolbar",
+    "style": "Ribbon"
   }
 }

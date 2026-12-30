@@ -9,5 +9,6 @@ Family Centre · Counselling / Leisure / Support
 - illustration: 0
 - components: Abacus
 - responsive: Journal
+- style: Observatorium
 
 Shared collection runtime. Independent review pending.

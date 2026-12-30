@@ -9,5 +9,6 @@ Brass Festival · Jazz / March / Waltz
 - illustration: 8
 - components: Abacus
 - responsive: Scoreboard
+- style: Scoreboard
 
 Shared collection runtime. Independent review pending.

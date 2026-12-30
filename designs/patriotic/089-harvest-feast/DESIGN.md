@@ -9,5 +9,6 @@ Harvest Feast · Wheat / Rye / Barley
 - illustration: 3
 - components: Histogram
 - responsive: Journal
+- style: Ribbon
 
 Shared collection runtime. Independent review pending.

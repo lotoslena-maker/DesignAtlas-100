@@ -9,5 +9,6 @@ Honour Roll · Teachers / Graduates / Curators
 - illustration: 7
 - components: Folds
 - responsive: Poster
+- style: Gallery wall
 
 Shared collection runtime. Independent review pending.

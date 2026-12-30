@@ -9,5 +9,6 @@ River Watch · Depth / Flow / Purity
 - illustration: 3
 - components: Abacus
 - responsive: Tool first
+- style: Ribbon
 
 Shared collection runtime. Independent review pending.

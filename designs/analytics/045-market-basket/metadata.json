@@ -40,6 +40,7 @@
     "interaction": "Notebook",
     "illustration": 2,
     "components": "Folds",
-    "responsive": "Compact banner"
+    "responsive": "Compact banner",
+    "style": "Museum label"
   }
 }

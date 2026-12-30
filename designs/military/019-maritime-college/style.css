@@ -58,3 +58,13 @@ figure{position:relative;isolation:isolate;min-height:16rem}
 #nav input[type=number]{width:5em}
 
 @media(max-width:959px){nav{justify-content:space-between;border-block-end:1px solid;padding-bottom:1rem}}
+/* Observatorium */
+body{background-image:radial-gradient(circle at 1px 1px,color-mix(in srgb,var(--ink) 15%,transparent) 1px,transparent 1px);background-size:24px 24px}
+header{border:0}header strong{border:1px solid;border-radius:5rem;padding:.6rem 1.2rem}
+h1{color:var(--accent);font-weight:400}
+article{background:var(--paper);color:var(--ink);border:1px solid;border-radius:3rem;padding:1.5rem;text-align:center}
+#meter{height:4px;margin:auto;background:var(--accent)}
+figure{border-radius:3rem;box-shadow:0 0 0 4px var(--paper),0 0 0 5px var(--accent)}
+button,select,summary{border-radius:3rem}
+
+header button:focus-visible{outline-color:currentColor;outline-offset:-5px}

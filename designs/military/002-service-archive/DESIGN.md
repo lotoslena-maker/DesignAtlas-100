@@ -9,5 +9,6 @@ Service Archive · Letters / Maps / Diaries
 - illustration: 2
 - components: Histogram
 - responsive: Cover
+- style: Museum label
 
 Shared collection runtime. Independent review pending.

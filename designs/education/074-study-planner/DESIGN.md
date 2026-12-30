@@ -9,5 +9,6 @@ Study Planner · Review / Practice / Exam
 - illustration: 4
 - components: Compare
 - responsive: Tool first
+- style: Periodical
 
 Shared collection runtime. Independent review pending.

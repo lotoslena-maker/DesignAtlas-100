@@ -40,6 +40,7 @@
     "interaction": "Share",
     "illustration": 9,
     "components": "Abacus",
-    "responsive": "Split toolbar"
+    "responsive": "Split toolbar",
+    "style": "Field notes"
   }
 }

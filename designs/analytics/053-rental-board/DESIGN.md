@@ -9,5 +9,6 @@ Rental Board · Studios / Flats / Houses
 - illustration: 10
 - components: Search
 - responsive: Scoreboard
+- style: Mosaic
 
 Shared collection runtime. Independent review pending.

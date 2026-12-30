@@ -58,3 +58,15 @@ figure{position:relative;isolation:isolate;min-height:16rem}
 #nav input[type=number]{width:5em}
 
 @media(max-width:959px){nav{display:grid;grid-template-columns:minmax(0,1fr)}nav button{text-align:left}}
+/* Cut paper */
+body{padding-block:1.5rem}
+header{border:0;padding:0 0 1rem}
+header strong{background:var(--accent);color:var(--paper);padding:.6rem 1rem;transform:rotate(-2deg)}
+figure{border-radius:1rem;box-shadow:8px 10px var(--ink)}
+article{background:var(--ink);color:var(--paper);border:none;padding:1.5rem;border-radius:1rem 1rem 3rem 1rem}
+#meter{height:6px;background:currentColor}
+button,select,summary{border-radius:50px;border:2px solid}
+h1{font-weight:900;text-wrap:balance}
+footer{font-weight:bold;text-align:center}
+
+header button:focus-visible{outline-color:currentColor;outline-offset:-5px}

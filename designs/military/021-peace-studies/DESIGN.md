@@ -9,5 +9,6 @@ Peace Studies · Dialogue / Diplomacy / Mediation
 - illustration: 2
 - components: Compare
 - responsive: Poster
+- style: Museum label
 
 Shared collection runtime. Independent review pending.

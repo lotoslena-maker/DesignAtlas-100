@@ -9,5 +9,6 @@ Folk Patterns · Stars / Flowers / Birds
 - illustration: 3
 - components: Calendar
 - responsive: Split toolbar
+- style: Ribbon
 
 Shared collection runtime. Independent review pending.

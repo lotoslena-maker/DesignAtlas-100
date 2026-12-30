@@ -9,5 +9,6 @@ Heritage Trust · Archives / Buildings / Exhibitions
 - illustration: 4
 - components: Collection
 - responsive: Index
+- style: Periodical
 
 Shared collection runtime. Independent review pending.

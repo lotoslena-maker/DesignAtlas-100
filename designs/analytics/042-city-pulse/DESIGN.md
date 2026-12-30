@@ -9,5 +9,6 @@ City Pulse · Trams / Buses / Metro
 - illustration: 7
 - components: Abacus
 - responsive: Compact banner
+- style: Gallery wall
 
 Shared collection runtime. Independent review pending.

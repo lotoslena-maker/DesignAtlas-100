@@ -9,5 +9,6 @@ Academy Press · Campus / Research / Opinion
 - illustration: 5
 - components: Calendar
 - responsive: Reader
+- style: Instrument
 
 Shared collection runtime. Independent review pending.

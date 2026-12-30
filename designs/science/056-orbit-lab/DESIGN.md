@@ -9,5 +9,6 @@ Orbit Lab · Mars / Earth / Venus
 - illustration: 5
 - components: Carousel
 - responsive: Scoreboard
+- style: Instrument
 
 Shared collection runtime. Independent review pending.

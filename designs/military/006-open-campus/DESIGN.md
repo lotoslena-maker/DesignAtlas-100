@@ -9,5 +9,6 @@ Open Campus · Library / Hall / Garden
 - illustration: 6
 - components: Compare
 - responsive: Field notebook
+- style: Cut paper
 
 Shared collection runtime. Independent review pending.

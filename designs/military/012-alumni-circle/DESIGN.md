@@ -9,5 +9,6 @@ Alumni Circle · Reunions / Clubs / Projects
 - illustration: 4
 - components: Abacus
 - responsive: Chapter
+- style: Periodical
 
 Shared collection runtime. Independent review pending.

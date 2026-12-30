@@ -9,5 +9,6 @@ Service Theatre · Drama / Comedy / Mime
 - illustration: 0
 - components: Leaderboard
 - responsive: Summary
+- style: Observatorium
 
 Shared collection runtime. Independent review pending.

@@ -9,5 +9,6 @@ Winter Lights · Candles / Lanterns / Garlands
 - illustration: 8
 - components: Folds
 - responsive: Summary
+- style: Scoreboard
 
 Shared collection runtime. Independent review pending.

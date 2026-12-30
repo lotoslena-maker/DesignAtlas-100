@@ -40,6 +40,7 @@
     "interaction": "Ranking",
     "illustration": 9,
     "components": "Search",
-    "responsive": "Compact banner"
+    "responsive": "Compact banner",
+    "style": "Field notes"
   }
 }

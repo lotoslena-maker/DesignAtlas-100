@@ -40,6 +40,7 @@
     "interaction": "Share",
     "illustration": 5,
     "components": "Leaderboard",
-    "responsive": "Index"
+    "responsive": "Index",
+    "style": "Instrument"
   }
 }

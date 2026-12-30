@@ -40,6 +40,7 @@
     "interaction": "Progress",
     "illustration": 2,
     "components": "Schedule",
-    "responsive": "Split toolbar"
+    "responsive": "Split toolbar",
+    "style": "Museum label"
   }
 }

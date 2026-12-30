@@ -87,7 +87,8 @@
       "interaction": "Ranking",
       "illustration": 2,
       "components": "Histogram",
-      "responsive": "Cover"
+      "responsive": "Cover",
+      "style": "Museum label"
     }
   },
   {
@@ -132,7 +133,8 @@
       "interaction": "Threshold",
       "illustration": 3,
       "components": "Carousel",
-      "responsive": "Index"
+      "responsive": "Index",
+      "style": "Ribbon"
     }
   },
   {
@@ -177,7 +179,8 @@
       "interaction": "Pairing",
       "illustration": 4,
       "components": "Schedule",
-      "responsive": "Summary"
+      "responsive": "Summary",
+      "style": "Periodical"
     }
   },
   {
@@ -222,7 +225,8 @@
       "interaction": "Breakdown",
       "illustration": 5,
       "components": "Ratio",
-      "responsive": "Split toolbar"
+      "responsive": "Split toolbar",
+      "style": "Instrument"
     }
   },
   {
@@ -267,7 +271,8 @@
       "interaction": "Visit time",
       "illustration": 6,
       "components": "Compare",
-      "responsive": "Field notebook"
+      "responsive": "Field notebook",
+      "style": "Cut paper"
     }
   },
   {
@@ -312,7 +317,8 @@
       "interaction": "Allocation",
       "illustration": 7,
       "components": "Folds",
-      "responsive": "Poster"
+      "responsive": "Poster",
+      "style": "Gallery wall"
     }
   },
   {
@@ -357,7 +363,8 @@
       "interaction": "Progress",
       "illustration": 8,
       "components": "Abacus",
-      "responsive": "Scoreboard"
+      "responsive": "Scoreboard",
+      "style": "Scoreboard"
     }
   },
   {
@@ -402,7 +409,8 @@
       "interaction": "Notebook",
       "illustration": 9,
       "components": "Calendar",
-      "responsive": "Chapter"
+      "responsive": "Chapter",
+      "style": "Field notes"
     }
   },
   {
@@ -447,7 +455,8 @@
       "interaction": "Fabric sample",
       "illustration": 10,
       "components": "Timeline",
-      "responsive": "Journal"
+      "responsive": "Journal",
+      "style": "Mosaic"
     }
   },
   {
@@ -540,7 +549,8 @@
       "interaction": "Threshold",
       "illustration": 4,
       "components": "Abacus",
-      "responsive": "Chapter"
+      "responsive": "Chapter",
+      "style": "Periodical"
     }
   },
   {
@@ -585,7 +595,8 @@
       "interaction": "Pairing",
       "illustration": 5,
       "components": "Calendar",
-      "responsive": "Reader"
+      "responsive": "Reader",
+      "style": "Instrument"
     }
   },
   {
@@ -630,7 +641,8 @@
       "interaction": "Breakdown",
       "illustration": 6,
       "components": "Timeline",
-      "responsive": "Compact banner"
+      "responsive": "Compact banner",
+      "style": "Cut paper"
     }
   },
   {
@@ -675,7 +687,8 @@
       "interaction": "Quiz",
       "illustration": 7,
       "components": "Schedule",
-      "responsive": "Tool first"
+      "responsive": "Tool first",
+      "style": "Gallery wall"
     }
   },
   {
@@ -720,7 +733,8 @@
       "interaction": "Allocation",
       "illustration": 8,
       "components": "Leaderboard",
-      "responsive": "Cover"
+      "responsive": "Cover",
+      "style": "Scoreboard"
     }
   },
   {
@@ -765,7 +779,8 @@
       "interaction": "Progress",
       "illustration": 9,
       "components": "Histogram",
-      "responsive": "Index"
+      "responsive": "Index",
+      "style": "Field notes"
     }
   },
   {
@@ -810,7 +825,8 @@
       "interaction": "Notebook",
       "illustration": 10,
       "components": "Carousel",
-      "responsive": "Summary"
+      "responsive": "Summary",
+      "style": "Mosaic"
     }
   },
   {
@@ -855,7 +871,8 @@
       "interaction": "Proportion",
       "illustration": 0,
       "components": "Search",
-      "responsive": "Split toolbar"
+      "responsive": "Split toolbar",
+      "style": "Observatorium"
     }
   },
   {
@@ -900,7 +917,8 @@
       "interaction": "Shortlist",
       "illustration": 1,
       "components": "Ratio",
-      "responsive": "Reading order"
+      "responsive": "Reading order",
+      "style": "Block print"
     }
   },
   {
@@ -945,7 +963,8 @@
       "interaction": "Share",
       "illustration": 2,
       "components": "Compare",
-      "responsive": "Poster"
+      "responsive": "Poster",
+      "style": "Museum label"
     }
   },
   {
@@ -990,7 +1009,8 @@
       "interaction": "Pairing",
       "illustration": 6,
       "components": "Carousel",
-      "responsive": "Split toolbar"
+      "responsive": "Split toolbar",
+      "style": "Cut paper"
     }
   },
   {
@@ -1035,7 +1055,8 @@
       "interaction": "Breakdown",
       "illustration": 7,
       "components": "Search",
-      "responsive": "Trail"
+      "responsive": "Trail",
+      "style": "Gallery wall"
     }
   },
   {
@@ -1080,7 +1101,8 @@
       "interaction": "Quiz",
       "illustration": 8,
       "components": "Ratio",
-      "responsive": "Poster"
+      "responsive": "Poster",
+      "style": "Scoreboard"
     }
   },
   {
@@ -1125,7 +1147,8 @@
       "interaction": "Allocation",
       "illustration": 9,
       "components": "Compare",
-      "responsive": "Scoreboard"
+      "responsive": "Scoreboard",
+      "style": "Field notes"
     }
   },
   {
@@ -1170,7 +1193,8 @@
       "interaction": "Progress",
       "illustration": 10,
       "components": "Folds",
-      "responsive": "Chapter"
+      "responsive": "Chapter",
+      "style": "Mosaic"
     }
   },
   {
@@ -1215,7 +1239,8 @@
       "interaction": "Notebook",
       "illustration": 0,
       "components": "Abacus",
-      "responsive": "Journal"
+      "responsive": "Journal",
+      "style": "Observatorium"
     }
   },
   {
@@ -1260,7 +1285,8 @@
       "interaction": "Proportion",
       "illustration": 1,
       "components": "Calendar",
-      "responsive": "Compact banner"
+      "responsive": "Compact banner",
+      "style": "Block print"
     }
   },
   {
@@ -1305,7 +1331,8 @@
       "interaction": "Shortlist",
       "illustration": 2,
       "components": "Timeline",
-      "responsive": "Tool first"
+      "responsive": "Tool first",
+      "style": "Museum label"
     }
   },
   {
@@ -1350,7 +1377,8 @@
       "interaction": "Share",
       "illustration": 3,
       "components": "Schedule",
-      "responsive": "Cover"
+      "responsive": "Cover",
+      "style": "Ribbon"
     }
   },
   {
@@ -1395,7 +1423,8 @@
       "interaction": "Ranking",
       "illustration": 4,
       "components": "Collection",
-      "responsive": "Index"
+      "responsive": "Index",
+      "style": "Periodical"
     }
   },
   {
@@ -1440,7 +1469,8 @@
       "interaction": "Threshold",
       "illustration": 5,
       "components": "Histogram",
-      "responsive": "Summary"
+      "responsive": "Summary",
+      "style": "Instrument"
     }
   },
   {
@@ -1485,7 +1515,8 @@
       "interaction": "Quiz",
       "illustration": 9,
       "components": "Timeline",
-      "responsive": "Cover"
+      "responsive": "Cover",
+      "style": "Field notes"
     }
   },
   {
@@ -1530,7 +1561,8 @@
       "interaction": "Allocation",
       "illustration": 10,
       "components": "Schedule",
-      "responsive": "Index"
+      "responsive": "Index",
+      "style": "Mosaic"
     }
   },
   {
@@ -1575,7 +1607,8 @@
       "interaction": "Progress",
       "illustration": 0,
       "components": "Leaderboard",
-      "responsive": "Summary"
+      "responsive": "Summary",
+      "style": "Observatorium"
     }
   },
   {
@@ -1620,7 +1653,8 @@
       "interaction": "Notebook",
       "illustration": 1,
       "components": "Histogram",
-      "responsive": "Split toolbar"
+      "responsive": "Split toolbar",
+      "style": "Block print"
     }
   },
   {
@@ -1665,7 +1699,8 @@
       "interaction": "Proportion",
       "illustration": 2,
       "components": "Carousel",
-      "responsive": "Field notebook"
+      "responsive": "Field notebook",
+      "style": "Museum label"
     }
   },
   {
@@ -1710,7 +1745,8 @@
       "interaction": "Shortlist",
       "illustration": 3,
       "components": "Search",
-      "responsive": "Poster"
+      "responsive": "Poster",
+      "style": "Ribbon"
     }
   },
   {
@@ -1755,7 +1791,8 @@
       "interaction": "Share",
       "illustration": 4,
       "components": "Ratio",
-      "responsive": "Scoreboard"
+      "responsive": "Scoreboard",
+      "style": "Periodical"
     }
   },
   {
@@ -1800,7 +1837,8 @@
       "interaction": "Ranking",
       "illustration": 5,
       "components": "Compare",
-      "responsive": "Chapter"
+      "responsive": "Chapter",
+      "style": "Instrument"
     }
   },
   {
@@ -1893,7 +1931,8 @@
       "interaction": "Fare calculator",
       "illustration": 7,
       "components": "Abacus",
-      "responsive": "Compact banner"
+      "responsive": "Compact banner",
+      "style": "Gallery wall"
     }
   },
   {
@@ -1938,7 +1977,8 @@
       "interaction": "Breakdown",
       "illustration": 8,
       "components": "Calendar",
-      "responsive": "Tool first"
+      "responsive": "Tool first",
+      "style": "Scoreboard"
     }
   },
   {
@@ -1983,7 +2023,8 @@
       "interaction": "Progress",
       "illustration": 1,
       "components": "Compare",
-      "responsive": "Journal"
+      "responsive": "Journal",
+      "style": "Block print"
     }
   },
   {
@@ -2028,7 +2069,8 @@
       "interaction": "Notebook",
       "illustration": 2,
       "components": "Folds",
-      "responsive": "Compact banner"
+      "responsive": "Compact banner",
+      "style": "Museum label"
     }
   },
   {
@@ -2073,7 +2115,8 @@
       "interaction": "Proportion",
       "illustration": 3,
       "components": "Abacus",
-      "responsive": "Tool first"
+      "responsive": "Tool first",
+      "style": "Ribbon"
     }
   },
   {
@@ -2118,7 +2161,8 @@
       "interaction": "Shortlist",
       "illustration": 4,
       "components": "Calendar",
-      "responsive": "Cover"
+      "responsive": "Cover",
+      "style": "Periodical"
     }
   },
   {
@@ -2163,7 +2207,8 @@
       "interaction": "Share",
       "illustration": 5,
       "components": "Leaderboard",
-      "responsive": "Index"
+      "responsive": "Index",
+      "style": "Instrument"
     }
   },
   {
@@ -2208,7 +2253,8 @@
       "interaction": "Ranking",
       "illustration": 6,
       "components": "Schedule",
-      "responsive": "Summary"
+      "responsive": "Summary",
+      "style": "Cut paper"
     }
   },
   {
@@ -2253,7 +2299,8 @@
       "interaction": "Threshold",
       "illustration": 7,
       "components": "Leaderboard",
-      "responsive": "Split toolbar"
+      "responsive": "Split toolbar",
+      "style": "Gallery wall"
     }
   },
   {
@@ -2298,7 +2345,8 @@
       "interaction": "Pairing",
       "illustration": 8,
       "components": "Histogram",
-      "responsive": "Reading order"
+      "responsive": "Reading order",
+      "style": "Scoreboard"
     }
   },
   {
@@ -2343,7 +2391,8 @@
       "interaction": "Breakdown",
       "illustration": 9,
       "components": "Carousel",
-      "responsive": "Poster"
+      "responsive": "Poster",
+      "style": "Field notes"
     }
   },
   {
@@ -2388,7 +2437,8 @@
       "interaction": "Quiz",
       "illustration": 10,
       "components": "Search",
-      "responsive": "Scoreboard"
+      "responsive": "Scoreboard",
+      "style": "Mosaic"
     }
   },
   {
@@ -2433,7 +2483,8 @@
       "interaction": "Allocation",
       "illustration": 0,
       "components": "Ratio",
-      "responsive": "Chapter"
+      "responsive": "Chapter",
+      "style": "Observatorium"
     }
   },
   {
@@ -2478,7 +2529,8 @@
       "interaction": "Conversion estimate",
       "illustration": 4,
       "components": "Histogram",
-      "responsive": "Poster"
+      "responsive": "Poster",
+      "style": "Periodical"
     }
   },
   {
@@ -2523,7 +2575,8 @@
       "interaction": "Shortlist",
       "illustration": 5,
       "components": "Carousel",
-      "responsive": "Scoreboard"
+      "responsive": "Scoreboard",
+      "style": "Instrument"
     }
   },
   {
@@ -2568,7 +2621,8 @@
       "interaction": "Recall test",
       "illustration": 6,
       "components": "Search",
-      "responsive": "Chapter"
+      "responsive": "Chapter",
+      "style": "Cut paper"
     }
   },
   {
@@ -2613,7 +2667,8 @@
       "interaction": "Ranking",
       "illustration": 7,
       "components": "Ratio",
-      "responsive": "Journal"
+      "responsive": "Journal",
+      "style": "Gallery wall"
     }
   },
   {
@@ -2658,7 +2713,8 @@
       "interaction": "Threshold",
       "illustration": 8,
       "components": "Compare",
-      "responsive": "Compact banner"
+      "responsive": "Compact banner",
+      "style": "Scoreboard"
     }
   },
   {
@@ -2703,7 +2759,8 @@
       "interaction": "Pairing",
       "illustration": 9,
       "components": "Folds",
-      "responsive": "Tool first"
+      "responsive": "Tool first",
+      "style": "Field notes"
     }
   },
   {
@@ -2748,7 +2805,8 @@
       "interaction": "Breakdown",
       "illustration": 10,
       "components": "Abacus",
-      "responsive": "Cover"
+      "responsive": "Cover",
+      "style": "Mosaic"
     }
   },
   {
@@ -2793,7 +2851,8 @@
       "interaction": "Quiz",
       "illustration": 0,
       "components": "Calendar",
-      "responsive": "Index"
+      "responsive": "Index",
+      "style": "Observatorium"
     }
   },
   {
@@ -2838,7 +2897,8 @@
       "interaction": "Allocation",
       "illustration": 1,
       "components": "Timeline",
-      "responsive": "Summary"
+      "responsive": "Summary",
+      "style": "Block print"
     }
   },
   {
@@ -2883,7 +2943,8 @@
       "interaction": "Progress",
       "illustration": 2,
       "components": "Schedule",
-      "responsive": "Split toolbar"
+      "responsive": "Split toolbar",
+      "style": "Museum label"
     }
   },
   {
@@ -2928,7 +2989,8 @@
       "interaction": "Notebook",
       "illustration": 3,
       "components": "Leaderboard",
-      "responsive": "Reading order"
+      "responsive": "Reading order",
+      "style": "Ribbon"
     }
   },
   {
@@ -2973,7 +3035,8 @@
       "interaction": "Share",
       "illustration": 7,
       "components": "Calendar",
-      "responsive": "Summary"
+      "responsive": "Summary",
+      "style": "Gallery wall"
     }
   },
   {
@@ -3018,7 +3081,8 @@
       "interaction": "Ranking",
       "illustration": 8,
       "components": "Timeline",
-      "responsive": "Split toolbar"
+      "responsive": "Split toolbar",
+      "style": "Scoreboard"
     }
   },
   {
@@ -3063,7 +3127,8 @@
       "interaction": "Threshold",
       "illustration": 9,
       "components": "Schedule",
-      "responsive": "Reading order"
+      "responsive": "Reading order",
+      "style": "Field notes"
     }
   },
   {
@@ -3108,7 +3173,8 @@
       "interaction": "Pairing",
       "illustration": 10,
       "components": "Leaderboard",
-      "responsive": "Poster"
+      "responsive": "Poster",
+      "style": "Mosaic"
     }
   },
   {
@@ -3153,7 +3219,8 @@
       "interaction": "Breakdown",
       "illustration": 0,
       "components": "Histogram",
-      "responsive": "Scoreboard"
+      "responsive": "Scoreboard",
+      "style": "Observatorium"
     }
   },
   {
@@ -3198,7 +3265,8 @@
       "interaction": "Quiz",
       "illustration": 1,
       "components": "Carousel",
-      "responsive": "Chapter"
+      "responsive": "Chapter",
+      "style": "Block print"
     }
   },
   {
@@ -3243,7 +3311,8 @@
       "interaction": "Practice sum",
       "illustration": 2,
       "components": "Search",
-      "responsive": "Journal"
+      "responsive": "Journal",
+      "style": "Museum label"
     }
   },
   {
@@ -3288,7 +3357,8 @@
       "interaction": "Progress",
       "illustration": 3,
       "components": "Ratio",
-      "responsive": "Compact banner"
+      "responsive": "Compact banner",
+      "style": "Ribbon"
     }
   },
   {
@@ -3333,7 +3403,8 @@
       "interaction": "Notebook",
       "illustration": 4,
       "components": "Compare",
-      "responsive": "Tool first"
+      "responsive": "Tool first",
+      "style": "Periodical"
     }
   },
   {
@@ -3378,7 +3449,8 @@
       "interaction": "Proportion",
       "illustration": 5,
       "components": "Folds",
-      "responsive": "Cover"
+      "responsive": "Cover",
+      "style": "Instrument"
     }
   },
   {
@@ -3423,7 +3495,8 @@
       "interaction": "Shortlist",
       "illustration": 6,
       "components": "Abacus",
-      "responsive": "Index"
+      "responsive": "Index",
+      "style": "Cut paper"
     }
   },
   {
@@ -3468,7 +3541,8 @@
       "interaction": "Threshold",
       "illustration": 10,
       "components": "Ratio",
-      "responsive": "Tool first"
+      "responsive": "Tool first",
+      "style": "Mosaic"
     }
   },
   {
@@ -3513,7 +3587,8 @@
       "interaction": "Pairing",
       "illustration": 0,
       "components": "Compare",
-      "responsive": "Cover"
+      "responsive": "Cover",
+      "style": "Observatorium"
     }
   },
   {
@@ -3558,7 +3633,8 @@
       "interaction": "Breakdown",
       "illustration": 1,
       "components": "Folds",
-      "responsive": "Index"
+      "responsive": "Index",
+      "style": "Block print"
     }
   },
   {
@@ -3603,7 +3679,8 @@
       "interaction": "Quiz",
       "illustration": 2,
       "components": "Abacus",
-      "responsive": "Summary"
+      "responsive": "Summary",
+      "style": "Museum label"
     }
   },
   {
@@ -3648,7 +3725,8 @@
       "interaction": "Allocation",
       "illustration": 3,
       "components": "Calendar",
-      "responsive": "Split toolbar"
+      "responsive": "Split toolbar",
+      "style": "Ribbon"
     }
   },
   {
@@ -3693,7 +3771,8 @@
       "interaction": "Progress",
       "illustration": 4,
       "components": "Timeline",
-      "responsive": "Reading order"
+      "responsive": "Reading order",
+      "style": "Periodical"
     }
   },
   {
@@ -3738,7 +3817,8 @@
       "interaction": "Notebook",
       "illustration": 5,
       "components": "Schedule",
-      "responsive": "Poster"
+      "responsive": "Poster",
+      "style": "Instrument"
     }
   },
   {
@@ -3783,7 +3863,8 @@
       "interaction": "Proportion",
       "illustration": 6,
       "components": "Leaderboard",
-      "responsive": "Scoreboard"
+      "responsive": "Scoreboard",
+      "style": "Cut paper"
     }
   },
   {
@@ -3828,7 +3909,8 @@
       "interaction": "Shortlist",
       "illustration": 7,
       "components": "Histogram",
-      "responsive": "Chapter"
+      "responsive": "Chapter",
+      "style": "Gallery wall"
     }
   },
   {
@@ -3873,7 +3955,8 @@
       "interaction": "Share",
       "illustration": 8,
       "components": "Carousel",
-      "responsive": "Journal"
+      "responsive": "Journal",
+      "style": "Scoreboard"
     }
   },
   {
@@ -3918,7 +4001,8 @@
       "interaction": "Ranking",
       "illustration": 9,
       "components": "Search",
-      "responsive": "Compact banner"
+      "responsive": "Compact banner",
+      "style": "Field notes"
     }
   },
   {
@@ -3963,7 +4047,8 @@
       "interaction": "Breakdown",
       "illustration": 2,
       "components": "Leaderboard",
-      "responsive": "Chapter"
+      "responsive": "Chapter",
+      "style": "Museum label"
     }
   },
   {
@@ -4008,7 +4093,8 @@
       "interaction": "Quiz",
       "illustration": 3,
       "components": "Histogram",
-      "responsive": "Journal"
+      "responsive": "Journal",
+      "style": "Ribbon"
     }
   },
   {
@@ -4053,7 +4139,8 @@
       "interaction": "Allocation",
       "illustration": 4,
       "components": "Carousel",
-      "responsive": "Compact banner"
+      "responsive": "Compact banner",
+      "style": "Periodical"
     }
   },
   {
@@ -4098,7 +4185,8 @@
       "interaction": "Progress",
       "illustration": 5,
       "components": "Search",
-      "responsive": "Tool first"
+      "responsive": "Tool first",
+      "style": "Instrument"
     }
   },
   {
@@ -4143,7 +4231,8 @@
       "interaction": "Notebook",
       "illustration": 6,
       "components": "Ratio",
-      "responsive": "Cover"
+      "responsive": "Cover",
+      "style": "Cut paper"
     }
   },
   {
@@ -4188,7 +4277,8 @@
       "interaction": "Proportion",
       "illustration": 7,
       "components": "Compare",
-      "responsive": "Index"
+      "responsive": "Index",
+      "style": "Gallery wall"
     }
   },
   {
@@ -4233,7 +4323,8 @@
       "interaction": "Shortlist",
       "illustration": 8,
       "components": "Folds",
-      "responsive": "Summary"
+      "responsive": "Summary",
+      "style": "Scoreboard"
     }
   },
   {
@@ -4278,7 +4369,8 @@
       "interaction": "Share",
       "illustration": 9,
       "components": "Abacus",
-      "responsive": "Split toolbar"
+      "responsive": "Split toolbar",
+      "style": "Field notes"
     }
   },
   {
@@ -4323,7 +4415,8 @@
       "interaction": "Ranking",
       "illustration": 10,
       "components": "Calendar",
-      "responsive": "Reading order"
+      "responsive": "Reading order",
+      "style": "Mosaic"
     }
   },
   {
@@ -4368,7 +4461,8 @@
       "interaction": "Threshold",
       "illustration": 0,
       "components": "Timeline",
-      "responsive": "Poster"
+      "responsive": "Poster",
+      "style": "Observatorium"
     }
   },
   {
@@ -4413,7 +4507,8 @@
       "interaction": "Recipe scaling",
       "illustration": 1,
       "components": "Schedule",
-      "responsive": "Scoreboard"
+      "responsive": "Scoreboard",
+      "style": "Block print"
     }
   },
   {
@@ -4458,7 +4553,8 @@
       "interaction": "Allocation",
       "illustration": 5,
       "components": "Abacus",
-      "responsive": "Reading order"
+      "responsive": "Reading order",
+      "style": "Instrument"
     }
   },
   {
@@ -4503,7 +4599,8 @@
       "interaction": "Progress",
       "illustration": 6,
       "components": "Calendar",
-      "responsive": "Poster"
+      "responsive": "Poster",
+      "style": "Cut paper"
     }
   }
 ]

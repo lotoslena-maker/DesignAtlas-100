@@ -9,5 +9,6 @@ Anniversary Trip · Hotel / Beach / Museum
 - illustration: 5
 - components: Abacus
 - responsive: Reading order
+- style: Instrument
 
 Shared collection runtime. Independent review pending.

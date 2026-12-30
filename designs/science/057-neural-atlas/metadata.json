@@ -40,6 +40,7 @@
     "interaction": "Recall test",
     "illustration": 6,
     "components": "Search",
-    "responsive": "Chapter"
+    "responsive": "Chapter",
+    "style": "Cut paper"
   }
 }

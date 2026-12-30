@@ -40,6 +40,7 @@
     "interaction": "Allocation",
     "illustration": 5,
     "components": "Abacus",
-    "responsive": "Reading order"
+    "responsive": "Reading order",
+    "style": "Instrument"
   }
 }

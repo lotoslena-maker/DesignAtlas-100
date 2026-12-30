@@ -9,5 +9,6 @@ Neural Atlas · Vision / Speech / Memory
 - illustration: 6
 - components: Search
 - responsive: Chapter
+- style: Cut paper
 
 Shared collection runtime. Independent review pending.

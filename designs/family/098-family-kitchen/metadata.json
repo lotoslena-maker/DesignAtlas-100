@@ -40,6 +40,7 @@
     "interaction": "Recipe scaling",
     "illustration": 1,
     "components": "Schedule",
-    "responsive": "Scoreboard"
+    "responsive": "Scoreboard",
+    "style": "Block print"
   }
 }

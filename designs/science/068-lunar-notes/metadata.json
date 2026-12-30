@@ -40,6 +40,7 @@
     "interaction": "Threshold",
     "illustration": 9,
     "components": "Schedule",
-    "responsive": "Reading order"
+    "responsive": "Reading order",
+    "style": "Field notes"
   }
 }

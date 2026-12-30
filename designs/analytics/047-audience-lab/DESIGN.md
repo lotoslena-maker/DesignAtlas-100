@@ -9,5 +9,6 @@ Audience Lab · Visitors / Members / Authors
 - illustration: 4
 - components: Calendar
 - responsive: Cover
+- style: Periodical
 
 Shared collection runtime. Independent review pending.

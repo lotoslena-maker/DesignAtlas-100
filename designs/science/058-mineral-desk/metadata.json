@@ -40,6 +40,7 @@
     "interaction": "Ranking",
     "illustration": 7,
     "components": "Ratio",
-    "responsive": "Journal"
+    "responsive": "Journal",
+    "style": "Gallery wall"
   }
 }

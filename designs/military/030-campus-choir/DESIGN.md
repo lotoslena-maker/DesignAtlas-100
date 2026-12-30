@@ -9,5 +9,6 @@ Campus Choir · Folk / Opera / Choral
 - illustration: 3
 - components: Schedule
 - responsive: Cover
+- style: Ribbon
 
 Shared collection runtime. Independent review pending.

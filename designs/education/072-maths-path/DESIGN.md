@@ -9,5 +9,6 @@ Maths Path · Algebra / Geometry / Statistics
 - illustration: 2
 - components: Search
 - responsive: Journal
+- style: Museum label
 
 Shared collection runtime. Independent review pending.

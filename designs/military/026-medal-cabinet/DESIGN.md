@@ -9,5 +9,6 @@ Medal Cabinet · Ribbons / Coins / Badges
 - illustration: 10
 - components: Folds
 - responsive: Chapter
+- style: Mosaic
 
 Shared collection runtime. Independent review pending.

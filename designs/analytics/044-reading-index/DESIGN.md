@@ -9,5 +9,6 @@ Reading Index · Fiction / Science / Comics
 - illustration: 1
 - components: Compare
 - responsive: Journal
+- style: Block print
 
 Shared collection runtime. Independent review pending.

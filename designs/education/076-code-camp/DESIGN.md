@@ -9,5 +9,6 @@ Code Camp · Markup / Styles / Scripts
 - illustration: 6
 - components: Abacus
 - responsive: Index
+- style: Cut paper
 
 Shared collection runtime. Independent review pending.

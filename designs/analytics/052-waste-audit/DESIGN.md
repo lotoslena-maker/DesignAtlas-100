@@ -9,5 +9,6 @@ Waste Audit · Glass / Plastic / Metal
 - illustration: 9
 - components: Carousel
 - responsive: Poster
+- style: Field notes
 
 Shared collection runtime. Independent review pending.

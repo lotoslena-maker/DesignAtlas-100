@@ -9,5 +9,6 @@ Light Spectrum · Red / Green / Blue
 - illustration: 10
 - components: Abacus
 - responsive: Cover
+- style: Mosaic
 
 Shared collection runtime. Independent review pending.

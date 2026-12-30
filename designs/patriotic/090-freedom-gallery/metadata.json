@@ -40,6 +40,7 @@
     "interaction": "Allocation",
     "illustration": 4,
     "components": "Carousel",
-    "responsive": "Compact banner"
+    "responsive": "Compact banner",
+    "style": "Periodical"
   }
 }

@@ -40,6 +40,7 @@
     "interaction": "Threshold",
     "illustration": 7,
     "components": "Leaderboard",
-    "responsive": "Split toolbar"
+    "responsive": "Split toolbar",
+    "style": "Gallery wall"
   }
 }

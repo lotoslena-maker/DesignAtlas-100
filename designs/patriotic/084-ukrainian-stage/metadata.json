@@ -40,6 +40,7 @@
     "interaction": "Proportion",
     "illustration": 6,
     "components": "Leaderboard",
-    "responsive": "Scoreboard"
+    "responsive": "Scoreboard",
+    "style": "Cut paper"
   }
 }

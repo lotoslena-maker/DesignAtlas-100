@@ -9,5 +9,6 @@ Art School · Drawing / Painting / Sculpture
 - illustration: 3
 - components: Ratio
 - responsive: Compact banner
+- style: Ribbon
 
 Shared collection runtime. Independent review pending.

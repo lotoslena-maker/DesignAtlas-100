@@ -40,6 +40,7 @@
     "interaction": "Progress",
     "illustration": 5,
     "components": "Search",
-    "responsive": "Tool first"
+    "responsive": "Tool first",
+    "style": "Instrument"
   }
 }

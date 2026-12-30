@@ -9,5 +9,6 @@ Baby Journal · Steps / Words / Smiles
 - illustration: 0
 - components: Timeline
 - responsive: Poster
+- style: Observatorium
 
 Shared collection runtime. Independent review pending.

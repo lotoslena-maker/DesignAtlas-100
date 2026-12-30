@@ -9,5 +9,6 @@ City Heritage · Squares / Streets / Bridges
 - illustration: 9
 - components: Search
 - responsive: Compact banner
+- style: Field notes
 
 Shared collection runtime. Independent review pending.

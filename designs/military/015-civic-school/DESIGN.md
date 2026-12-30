@@ -9,5 +9,6 @@ Civic School · Law / Debate / Media
 - illustration: 7
 - components: Schedule
 - responsive: Tool first
+- style: Gallery wall
 
 Shared collection runtime. Independent review pending.

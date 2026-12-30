@@ -40,6 +40,7 @@
     "interaction": "Threshold",
     "illustration": 10,
     "components": "Ratio",
-    "responsive": "Tool first"
+    "responsive": "Tool first",
+    "style": "Mosaic"
   }
 }

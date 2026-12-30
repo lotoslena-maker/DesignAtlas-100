@@ -9,5 +9,6 @@ Ukrainian Stage · Dance / Song / Theatre
 - illustration: 6
 - components: Leaderboard
 - responsive: Scoreboard
+- style: Cut paper
 
 Shared collection runtime. Independent review pending.

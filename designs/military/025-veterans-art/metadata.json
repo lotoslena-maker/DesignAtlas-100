@@ -40,6 +40,7 @@
     "interaction": "Allocation",
     "illustration": 9,
     "components": "Compare",
-    "responsive": "Scoreboard"
+    "responsive": "Scoreboard",
+    "style": "Field notes"
   }
 }

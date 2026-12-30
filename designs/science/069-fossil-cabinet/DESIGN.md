@@ -9,5 +9,6 @@ Fossil Cabinet · Shells / Bones / Leaves
 - illustration: 10
 - components: Leaderboard
 - responsive: Poster
+- style: Mosaic
 
 Shared collection runtime. Independent review pending.

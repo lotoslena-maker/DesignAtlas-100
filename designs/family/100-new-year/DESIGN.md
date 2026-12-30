@@ -9,5 +9,6 @@ New Year · Wishes / Plans / Dreams
 - illustration: 6
 - components: Calendar
 - responsive: Poster
+- style: Cut paper
 
 Shared collection runtime. Independent review pending.

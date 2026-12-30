@@ -9,5 +9,6 @@ Campus Access · Ramps / Lifts / Signs
 - illustration: 4
 - components: Ratio
 - responsive: Scoreboard
+- style: Periodical
 
 Shared collection runtime. Independent review pending.

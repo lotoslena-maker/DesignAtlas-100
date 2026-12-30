@@ -40,6 +40,7 @@
     "interaction": "Conversion estimate",
     "illustration": 4,
     "components": "Histogram",
-    "responsive": "Poster"
+    "responsive": "Poster",
+    "style": "Periodical"
   }
 }

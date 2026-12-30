@@ -40,6 +40,7 @@
     "interaction": "Breakdown",
     "illustration": 0,
     "components": "Histogram",
-    "responsive": "Scoreboard"
+    "responsive": "Scoreboard",
+    "style": "Observatorium"
   }
 }

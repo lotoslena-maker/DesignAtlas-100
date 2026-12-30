@@ -9,5 +9,6 @@ Museum Night · Tours / Workshops / Concerts
 - illustration: 1
 - components: Calendar
 - responsive: Compact banner
+- style: Block print
 
 Shared collection runtime. Independent review pending.

@@ -9,5 +9,6 @@ Web Metrics · Clicks / Views / Saves
 - illustration: 4
 - components: Histogram
 - responsive: Poster
+- style: Periodical
 
 Shared collection runtime. Independent review pending.

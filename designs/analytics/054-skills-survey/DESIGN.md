@@ -9,5 +9,6 @@ Skills Survey · Writing / Coding / Design
 - illustration: 0
 - components: Ratio
 - responsive: Chapter
+- style: Observatorium
 
 Shared collection runtime. Independent review pending.

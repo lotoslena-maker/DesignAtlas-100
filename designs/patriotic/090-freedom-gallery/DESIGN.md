@@ -9,5 +9,6 @@ Freedom Gallery · Posters / Murals / Portraits
 - illustration: 4
 - components: Carousel
 - responsive: Compact banner
+- style: Periodical
 
 Shared collection runtime. Independent review pending.

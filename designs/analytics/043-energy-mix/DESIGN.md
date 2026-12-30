@@ -9,5 +9,6 @@ Energy Mix · Wind / Solar / Hydro
 - illustration: 8
 - components: Calendar
 - responsive: Tool first
+- style: Scoreboard
 
 Shared collection runtime. Independent review pending.

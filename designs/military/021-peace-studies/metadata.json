@@ -40,6 +40,7 @@
     "interaction": "Share",
     "illustration": 2,
     "components": "Compare",
-    "responsive": "Poster"
+    "responsive": "Poster",
+    "style": "Museum label"
   }
 }

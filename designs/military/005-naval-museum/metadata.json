@@ -40,6 +40,7 @@
     "interaction": "Breakdown",
     "illustration": 5,
     "components": "Ratio",
-    "responsive": "Split toolbar"
+    "responsive": "Split toolbar",
+    "style": "Instrument"
   }
 }

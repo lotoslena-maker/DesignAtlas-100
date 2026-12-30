@@ -9,5 +9,6 @@ Veterans Forum · Mentoring / Careers / Sports
 - illustration: 3
 - components: Carousel
 - responsive: Index
+- style: Ribbon
 
 Shared collection runtime. Independent review pending.

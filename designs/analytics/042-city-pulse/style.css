@@ -58,3 +58,14 @@ figure{position:relative;isolation:isolate;min-height:16rem}
 #nav input[type=number]{width:5em}
 
 @media(max-width:959px){#art{opacity:.08}figure{min-height:0}}
+/* Gallery wall */
+header{margin-top:1rem;border:0;border-left:6px solid var(--accent);padding:.35rem 0 .35rem 1.2rem}
+header strong{letter-spacing:.18em}
+h1{font-weight:300;line-height:1.12}
+figure{border:1rem solid var(--paper);border-radius:0;outline:1px solid;outline-color:var(--ink);box-shadow:0 .8rem 1.3rem #0002}
+button,select,summary{border-radius:0;border:1px solid;padding:.5rem .8rem}
+article{padding-left:1rem;border:0}
+#score{font-weight:300;font-family:system-ui}
+#meter{height:3px}
+
+header button:focus-visible{outline-color:currentColor;outline-offset:-5px}

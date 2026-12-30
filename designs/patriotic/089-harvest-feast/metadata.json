@@ -40,6 +40,7 @@
     "interaction": "Quiz",
     "illustration": 3,
     "components": "Histogram",
-    "responsive": "Journal"
+    "responsive": "Journal",
+    "style": "Ribbon"
   }
 }

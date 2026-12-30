@@ -40,6 +40,7 @@
     "interaction": "Breakdown",
     "illustration": 6,
     "components": "Timeline",
-    "responsive": "Compact banner"
+    "responsive": "Compact banner",
+    "style": "Cut paper"
   }
 }

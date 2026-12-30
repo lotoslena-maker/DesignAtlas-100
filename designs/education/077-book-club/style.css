@@ -58,3 +58,14 @@ figure{position:relative;isolation:isolate;min-height:16rem}
 #nav input[type=number]{width:5em}
 
 @media(max-width:959px){#task{padding:1rem;border:1px solid}output{min-height:0}}
+/* Mosaic */
+header{border:0}
+header strong:before{content:"❖ ";color:var(--accent);font-size:1.7rem}
+figure{border:6px double var(--paper);border-radius:2rem 0}
+article{border:0;padding:1rem;border-radius:2rem 0;background:var(--paper);color:var(--ink);outline:2px solid var(--accent)}
+#meter{height:12px;background:repeating-linear-gradient(45deg,var(--accent) 0 8px,transparent 8px 12px)}
+button,select,summary{border-radius:1rem 0;font-weight:650}
+nav{gap:.9rem}
+footer{font-family:Georgia,serif;text-align:right}
+
+header button:focus-visible{outline-color:currentColor;outline-offset:-5px}

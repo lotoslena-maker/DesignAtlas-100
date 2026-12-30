@@ -40,6 +40,7 @@
     "interaction": "Proportion",
     "illustration": 0,
     "components": "Search",
-    "responsive": "Split toolbar"
+    "responsive": "Split toolbar",
+    "style": "Observatorium"
   }
 }

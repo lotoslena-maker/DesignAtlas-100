@@ -76,6 +76,9 @@ def create(record):
     css+='@media(max-width:959px){main{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "n" "f" "a" "s"}header strong{width:100%}}'
     css=css.replace('"t" "n" "f" "a" "s"', ' '.join('"'+x+'"' for x in order.split()))
     css+='\n'+read('modules.css')+'\n@media(max-width:959px){'+rules+'}'
+    direction=read('directions.css').split('/* ')[art+1]
+    css+='\n/* '+direction
+    css+='\nheader button:focus-visible{outline-color:currentColor;outline-offset:-5px}\n'
     write('style.css',css)
     pairs=topics.split()
     labels=list(zip(pairs[1::2],pairs[::2]))
@@ -102,7 +105,7 @@ def create(record):
 <text x="36" y="232" font-size="40">{en}</text>
 <text x="36" y="398" font-size="22">{control} · {feature}</text></g>
 <g transform="translate(454 55)" color="#{accent}">{svg.replace('<svg ','<svg width="330" height="330" ')}</g></svg>''')
-    traits=dict(composition=style,typography=family+' '+fontcss,navigation=control,interaction=feature,illustration=art,components=panel,responsive=mobile)
+    traits=dict(composition=style,typography=family+' '+fontcss,navigation=control,interaction=feature,illustration=art,components=panel,responsive=mobile,style=direction.split(" */")[0])
     desc=dict(uk=uk+' · '+' / '.join(x[0] for x in labels),en=en+' · '+' / '.join(x[1] for x in labels))
     meta=dict(id=ident,slug=slug,name=en,nameUk=uk,category=cat,subcategory='',country='International',style=style,status='candidate',version='0.2.0',author='DesignAtlas 100',license='Original, owner approval pending',description=desc,languages=['uk','en'],features=[feature,control,'theme-toggle','language-toggle'],entry=str(folder/'index.html'),preview=str(folder/'preview.svg'),passport=str(folder/'DESIGN.md'),palette=palette,uniqueness=traits)
     write('metadata.json',dump(meta))

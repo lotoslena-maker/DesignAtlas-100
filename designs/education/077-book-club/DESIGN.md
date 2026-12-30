@@ -9,5 +9,6 @@ Book Club · Fantasy / Mystery / Memoirs
 - illustration: 10
 - components: Ratio
 - responsive: Tool first
+- style: Mosaic
 
 Shared collection runtime. Independent review pending.

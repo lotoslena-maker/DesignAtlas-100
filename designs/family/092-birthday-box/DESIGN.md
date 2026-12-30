@@ -9,5 +9,6 @@ Birthday Box · Cake / Games / Gifts
 - illustration: 6
 - components: Ratio
 - responsive: Cover
+- style: Cut paper
 
 Shared collection runtime. Independent review pending.

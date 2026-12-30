@@ -9,5 +9,6 @@ Stellar Survey · Giants / Dwarfs / Pulsars
 - illustration: 9
 - components: Folds
 - responsive: Tool first
+- style: Field notes
 
 Shared collection runtime. Independent review pending.

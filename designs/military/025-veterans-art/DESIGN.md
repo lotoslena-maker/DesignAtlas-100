@@ -9,5 +9,6 @@ Veterans Art · Prints / Ceramics / Photos
 - illustration: 9
 - components: Compare
 - responsive: Scoreboard
+- style: Field notes
 
 Shared collection runtime. Independent review pending.

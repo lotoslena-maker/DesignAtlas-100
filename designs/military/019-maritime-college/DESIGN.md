@@ -9,5 +9,6 @@ Maritime College · Ecology / Physics / Astronomy
 - illustration: 0
 - components: Search
 - responsive: Split toolbar
+- style: Observatorium
 
 Shared collection runtime. Independent review pending.

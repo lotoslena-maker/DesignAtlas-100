@@ -40,6 +40,7 @@
     "interaction": "Progress",
     "illustration": 1,
     "components": "Compare",
-    "responsive": "Journal"
+    "responsive": "Journal",
+    "style": "Block print"
   }
 }

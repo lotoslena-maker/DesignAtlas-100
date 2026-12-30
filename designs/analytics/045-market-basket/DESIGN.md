@@ -9,5 +9,6 @@ Market Basket · Fruit / Bread / Dairy
 - illustration: 2
 - components: Folds
 - responsive: Compact banner
+- style: Museum label
 
 Shared collection runtime. Independent review pending.

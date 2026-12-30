@@ -9,5 +9,6 @@ Sound Lab · Pitch / Rhythm / Timbre
 - illustration: 2
 - components: Schedule
 - responsive: Split toolbar
+- style: Museum label
 
 Shared collection runtime. Independent review pending.

@@ -9,5 +9,6 @@ Glacier Log · Ice / Water / Rock
 - illustration: 7
 - components: Calendar
 - responsive: Summary
+- style: Gallery wall
 
 Shared collection runtime. Independent review pending.

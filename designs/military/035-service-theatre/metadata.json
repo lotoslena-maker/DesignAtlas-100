@@ -40,6 +40,7 @@
     "interaction": "Progress",
     "illustration": 0,
     "components": "Leaderboard",
-    "responsive": "Summary"
+    "responsive": "Summary",
+    "style": "Observatorium"
   }
 }

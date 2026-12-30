@@ -9,5 +9,6 @@ Robot Studio · Sensors / Motors / Frames
 - illustration: 8
 - components: Timeline
 - responsive: Split toolbar
+- style: Scoreboard
 
 Shared collection runtime. Independent review pending.

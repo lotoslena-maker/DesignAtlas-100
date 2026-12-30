@@ -9,5 +9,6 @@ Garden Party · Roses / Tulips / Lilies
 - illustration: 10
 - components: Calendar
 - responsive: Reading order
+- style: Mosaic
 
 Shared collection runtime. Independent review pending.

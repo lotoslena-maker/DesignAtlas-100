@@ -40,6 +40,7 @@
     "interaction": "Threshold",
     "illustration": 4,
     "components": "Abacus",
-    "responsive": "Chapter"
+    "responsive": "Chapter",
+    "style": "Periodical"
   }
 }

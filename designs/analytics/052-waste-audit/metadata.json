@@ -40,6 +40,7 @@
     "interaction": "Breakdown",
     "illustration": 9,
     "components": "Carousel",
-    "responsive": "Poster"
+    "responsive": "Poster",
+    "style": "Field notes"
   }
 }

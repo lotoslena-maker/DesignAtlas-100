@@ -9,5 +9,6 @@ Naval Museum · Sails / Compasses / Models
 - illustration: 5
 - components: Ratio
 - responsive: Split toolbar
+- style: Instrument
 
 Shared collection runtime. Independent review pending.

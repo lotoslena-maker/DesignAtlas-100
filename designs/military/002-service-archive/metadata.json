@@ -40,6 +40,7 @@
     "interaction": "Ranking",
     "illustration": 2,
     "components": "Histogram",
-    "responsive": "Cover"
+    "responsive": "Cover",
+    "style": "Museum label"
   }
 }

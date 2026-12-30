@@ -40,6 +40,7 @@
     "interaction": "Pairing",
     "illustration": 10,
     "components": "Leaderboard",
-    "responsive": "Poster"
+    "responsive": "Poster",
+    "style": "Mosaic"
   }
 }

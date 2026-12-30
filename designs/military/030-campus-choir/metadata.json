@@ -40,6 +40,7 @@
     "interaction": "Share",
     "illustration": 3,
     "components": "Schedule",
-    "responsive": "Cover"
+    "responsive": "Cover",
+    "style": "Ribbon"
   }
 }

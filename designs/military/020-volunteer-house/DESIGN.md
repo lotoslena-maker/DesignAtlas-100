@@ -9,5 +9,6 @@ Volunteer House · Books / Events / Translation
 - illustration: 1
 - components: Ratio
 - responsive: Reading order
+- style: Block print
 
 Shared collection runtime. Independent review pending.

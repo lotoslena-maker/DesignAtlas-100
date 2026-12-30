@@ -58,3 +58,17 @@ figure{position:relative;isolation:isolate;min-height:16rem}
 #nav input[type=number]{width:5em}
 
 @media(max-width:959px){main{gap:1rem}h1{font-family:Georgia,serif}figure{border:6px double var(--paper)}}
+/* Periodical */
+header{border-bottom:9px solid var(--ink);font-family:Georgia,serif}
+header strong{font:900 clamp(1rem,2vw,1.8rem)/1 Georgia,serif;letter-spacing:-.04em}
+h1{border-bottom:1px solid;padding-bottom:.25em;text-wrap:balance}
+article{border:0;border-top:4px double;border-bottom:1px solid}
+h2{font:italic 1.7rem Georgia,serif}
+figure{border-radius:0;background:var(--ink)}
+#art{opacity:.045}
+button,select,summary{font-family:Georgia,serif;border-radius:0;border-width:0 0 1px}
+#score{font-family:Georgia,serif}
+#meter{height:2px}
+footer{border-top:5px double;margin-top:2rem}
+
+header button:focus-visible{outline-color:currentColor;outline-offset:-5px}

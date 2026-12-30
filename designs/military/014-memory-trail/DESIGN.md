@@ -9,5 +9,6 @@ Memory Trail · Chapel / Monument / Grove
 - illustration: 6
 - components: Timeline
 - responsive: Compact banner
+- style: Cut paper
 
 Shared collection runtime. Independent review pending.
