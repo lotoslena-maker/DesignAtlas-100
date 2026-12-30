@@ -1,0 +1,51 @@
+"""Run with Python Playwright and system Chromium from the repository root."""
+import http.server
+import threading
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from playwright.sync_api import sync_playwright, expect
+
+with http.server.ThreadingHTTPServer(("127.0.0.1", 0), http.server.SimpleHTTPRequestHandler) as server, sync_playwright() as pw, TemporaryDirectory() as tmp:
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    browser = pw.chromium.launch(executable_path="/usr/bin/chromium", args=["--no-sandbox"])
+    page = browser.new_page()
+    page.set_default_timeout(7500)
+    page.on("console",lambda msg:print(msg.text[:200]))
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    url = f"http://127.0.0.1:{server.server_port}/demo.html"
+    page.goto(url + "?id=011&compare=001")
+    expect(page.locator("#second")).to_contain_text("001")
+    for width in [390, 768, 1440]:
+        page.set_viewport_size({"width": width, "height": 900})
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    for mode, size in [("mobile",390), ("tablet",768)]:
+        page.click(f'button[data-device="{mode}"]')
+        for pane in ["#frame", "#other"]:
+            expect(page.locator(pane)).to_have_css("width", f"{size}px")
+    page.click("button[data-device=desktop]")
+    page.select_option("#compare", "")
+    expect(page.locator("#second-stage")).to_be_hidden()
+    page.click("summary")
+    page.select_option("#font", "Georgia")
+    page.click("#editor .primary")
+    demo = page.frame_locator("#frame")
+    expect(demo.locator("h1").first).to_have_css("font-family", "Georgia, sans-serif")
+    demo.locator('nav [href="#programs"]').click()
+    expect(demo.locator("#programs")).to_be_visible()
+    with page.expect_download() as download:
+        page.click("#export")
+    path = Path(tmp) / "demo.html"
+    download.value.save_as(path)
+    page.click("button[type=reset]")
+    expect(demo.locator("h1").first).not_to_have_css("font-family", "Georgia, sans-serif")
+    page.context.set_offline(True)
+    page.set_content(path.read_text(encoding="utf-8"))
+    expect(page.locator("h1").first).to_have_css("font-family", "Georgia, sans-serif")
+    assert page.locator("img").first.evaluate("img=>img.naturalWidth>0")
+    page.click("#language")
+    expect(page.locator("html")).to_have_attribute("lang","en")
+    assert not errors, errors
+    browser.close()
+    server.shutdown()
+    print("Studio smoke test passed")

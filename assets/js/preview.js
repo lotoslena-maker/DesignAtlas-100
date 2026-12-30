@@ -1,1 +1,133 @@
-"use strict";const frame=document.getElementById("frame"),status=document.getElementById("preview-status"),standalone=document.getElementById("standalone");const id=new URLSearchParams(location.search).get("id");document.querySelectorAll("[data-device]:is(button)").forEach(b=>b.addEventListener("click",()=>{frame.dataset.device=b.dataset.device;document.querySelectorAll("button[data-device]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)))}));fetch("catalog/designs.json").then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{const d=data.find(x=>x.id===id);if(!d||typeof d.entry!=="string"||!/^designs\/[a-z0-9-]+\/[a-z0-9-]+\/index\.html$/.test(d.entry))throw Error();document.getElementById("design-title").textContent=d.id+" — "+d.name;frame.src=d.entry;standalone.href=d.entry;standalone.hidden=false;status.textContent=d.status==="accepted"?"Прийнятий дизайн":"Кандидат · інтерактивна демонстрація"}).catch(()=>{status.textContent="Дизайн не знайдено або каталог недоступний."});
+"use strict";
+(() => {
+  const get = id => document.getElementById(id);
+  const params = new URLSearchParams(location.search);
+  const frame = get("frame");
+  const compare = get("compare");
+
+  async function read(path) {
+    const response = await fetch(path, {redirect:"error"});
+    if (!response.ok) throw Error("Unavailable file");
+    return response.text();
+  }
+
+  // Bundle local assets as data URLs. Never insert demo markup into the studio DOM.
+  async function bundle(design) {
+    let html = await read(design.entry);
+    const base = design.entry.slice(0, -"index.html".length);
+    const mime = {css:"text/css", js:"text/javascript", svg:"image/svg+xml"};
+    const references = /\b(src|href)=(["'])([\w.-]+\.(css|js|svg))\2/gi;
+    for (const [ref, attribute, , file, ext] of html.matchAll(references)) {
+      const content = await read(base + file);
+      const url = "data:" + mime[ext] + ";charset=utf-8," + encodeURIComponent(content).replaceAll("'", "%27");
+      html = html.replaceAll(ref, () => attribute + '="' + url + '"');
+    }
+    if (/<(?:img|script)\b[^>]*\bsrc=["'](?!data:)|<link\b[^>]*href=["'](?!data:)/i.test(html))
+      throw Error("Unsupported dependency");
+    const policy = "default-src 'none'; style-src data: 'unsafe-inline'; script-src data: 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'";
+    const notice = [design.name, design.author, design.license].join(" · ").replaceAll("&","&amp;").replaceAll('"',"&quot;").replaceAll("<","&lt;");
+    if (!/<head>/i.test(html)) html = html.replace(/<html[^>]*>/i, "$&<head>");
+    return html.replace(/<head>/i, () => `<head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="${policy}"><meta name="author" content="${notice}">`);
+  }
+
+  function edited(source) {
+    const font = get("font").value;
+    const size = get("size").value;
+    const color = get("color").value;
+    if (!["","Georgia","Arial","monospace"].includes(font) ||
+        !["100%","110%","125%"].includes(size) || !/^#[\da-f]{6}$/i.test(color)) throw Error();
+    let css = size === "100%" ? "" : `html{font-size:${size}!important}`;
+    if (font) css += `h1,h2,h3{font-family:${font},sans-serif!important}`;
+    if (get("custom").checked) css += `:root{--accent:${color}!important}h1{color:${color}!important}`;
+    return source.replace(/<head>/i, `<head><style>${css}</style>`);
+  }
+
+  function editor(design) {
+    let source, preview;
+    const form = get("editor");
+    const result = get("result");
+    async function apply(download) {
+      const buttons = form.querySelectorAll("button");
+      buttons.forEach(button => button.disabled = true);
+      try {
+        source ??= await bundle(design);
+        const output = edited(source);
+        if (download) {
+          const link = document.createElement("a");
+          link.href = URL.createObjectURL(new Blob([output], {type:"text/html;charset=utf-8"}));
+          link.download = "DesignAtlas-" + design.id + ".html";
+          link.click();
+          setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+          result.textContent = "HTML підготовлено для завантаження.";
+        } else {
+          if (preview) URL.revokeObjectURL(preview);
+          // Sandboxed Blob documents cannot reload their own URL for a fragment.
+          const route = `<script>document.addEventListener("click", event => {
+            const link = event.target.closest('a[href^="#"]');
+            if (!link || event.defaultPrevented) return;
+            event.preventDefault();
+            history.pushState(null,"",link.hash);
+            dispatchEvent(new HashChangeEvent("hashchange"));
+            document.getElementById(link.hash.slice(1))?.scrollIntoView();
+          });</script>`;
+          preview = URL.createObjectURL(new Blob([output.replace("<head>", "<head>" + route)], {type:"text/html;charset=utf-8"}));
+          frame.src = preview;
+          result.textContent = "Зміни застосовано.";
+        }
+      } catch {
+        result.textContent = "Не вдалося зібрати файл. Перевірте доступність та формат ресурсів.";
+      } finally {
+        buttons.forEach(button => button.disabled = false);
+      }
+    }
+    form.onsubmit = event => {event.preventDefault(); apply(false);};
+    form.onreset = () => {frame.src = design.entry; if (preview) URL.revokeObjectURL(preview); result.textContent = "Відновлено оригінал.";};
+    get("color").oninput = () => get("custom").checked = true;
+    get("export").onclick = () => apply(true);
+  }
+
+  function label(design) {return design.id + " — " + design.name;}
+  function describe(slot, design) {
+    get(slot).textContent = label(design);
+    get(slot + "-info").textContent = design.style + " · " + design.description.uk;
+  }
+  async function start() {
+    const registry = JSON.parse(await read("catalog/designs.json")).filter(d =>
+      /^\d{3,}$/.test(d.id) && /^designs\/[a-z0-9-]+\/[a-z0-9-]+\/index\.html$/.test(d.entry));
+    const design = registry.find(d => d.id === params.get("id"));
+    if (!design) throw Error();
+    get("design-title").textContent = label(design);
+    get("preview-status").textContent = design.status === "accepted" ? "Прийнятий дизайн" : "Кандидат · інтерактивна демонстрація";
+    get("license").textContent = design.license;
+    describe("first", design);
+    frame.src = design.entry;
+    get("standalone").href = design.entry;
+    const others = registry.filter(d => d.id !== design.id);
+    for (const d of others) compare.add(new Option(label(d), d.id));
+    function refresh() {
+      const selected = others.find(d => d.id === compare.value);
+      get("second-stage").hidden = !selected;
+      if (selected) {
+        describe("second", selected);
+        get("other").src = selected.entry;
+        params.set("compare", selected.id);
+      } else {
+        get("other").removeAttribute("src");
+        params.delete("compare");
+      }
+      history.replaceState(null, "", "?" + params);
+    }
+    compare.value = params.get("compare") || "";
+    if (!compare.value) compare.value = "";
+    compare.onchange = refresh;
+    refresh();
+    const devices = document.querySelectorAll("button[data-device]");
+    for (const button of devices) button.onclick = () => {
+      for (const pane of [frame, get("other")]) pane.dataset.device = button.dataset.device;
+      for (const item of devices) item.setAttribute("aria-pressed", String(item === button));
+    };
+    editor(design);
+    get("studio").hidden = false;
+  }
+  start().catch(() => get("preview-status").textContent = "Дизайн не знайдено або каталог недоступний.");
+})();
