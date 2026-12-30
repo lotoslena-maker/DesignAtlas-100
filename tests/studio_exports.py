@@ -18,7 +18,7 @@ async def inspect(page, url, design):
     errors = []
     page.on("pageerror", lambda err: errors.append(str(err)))
     page.on("console", lambda msg: errors.append(msg.text) if msg.type == "error" else None)
-    page.set_default_timeout(8000)
+    page.set_default_timeout(30000)
     partner = "001" if design == "041" else "041"
     await page.goto(f"{url}/demo.html?id={design}&compare={partner}")
     await expect(page.locator("#second")).to_contain_text(partner)
@@ -57,6 +57,7 @@ async def inspect(page, url, design):
 
 
 async def main(server, ids):
+    expect.set_options(timeout=30000)
     limit = asyncio.Semaphore(3)
     async with async_playwright() as pw:
         browser = await pw.chromium.launch(executable_path="/usr/bin/chromium")

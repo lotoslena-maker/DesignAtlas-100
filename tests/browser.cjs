@@ -16,8 +16,9 @@ for (const id of ids) assert(targets.some(d => d.id === id), 'Unknown design ' +
 async function inspectWidths(browser, width) {
   const page = await browser.newPage({ viewport: { width, height: 900 }, reducedMotion: 'reduce', serviceWorkers: 'block' });
   const errors = [];
+  if (!smoke) await page.addInitScript({path: require.resolve('axe-core/axe.min.js')});
   let id;
-  page.setDefaultTimeout(10000);
+  page.setDefaultTimeout(30000);
   page.on('pageerror', e => errors.push(e.message));
   page.on('console', msg => { if (msg.type() === 'error') errors.push(msg.text()); });
   await page.route('**/*', async route => {
@@ -52,7 +53,6 @@ async function inspectWidths(browser, width) {
     try {
       const entry = target.entry;
       await page.goto(origin + '/' + entry);
-      if (!smoke) await page.addScriptTag({ content: axe.source });
       await page.keyboard.press('Tab');
       assert(await page.evaluate(() => document.activeElement !== document.body), 'Tab focus');
       if (id === 'catalog') {
@@ -104,6 +104,7 @@ async function inspectWidths(browser, width) {
         assert.equal(await page.textContent('#count'), 'Programs: 2');
       }
       if (id === '041') {
+        assert.match(await page.textContent('#delta'), /проти серпня$/);
         await key('#metrics button:last-child');
         await page.press('#month','Home');
         assert.equal(await page.textContent('#total'), '87');

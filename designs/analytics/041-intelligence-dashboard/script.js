@@ -4,6 +4,9 @@ const data = [
   [475, 482, 784, 703, 827, 1042, 984, 813, 941, 1139, 1052, 954],
   [87, 62, 69, 44, 62, 31, 45, 88, 118, 54, 65, 39]
 ];
+// Ukrainian uses the genitive for the comparison period.
+const comparisonMonths = ["січня","лютого","березня","квітня","травня","червня",
+  "липня","серпня","вересня","жовтня","листопада","грудня"];
 const root = document.documentElement;
 const $ = id => document.getElementById(id);
 const buttons = [...document.querySelectorAll("#metrics button")];
@@ -24,7 +27,7 @@ function render() {
   const change = i ? (values[i] / values[i-1] - 1) : 0;
   $("delta").textContent = i ?
     change.toLocaleString(root.lang, {style:"percent", signDisplay:"always", maximumFractionDigits:1}) +
-      (en ? " vs " : " проти ") + months[i-1] :
+      (en ? " vs " + months[i-1] : " проти " + comparisonMonths[i-1]) :
     (en ? "First month" : "Перший місяць");
   const total = values.reduce((a,b) => a+b);
   $("annual").textContent = format.format(total);
