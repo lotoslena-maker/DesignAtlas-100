@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" fill="#0a151b"/>
+<g font-family="monospace" fill="#f0f8f8">
+<text x="44" y="48" font-size="19">◢ LUMEN / 041</text>
+<text x="44" y="100" font-family="sans-serif" font-weight="bold" font-size="36">Library intelligence</text>
+<rect x="42" y="125" width="716" height="291" rx="16" fill="#11242c"/>
+<text x="74" y="169" fill="#aac1ca">VISITS / SEPTEMBER</text>
+<text x="74" y="238" font-size="68">2,140</text>
+<text x="650" y="167" fill="#aac1ca">2025</text>
+<path d="M74 347L134 315 194 318 254 298 314 322 374 306 434 287 494 301 554 260 614 274 674 265 734 242" fill="none" stroke="#a1f58c" stroke-width="4"/>
+<path d="M74 378H734" stroke="#aac1ca" stroke-width="4"/>
+<path d="M554 243V378" stroke="#a1f58c" stroke-width="2"/>
+<circle cx="554" cy="378" r="10" fill="#a1f58c"/>
+</g></svg>

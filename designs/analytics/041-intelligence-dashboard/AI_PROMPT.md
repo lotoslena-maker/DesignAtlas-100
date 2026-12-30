@@ -1,0 +1,1 @@
+Build a bilingual library yearbook as a compact interactive instrument. Plot synthetic monthly data with a zero baseline, keyboard slider and table alternative. Maintain legibility in both themes. Avoid third-party dependencies.

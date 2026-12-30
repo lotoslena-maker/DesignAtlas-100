@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="uk" data-theme="dark">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intelligence Dashboard · 041</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+<header>
+  <strong><i aria-hidden="true">◢</i> LUMEN / 041</strong>
+  <button id="theme">Світла тема</button>
+  <button id="language">EN</button>
+</header>
+<main>
+  <div class="row">
+    <h1 data-en="Library intelligence">Бібліотечна аналітика</h1>
+    <small data-en="Sample data · 2025">Умовні дані · 2025</small>
+  </div>
+  <div id="metrics">
+    <button data-en="Visits">Візити</button>
+    <button data-en="Loans">Видачі</button>
+    <button data-en="New readers">Нові читачі</button>
+  </div>
+  <section>
+    <div class="row">
+      <div role="status">
+        <small id="period"></small>
+        <div id="total"></div>
+        <span id="delta"></span>
+      </div>
+      <div class="stats">
+        <small data-en="Monthly mean">Середнє за місяць</small>
+        <b id="mean"></b>
+        <small data-en="Annual total">Річна сума</small>
+        <b id="annual"></b>
+      </div>
+    </div>
+    <svg aria-hidden="true" viewBox="0 0 1100 260" preserveAspectRatio="none">
+      <defs><linearGradient id="fade" x2="0" y2="1">
+        <stop stop-color="currentColor" stop-opacity=".36"/>
+        <stop offset="1" stop-color="currentColor" stop-opacity="0"/>
+      </linearGradient></defs>
+      <path d="M0 10H1100M0 90H1100M0 170H1100M0 250H1100" stroke="currentColor" opacity=".25" stroke-dasharray="6"/>
+      <polygon fill="url(#fade)"/>
+      <polyline fill="none" stroke="currentColor" stroke-width="4"/>
+      <line y2="260" stroke="currentColor" stroke-width="3"/>
+      <circle r="9" fill="currentColor"/>
+    </svg>
+    <input id="month" type="range" min="1" max="12" value="9">
+    <div class="row">
+      <small data-en="Jan">Січ</small>
+      <label for="month" data-en="Choose month">Обрати місяць</label>
+      <small data-en="Dec">Гру</small>
+    </div>
+  </section>
+  <details>
+    <summary data-en="Monthly records">Дані за місяцями</summary>
+    <table>
+      <thead><tr><th data-en="Month">Місяць</th><th id="metric"></th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </details>
+</main>
+</html>

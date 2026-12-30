@@ -1,0 +1,42 @@
+:root {
+  color-scheme: dark;
+  --bg:#0a151b; --panel:#11242c; --ink:#f0f8f8; --muted:#aac1ca;
+  --pulse:#a1f58c; --border:#66838d;
+}
+:root[data-theme=light] {
+  color-scheme:light;
+  --bg:#edf2f2; --panel:#fff; --ink:#142b35; --muted:#445e68;
+  --pulse:#126239; --border:#6e8086;
+}
+body {margin:auto; max-width:1100px; padding:0 4vw 3rem; background:var(--bg); color:var(--ink); font:1rem system-ui,sans-serif}
+header,.row,#metrics {display:flex; align-items:center; gap:.65rem; flex-wrap:wrap}
+header {border-bottom:1px solid var(--border); padding:1rem 0}
+strong {margin-right:auto; font:700 1rem monospace; letter-spacing:.05em}
+i,#delta,svg {color:var(--pulse)}
+.row {justify-content:space-between}
+h1 {font-size:clamp(1.6rem,4vw,3rem); letter-spacing:-.04em; margin:0}
+main>.row {margin:2rem 0 1.5rem}
+button,summary {font:inherit; cursor:pointer; color:inherit; padding:.6rem .8rem; min-height:44px}
+button {background:transparent; border:1px solid var(--border); border-radius:2rem}
+button[aria-pressed=true] {background:var(--pulse); color:var(--bg); font-weight:bold}
+button:hover,summary:hover {text-decoration:underline}
+:focus-visible {outline:3px solid var(--ink); outline-offset:3px}
+section,details {background:var(--panel); border-radius:1rem; margin-top:1rem; padding:clamp(1rem,3vw,2rem)}
+small {color:var(--muted); text-transform:uppercase; font: .875rem monospace; letter-spacing:.05em}
+#total {font:clamp(3rem,8vw,6rem)/1.15 monospace; letter-spacing:-.07em}
+.stats {display:grid; gap:.3rem; text-align:right}
+b {font:1.45rem monospace}
+svg {display:block; width:calc(100% - 1.5rem); margin:1.6rem auto 0; height:clamp(145px,26vw,290px); overflow:visible}
+input {margin:0; width:100%; height:44px; accent-color:var(--pulse); cursor:ew-resize}
+details {padding:.4rem}
+summary {box-sizing:border-box}
+table {width:100%; border-collapse:collapse; text-align:left; font-variant-numeric:tabular-nums}
+th,td {padding:.65rem; border-top:1px solid var(--border)}
+tr>[id=metric],td {text-align:right}
+[aria-current=true] {color:var(--pulse)}
+@media(max-width:600px){
+  .stats {width:100%; grid-template-columns:1fr auto; align-items:center; text-align:left; margin-top:.6rem}
+  button {padding:.5rem .65rem; font-size:.93rem}
+  #metrics {gap:.35rem}
+  strong {font-size:.88rem}
+}

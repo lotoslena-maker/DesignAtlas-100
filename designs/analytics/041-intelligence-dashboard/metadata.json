@@ -1,0 +1,32 @@
+{
+  "id":"041",
+  "slug":"intelligence-dashboard",
+  "name":"Intelligence Dashboard",
+  "nameUk":"Аналітична панель бібліотеки",
+  "category":"analytics",
+  "subcategory":"",
+  "country":"UA",
+  "style":"Data Instrument",
+  "status":"candidate",
+  "version":"0.1.0",
+  "author":"DesignAtlas 100",
+  "license":"Original code; redistribution pending owner approval",
+  "description":{
+    "uk":"Досліджуйте річну статистику вигаданої бібліотеки за допомогою графіка, повзунка місяців і таблиці.",
+    "en":"Explore a fictional library’s year with an interactive trend chart, month slider and synchronized records."
+  },
+  "languages":["uk","en"],
+  "features":["responsive","theme-toggle","language-toggle","metric-selector","month-slider","data-table"],
+  "entry":"designs/analytics/041-intelligence-dashboard/index.html",
+  "preview":"designs/analytics/041-intelligence-dashboard/preview.svg",
+  "passport":"designs/analytics/041-intelligence-dashboard/DESIGN.md",
+  "palette":["#0a151b","#11242c","#f0f8f8","#aac1ca","#a1f58c"],
+  "uniqueness":{
+    "composition":"Wide single-plot instrument with paired period and year summaries",
+    "typography":"Oversized monospaced figures with uppercase unit captions",
+    "navigation":"In-place metric switches and linear month control",
+    "components":"Area plot with synchronized row cursor",
+    "interaction":"Scrub the year to inspect relative changes",
+    "responsive":"Annual totals become a stacked ledger below the current value"
+  }
+}

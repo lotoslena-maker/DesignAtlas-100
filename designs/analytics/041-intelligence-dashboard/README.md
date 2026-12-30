@@ -1,0 +1,1 @@
+Serve the repository with python3 -m http.server and open demo.html?id=041 after catalog generation. Standalone index.html also works locally. Data arrays in script.js each describe twelve synthetic monthly counts (Jan–Dec 2025).
