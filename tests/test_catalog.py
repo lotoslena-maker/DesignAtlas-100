@@ -65,5 +65,47 @@ class CatalogTest(unittest.TestCase):
             with self.assertRaises(AssertionError):
                 build(root)
 
+class ReviewTest(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+        shutil.copytree(ROOT / "catalog", self.root / "catalog")
+        shutil.copytree(ROOT / "designs/military", self.root / "designs/military",
+                        ignore=lambda p, names: [n for n in names if Path(p).name == "military"
+                                                 and not n.startswith(("001-", "011-"))])
+        self.folder = self.root / "designs/military/001-ukrainian-shield"
+        self.item = build(self.root)[0]
+
+    def test_invalid_metadata(self):
+        for patch in [{"description": {"uk": " ", "en": "English"}},
+                      {"description": {"uk": True, "en": "English"}},
+                      {"description": []}, {"features": "wrong"}, {"languages": ["uk"]},
+                      {"palette": [None]}, {"subcategory": []}, {"entry": 1}, {"uniqueness": {"style": []}}]:
+            with self.subTest(patch=patch), self.assertRaises(AssertionError):
+                (self.folder / "metadata.json").write_text(json.dumps({**self.item, **patch}))
+                build(self.root)
+        for malformed in [None, {}, [42], [{"id": []}]]:
+            with self.assertRaises(AssertionError):
+                validate(self.root, malformed if malformed is not None else [None])
+
+    def test_review_binding(self):
+        self.item.update(status="accepted", license="Fixture license")
+        (self.folder / "metadata.json").write_text(json.dumps(self.item))
+        evidence = dict.fromkeys(("ownerApproval","independentReviewer","functional","keyboard","contrast",
+                                  "security","provenance","responsive390","responsive768","responsive1440"), "fixture")
+        evidence.update(id="001", version=self.item["version"], nearestNeighbor="011",
+                        differences=dict.fromkeys(("composition","style","responsive","interaction","navigation"),"fixture"))
+        review = self.folder / "review.json"
+        review.write_text(json.dumps(evidence))
+        self.assertEqual(len(build(self.root)), 2)
+        for patch in ({"id":"011"}, {"version":"stale"}, {"nearestNeighbor":"001"}, {"nearestNeighbor":"404"},
+                      {"nearestNeighbor":None}, {"differences":[]}, {"functional":" "}):
+            with self.subTest(patch=patch), self.assertRaises(AssertionError):
+                record = {**evidence, **patch}
+                review.write_text(json.dumps({k:v for k,v in record.items() if v is not None}))
+                build(self.root)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -10,3 +10,7 @@
 Inspect contributions offline before opening a demo. Serve reviewed files only. The index must be index.html and the passport DESIGN.md in the design folder. Use sibling CSS, SVG and JS files for standalone export. The registry builder validates before replacing catalog/designs.json.
 
 Before changing status to accepted, resolve the license and supply review.json in the design directory with evidence strings for ownerApproval, independentReviewer, functional, keyboard, contrast, security, provenance, responsive390, responsive768, responsive1440. Include a differences object documenting the nearest neighbor and rationale for at least five of composition, typography, navigation, components, interaction, style, architecture, responsive. Verify all records manually. A passing validator does not authenticate approval.
+
+Use nonblank strings for both uk and en in every category name and design description. Include a languages array with uk and en. Optional palette and features must be nonempty arrays of text when supplied. Use a JSON object for tokens. Document original differences as text in uniqueness.
+
+Each acceptance review must include top-level id and version matching metadata exactly, plus nearestNeighbor as the exact string ID of another registered design. Keep differences as an object keyed by the review axes above. Increment the design version when revising the implementation and return it to candidate status until fresh review.
