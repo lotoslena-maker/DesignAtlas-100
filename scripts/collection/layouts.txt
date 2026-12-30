@@ -1,0 +1,11 @@
+Poster|"t f" "n f" "a f" "s f"|figure{border-radius:50% 50% 0 0}svg{height:48vw}
+Marquee|"t t" "n n" "f a" "f s"|h1{text-align:center}nav{justify-content:center}figure{border-radius:50%}
+Ledger|"n t" "n a" "f s"|main{grid-template-columns:1fr 2fr}nav{flex-direction:column;align-items:stretch}article{display:flex;flex-wrap:wrap;justify-content:space-between}#meter{flex-basis:100%}
+Panorama|"f f" "t n" "a s"|svg{height:24vh;width:170%}figure{background:var(--ink)}
+Column|"f t" "f a" "n s"|article{padding:2rem;background:var(--ink);color:var(--paper)}#meter{background:currentColor}
+Rail|"t t n" "a f n" "s f n"|main{grid-template-columns:2fr 2fr 1fr}nav{display:grid;align-self:stretch;align-content:center;border-inline-start:1px solid;padding-left:1rem}
+Billboard|"t t" "f f" "n a" "s a"|svg{height:28vh}h1{font-size:clamp(3rem,8vw,9rem)}article{text-align:right}
+Dossier|"n n" "t f" "s f" "a a"|article{display:grid;grid-template-columns:1fr 1fr;align-items:center}nav{border-bottom:1px dashed;padding-bottom:1rem}
+Badge|"f t" "n t" "a s"|figure{border-radius:50%;aspect-ratio:1;width:80%;margin:auto}svg{height:auto}h1{writing-mode:vertical-rl;max-height:65vh}
+Console|"t n" "f f" "s a"|nav{justify-content:end}svg{height:32vh}section{border-left:6px solid;padding-left:1rem}
+Folio|"t a" "n f" "s f"|main{align-items:start}article{border:0;text-align:center}figure{border:1rem double var(--paper)}nav{display:grid}

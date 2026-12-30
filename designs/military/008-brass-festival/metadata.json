@@ -1,0 +1,44 @@
+{
+  "id": "008",
+  "slug": "brass-festival",
+  "name": "Brass Festival",
+  "nameUk": "Фестиваль оркестрів",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Badge",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Фестиваль оркестрів · Джаз / Марш / Вальс",
+    "en": "Brass Festival · Jazz / March / Waltz"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Progress",
+    "Legend",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/008-brass-festival/index.html",
+  "preview": "designs/military/008-brass-festival/preview.svg",
+  "passport": "designs/military/008-brass-festival/DESIGN.md",
+  "palette": [
+    "#fffaf2",
+    "#181921",
+    "#b62c00"
+  ],
+  "uniqueness": {
+    "composition": "Badge",
+    "typography": "system-ui font-style:italic",
+    "navigation": "Legend",
+    "interaction": "Progress",
+    "illustration": 8,
+    "components": "40px 5px"
+  }
+}

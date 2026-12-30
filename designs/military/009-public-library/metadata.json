@@ -1,0 +1,44 @@
+{
+  "id": "009",
+  "slug": "public-library",
+  "name": "Public Library",
+  "nameUk": "Публічна бібліотека",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Console",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Публічна бібліотека · Біографії / Есе / Поезія",
+    "en": "Public Library · Biographies / Essays / Poetry"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Notebook",
+    "Scale",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/009-public-library/index.html",
+  "preview": "designs/military/009-public-library/preview.svg",
+  "passport": "designs/military/009-public-library/DESIGN.md",
+  "palette": [
+    "#def9fa",
+    "#181921",
+    "#035464"
+  ],
+  "uniqueness": {
+    "composition": "Console",
+    "typography": "serif font-weight:400",
+    "navigation": "Scale",
+    "interaction": "Notebook",
+    "illustration": 9,
+    "components": "15%"
+  }
+}

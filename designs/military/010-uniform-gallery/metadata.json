@@ -1,0 +1,44 @@
+{
+  "id": "010",
+  "slug": "uniform-gallery",
+  "name": "Uniform Gallery",
+  "nameUk": "Галерея строїв",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Folio",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Галерея строїв · Вовна / Льон / Шовк",
+    "en": "Uniform Gallery · Wool / Linen / Silk"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Proportion",
+    "Alphabet",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/010-uniform-gallery/index.html",
+  "preview": "designs/military/010-uniform-gallery/preview.svg",
+  "passport": "designs/military/010-uniform-gallery/DESIGN.md",
+  "palette": [
+    "#f7f7f7",
+    "#181921",
+    "#252525"
+  ],
+  "uniqueness": {
+    "composition": "Folio",
+    "typography": "Arial text-transform:uppercase",
+    "navigation": "Alphabet",
+    "interaction": "Proportion",
+    "illustration": 10,
+    "components": "12px"
+  }
+}

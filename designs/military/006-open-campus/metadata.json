@@ -1,0 +1,44 @@
+{
+  "id": "006",
+  "slug": "open-campus",
+  "name": "Open Campus",
+  "nameUk": "Відкритий кампус",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Billboard",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Відкритий кампус · Бібліотека / Актова-зала / Сад",
+    "en": "Open Campus · Library / Hall / Garden"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Quiz",
+    "Extremes",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/006-open-campus/index.html",
+  "preview": "designs/military/006-open-campus/preview.svg",
+  "passport": "designs/military/006-open-campus/DESIGN.md",
+  "palette": [
+    "#f2edfc",
+    "#181921",
+    "#5f2186"
+  ],
+  "uniqueness": {
+    "composition": "Billboard",
+    "typography": "Georgia letter-spacing:.02em",
+    "navigation": "Extremes",
+    "interaction": "Quiz",
+    "illustration": 6,
+    "components": "3px"
+  }
+}

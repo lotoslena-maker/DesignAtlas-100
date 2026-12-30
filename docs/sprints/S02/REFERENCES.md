@@ -1,0 +1,2 @@
+# S02 reference cohort
+001–011 and 041 are twelve runnable candidates. IDs 002–010 use the collection authoring system. Automated Chromium and axe checks passed at 390, 768, 1440 for the nine new modules. The existing designs have separate reports. These are prototypes. Compare composition, typography, navigation, components, interaction, style, IA and responsive behavior manually before considering acceptance. Shared structure is a material originality risk.

@@ -1,0 +1,44 @@
+{
+  "id": "005",
+  "slug": "naval-museum",
+  "name": "Naval Museum",
+  "nameUk": "Морський музей",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Rail",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Морський музей · Вітрила / Компаси / Макети",
+    "en": "Naval Museum · Sails / Compasses / Models"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Breakdown",
+    "Shuffle",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/005-naval-museum/index.html",
+  "preview": "designs/military/005-naval-museum/preview.svg",
+  "passport": "designs/military/005-naval-museum/DESIGN.md",
+  "palette": [
+    "#faf4eb",
+    "#181921",
+    "#684221"
+  ],
+  "uniqueness": {
+    "composition": "Rail",
+    "typography": "Arial font-weight:400",
+    "navigation": "Shuffle",
+    "interaction": "Breakdown",
+    "illustration": 5,
+    "components": "20px 0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "002",
+  "slug": "service-archive",
+  "name": "Service Archive",
+  "nameUk": "Архів служби",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Ledger",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Архів служби · Листи / Мапи / Щоденники",
+    "en": "Service Archive · Letters / Maps / Diaries"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Ranking",
+    "Select",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/002-service-archive/index.html",
+  "preview": "designs/military/002-service-archive/preview.svg",
+  "passport": "designs/military/002-service-archive/DESIGN.md",
+  "palette": [
+    "#e7f6ef",
+    "#181921",
+    "#065744"
+  ],
+  "uniqueness": {
+    "composition": "Ledger",
+    "typography": "monospace letter-spacing:-.08em",
+    "navigation": "Select",
+    "interaction": "Ranking",
+    "illustration": 2,
+    "components": "18px"
+  }
+}

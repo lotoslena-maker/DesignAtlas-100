@@ -1,0 +1,44 @@
+{
+  "id": "007",
+  "slug": "honour-roll",
+  "name": "Honour Roll",
+  "nameUk": "Книга пошани",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Dossier",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Книга пошани · Викладачі / Випускники / Куратори",
+    "en": "Honour Roll · Teachers / Graduates / Curators"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Allocation",
+    "Cycle",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/007-honour-roll/index.html",
+  "preview": "designs/military/007-honour-roll/preview.svg",
+  "passport": "designs/military/007-honour-roll/DESIGN.md",
+  "palette": [
+    "#f6ffcd",
+    "#181921",
+    "#364908"
+  ],
+  "uniqueness": {
+    "composition": "Dossier",
+    "typography": "monospace text-transform:uppercase",
+    "navigation": "Cycle",
+    "interaction": "Allocation",
+    "illustration": 7,
+    "components": "10px 30px"
+  }
+}

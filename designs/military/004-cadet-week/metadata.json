@@ -1,0 +1,44 @@
+{
+  "id": "004",
+  "slug": "cadet-week",
+  "name": "Cadet Week",
+  "nameUk": "Тиждень курсанта",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Column",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Тиждень курсанта · Етика / Історія / Мови",
+    "en": "Cadet Week · Ethics / History / Languages"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Pairing",
+    "Index",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/004-cadet-week/index.html",
+  "preview": "designs/military/004-cadet-week/preview.svg",
+  "passport": "designs/military/004-cadet-week/DESIGN.md",
+  "palette": [
+    "#eef3fe",
+    "#181921",
+    "#004897"
+  ],
+  "uniqueness": {
+    "composition": "Column",
+    "typography": "serif text-transform:uppercase",
+    "navigation": "Index",
+    "interaction": "Pairing",
+    "illustration": 4,
+    "components": "0 32px"
+  }
+}

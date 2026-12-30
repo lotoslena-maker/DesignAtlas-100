@@ -1,0 +1,44 @@
+{
+  "id": "003",
+  "slug": "veterans-forum",
+  "name": "Veterans Forum",
+  "nameUk": "Форум ветеранів",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Panorama",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Форум ветеранів · Наставництво / Кар’єра / Спорт",
+    "en": "Veterans Forum · Mentoring / Careers / Sports"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Threshold",
+    "Scrubber",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/003-veterans-forum/index.html",
+  "preview": "designs/military/003-veterans-forum/preview.svg",
+  "passport": "designs/military/003-veterans-forum/DESIGN.md",
+  "palette": [
+    "#ffecec",
+    "#181921",
+    "#941449"
+  ],
+  "uniqueness": {
+    "composition": "Panorama",
+    "typography": "system-ui font-weight:300",
+    "navigation": "Scrubber",
+    "interaction": "Threshold",
+    "illustration": 3,
+    "components": "42px"
+  }
+}
