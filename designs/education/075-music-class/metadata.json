@@ -1,0 +1,44 @@
+{
+  "id": "075",
+  "slug": "music-class",
+  "name": "Music Class",
+  "nameUk": "Музичний клас",
+  "category": "education",
+  "subcategory": "",
+  "country": "International",
+  "style": "Console",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Музичний клас · Фортепіано / Скрипка / Гітара",
+    "en": "Music Class · Piano / Violin / Guitar"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Proportion",
+    "Index",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/education/075-music-class/index.html",
+  "preview": "designs/education/075-music-class/preview.svg",
+  "passport": "designs/education/075-music-class/DESIGN.md",
+  "palette": [
+    "#f4f4ff",
+    "#181921",
+    "#3838ab"
+  ],
+  "uniqueness": {
+    "composition": "Console",
+    "typography": "Georgia font-style:italic",
+    "navigation": "Index",
+    "interaction": "Proportion",
+    "illustration": 5,
+    "components": "3px"
+  }
+}

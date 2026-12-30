@@ -1,0 +1,44 @@
+{
+  "id": "076",
+  "slug": "code-camp",
+  "name": "Code Camp",
+  "nameUk": "Табір коду",
+  "category": "education",
+  "subcategory": "",
+  "country": "International",
+  "style": "Folio",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Табір коду · Розмітка / Стилі / Скрипти",
+    "en": "Code Camp · Markup / Styles / Scripts"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Shortlist",
+    "Shuffle",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/education/076-code-camp/index.html",
+  "preview": "designs/education/076-code-camp/preview.svg",
+  "passport": "designs/education/076-code-camp/DESIGN.md",
+  "palette": [
+    "#e7f6ef",
+    "#181921",
+    "#065744"
+  ],
+  "uniqueness": {
+    "composition": "Folio",
+    "typography": "Arial font-weight:900",
+    "navigation": "Shuffle",
+    "interaction": "Shortlist",
+    "illustration": 6,
+    "components": "10px 30px"
+  }
+}

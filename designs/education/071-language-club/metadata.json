@@ -1,0 +1,44 @@
+{
+  "id": "071",
+  "slug": "language-club",
+  "name": "Language Club",
+  "nameUk": "Мовний клуб",
+  "category": "education",
+  "subcategory": "",
+  "country": "International",
+  "style": "Rail",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Мовний клуб · Іспанська / Польська / Французька",
+    "en": "Language Club · Spanish / Polish / French"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Quiz",
+    "Tabs",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/education/071-language-club/index.html",
+  "preview": "designs/education/071-language-club/preview.svg",
+  "passport": "designs/education/071-language-club/DESIGN.md",
+  "palette": [
+    "#fffaf2",
+    "#181921",
+    "#b62c00"
+  ],
+  "uniqueness": {
+    "composition": "Rail",
+    "typography": "monospace text-transform:uppercase",
+    "navigation": "Tabs",
+    "interaction": "Quiz",
+    "illustration": 1,
+    "components": "18px"
+  }
+}

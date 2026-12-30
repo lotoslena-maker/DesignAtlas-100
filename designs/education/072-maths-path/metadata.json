@@ -1,0 +1,44 @@
+{
+  "id": "072",
+  "slug": "maths-path",
+  "name": "Maths Path",
+  "nameUk": "Шлях математики",
+  "category": "education",
+  "subcategory": "",
+  "country": "International",
+  "style": "Billboard",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Шлях математики · Алгебра / Геометрія / Статистика",
+    "en": "Maths Path · Algebra / Geometry / Statistics"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Allocation",
+    "Stepper",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/education/072-maths-path/index.html",
+  "preview": "designs/education/072-maths-path/preview.svg",
+  "passport": "designs/education/072-maths-path/DESIGN.md",
+  "palette": [
+    "#def9fa",
+    "#181921",
+    "#035464"
+  ],
+  "uniqueness": {
+    "composition": "Billboard",
+    "typography": "system-ui font-style:italic",
+    "navigation": "Stepper",
+    "interaction": "Allocation",
+    "illustration": 2,
+    "components": "42px"
+  }
+}

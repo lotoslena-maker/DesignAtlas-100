@@ -1,0 +1,44 @@
+{
+  "id": "077",
+  "slug": "book-club",
+  "name": "Book Club",
+  "nameUk": "Книжковий клуб",
+  "category": "education",
+  "subcategory": "",
+  "country": "International",
+  "style": "Poster",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Книжковий клуб · Фентезі / Детектив / Мемуари",
+    "en": "Book Club · Fantasy / Mystery / Memoirs"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Threshold",
+    "Cycle",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/education/077-book-club/index.html",
+  "preview": "designs/education/077-book-club/preview.svg",
+  "passport": "designs/education/077-book-club/DESIGN.md",
+  "palette": [
+    "#def9fa",
+    "#181921",
+    "#035464"
+  ],
+  "uniqueness": {
+    "composition": "Poster",
+    "typography": "Georgia letter-spacing:.02em",
+    "navigation": "Cycle",
+    "interaction": "Threshold",
+    "illustration": 10,
+    "components": "18px"
+  }
+}

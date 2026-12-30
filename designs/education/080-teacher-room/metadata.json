@@ -1,0 +1,44 @@
+{
+  "id": "080",
+  "slug": "teacher-room",
+  "name": "Teacher Room",
+  "nameUk": "Учительська",
+  "category": "education",
+  "subcategory": "",
+  "country": "International",
+  "style": "Panorama",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Учительська · Уроки / Завдання / Оцінки",
+    "en": "Teacher Room · Lessons / Homework / Grades"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Quiz",
+    "Alphabet",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/education/080-teacher-room/index.html",
+  "preview": "designs/education/080-teacher-room/preview.svg",
+  "passport": "designs/education/080-teacher-room/DESIGN.md",
+  "palette": [
+    "#f4f4ff",
+    "#181921",
+    "#3838ab"
+  ],
+  "uniqueness": {
+    "composition": "Panorama",
+    "typography": "serif font-weight:400",
+    "navigation": "Alphabet",
+    "interaction": "Quiz",
+    "illustration": 2,
+    "components": "20px 0"
+  }
+}

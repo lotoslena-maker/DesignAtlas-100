@@ -3088,5 +3088,445 @@
       "illustration": 0,
       "components": "6px"
     }
+  },
+  {
+    "id": "071",
+    "slug": "language-club",
+    "name": "Language Club",
+    "nameUk": "Мовний клуб",
+    "category": "education",
+    "subcategory": "",
+    "country": "International",
+    "style": "Rail",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Мовний клуб · Іспанська / Польська / Французька",
+      "en": "Language Club · Spanish / Polish / French"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Quiz",
+      "Tabs",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/education/071-language-club/index.html",
+    "preview": "designs/education/071-language-club/preview.svg",
+    "passport": "designs/education/071-language-club/DESIGN.md",
+    "palette": [
+      "#fffaf2",
+      "#181921",
+      "#b62c00"
+    ],
+    "uniqueness": {
+      "composition": "Rail",
+      "typography": "monospace text-transform:uppercase",
+      "navigation": "Tabs",
+      "interaction": "Quiz",
+      "illustration": 1,
+      "components": "18px"
+    }
+  },
+  {
+    "id": "072",
+    "slug": "maths-path",
+    "name": "Maths Path",
+    "nameUk": "Шлях математики",
+    "category": "education",
+    "subcategory": "",
+    "country": "International",
+    "style": "Billboard",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Шлях математики · Алгебра / Геометрія / Статистика",
+      "en": "Maths Path · Algebra / Geometry / Statistics"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Allocation",
+      "Stepper",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/education/072-maths-path/index.html",
+    "preview": "designs/education/072-maths-path/preview.svg",
+    "passport": "designs/education/072-maths-path/DESIGN.md",
+    "palette": [
+      "#def9fa",
+      "#181921",
+      "#035464"
+    ],
+    "uniqueness": {
+      "composition": "Billboard",
+      "typography": "system-ui font-style:italic",
+      "navigation": "Stepper",
+      "interaction": "Allocation",
+      "illustration": 2,
+      "components": "42px"
+    }
+  },
+  {
+    "id": "073",
+    "slug": "art-school",
+    "name": "Art School",
+    "nameUk": "Школа мистецтв",
+    "category": "education",
+    "subcategory": "",
+    "country": "International",
+    "style": "Dossier",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Школа мистецтв · Малюнок / Живопис / Скульптура",
+      "en": "Art School · Drawing / Painting / Sculpture"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Progress",
+      "Select",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/education/073-art-school/index.html",
+    "preview": "designs/education/073-art-school/preview.svg",
+    "passport": "designs/education/073-art-school/DESIGN.md",
+    "palette": [
+      "#f7f7f7",
+      "#181921",
+      "#252525"
+    ],
+    "uniqueness": {
+      "composition": "Dossier",
+      "typography": "serif font-weight:400",
+      "navigation": "Select",
+      "interaction": "Progress",
+      "illustration": 3,
+      "components": "0 32px"
+    }
+  },
+  {
+    "id": "074",
+    "slug": "study-planner",
+    "name": "Study Planner",
+    "nameUk": "План навчання",
+    "category": "education",
+    "subcategory": "",
+    "country": "International",
+    "style": "Badge",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "План навчання · Повторення / Практика / Іспит",
+      "en": "Study Planner · Review / Practice / Exam"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Notebook",
+      "Scrubber",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/education/074-study-planner/index.html",
+    "preview": "designs/education/074-study-planner/preview.svg",
+    "passport": "designs/education/074-study-planner/DESIGN.md",
+    "palette": [
+      "#fff4da",
+      "#181921",
+      "#953421"
+    ],
+    "uniqueness": {
+      "composition": "Badge",
+      "typography": "Arial text-transform:uppercase",
+      "navigation": "Scrubber",
+      "interaction": "Notebook",
+      "illustration": 4,
+      "components": "20px 0"
+    }
+  },
+  {
+    "id": "075",
+    "slug": "music-class",
+    "name": "Music Class",
+    "nameUk": "Музичний клас",
+    "category": "education",
+    "subcategory": "",
+    "country": "International",
+    "style": "Console",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Музичний клас · Фортепіано / Скрипка / Гітара",
+      "en": "Music Class · Piano / Violin / Guitar"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Proportion",
+      "Index",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/education/075-music-class/index.html",
+    "preview": "designs/education/075-music-class/preview.svg",
+    "passport": "designs/education/075-music-class/DESIGN.md",
+    "palette": [
+      "#f4f4ff",
+      "#181921",
+      "#3838ab"
+    ],
+    "uniqueness": {
+      "composition": "Console",
+      "typography": "Georgia font-style:italic",
+      "navigation": "Index",
+      "interaction": "Proportion",
+      "illustration": 5,
+      "components": "3px"
+    }
+  },
+  {
+    "id": "076",
+    "slug": "code-camp",
+    "name": "Code Camp",
+    "nameUk": "Табір коду",
+    "category": "education",
+    "subcategory": "",
+    "country": "International",
+    "style": "Folio",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Табір коду · Розмітка / Стилі / Скрипти",
+      "en": "Code Camp · Markup / Styles / Scripts"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Shortlist",
+      "Shuffle",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/education/076-code-camp/index.html",
+    "preview": "designs/education/076-code-camp/preview.svg",
+    "passport": "designs/education/076-code-camp/DESIGN.md",
+    "palette": [
+      "#e7f6ef",
+      "#181921",
+      "#065744"
+    ],
+    "uniqueness": {
+      "composition": "Folio",
+      "typography": "Arial font-weight:900",
+      "navigation": "Shuffle",
+      "interaction": "Shortlist",
+      "illustration": 6,
+      "components": "10px 30px"
+    }
+  },
+  {
+    "id": "077",
+    "slug": "book-club",
+    "name": "Book Club",
+    "nameUk": "Книжковий клуб",
+    "category": "education",
+    "subcategory": "",
+    "country": "International",
+    "style": "Poster",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Книжковий клуб · Фентезі / Детектив / Мемуари",
+      "en": "Book Club · Fantasy / Mystery / Memoirs"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Threshold",
+      "Cycle",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/education/077-book-club/index.html",
+    "preview": "designs/education/077-book-club/preview.svg",
+    "passport": "designs/education/077-book-club/DESIGN.md",
+    "palette": [
+      "#def9fa",
+      "#181921",
+      "#035464"
+    ],
+    "uniqueness": {
+      "composition": "Poster",
+      "typography": "Georgia letter-spacing:.02em",
+      "navigation": "Cycle",
+      "interaction": "Threshold",
+      "illustration": 10,
+      "components": "18px"
+    }
+  },
+  {
+    "id": "078",
+    "slug": "world-geography",
+    "name": "World Geography",
+    "nameUk": "Географія світу",
+    "category": "education",
+    "subcategory": "",
+    "country": "International",
+    "style": "Marquee",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Географія світу · Азія / Африка / Європа",
+      "en": "World Geography · Asia / Africa / Europe"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Pairing",
+      "Legend",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/education/078-world-geography/index.html",
+    "preview": "designs/education/078-world-geography/preview.svg",
+    "passport": "designs/education/078-world-geography/DESIGN.md",
+    "palette": [
+      "#f7f7f7",
+      "#181921",
+      "#252525"
+    ],
+    "uniqueness": {
+      "composition": "Marquee",
+      "typography": "monospace text-transform:uppercase",
+      "navigation": "Legend",
+      "interaction": "Pairing",
+      "illustration": 0,
+      "components": "42px"
+    }
+  },
+  {
+    "id": "079",
+    "slug": "film-academy",
+    "name": "Film Academy",
+    "nameUk": "Кіноакадемія",
+    "category": "education",
+    "subcategory": "",
+    "country": "International",
+    "style": "Ledger",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Кіноакадемія · Сценарій / Камера / Монтаж",
+      "en": "Film Academy · Script / Camera / Editing"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Breakdown",
+      "Scale",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/education/079-film-academy/index.html",
+    "preview": "designs/education/079-film-academy/preview.svg",
+    "passport": "designs/education/079-film-academy/DESIGN.md",
+    "palette": [
+      "#fff4da",
+      "#181921",
+      "#953421"
+    ],
+    "uniqueness": {
+      "composition": "Ledger",
+      "typography": "system-ui font-style:italic",
+      "navigation": "Scale",
+      "interaction": "Breakdown",
+      "illustration": 1,
+      "components": "0 32px"
+    }
+  },
+  {
+    "id": "080",
+    "slug": "teacher-room",
+    "name": "Teacher Room",
+    "nameUk": "Учительська",
+    "category": "education",
+    "subcategory": "",
+    "country": "International",
+    "style": "Panorama",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Учительська · Уроки / Завдання / Оцінки",
+      "en": "Teacher Room · Lessons / Homework / Grades"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Quiz",
+      "Alphabet",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/education/080-teacher-room/index.html",
+    "preview": "designs/education/080-teacher-room/preview.svg",
+    "passport": "designs/education/080-teacher-room/DESIGN.md",
+    "palette": [
+      "#f4f4ff",
+      "#181921",
+      "#3838ab"
+    ],
+    "uniqueness": {
+      "composition": "Panorama",
+      "typography": "serif font-weight:400",
+      "navigation": "Alphabet",
+      "interaction": "Quiz",
+      "illustration": 2,
+      "components": "20px 0"
+    }
   }
 ]

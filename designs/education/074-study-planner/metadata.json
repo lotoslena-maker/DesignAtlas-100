@@ -1,0 +1,44 @@
+{
+  "id": "074",
+  "slug": "study-planner",
+  "name": "Study Planner",
+  "nameUk": "План навчання",
+  "category": "education",
+  "subcategory": "",
+  "country": "International",
+  "style": "Badge",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "План навчання · Повторення / Практика / Іспит",
+    "en": "Study Planner · Review / Practice / Exam"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Notebook",
+    "Scrubber",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/education/074-study-planner/index.html",
+  "preview": "designs/education/074-study-planner/preview.svg",
+  "passport": "designs/education/074-study-planner/DESIGN.md",
+  "palette": [
+    "#fff4da",
+    "#181921",
+    "#953421"
+  ],
+  "uniqueness": {
+    "composition": "Badge",
+    "typography": "Arial text-transform:uppercase",
+    "navigation": "Scrubber",
+    "interaction": "Notebook",
+    "illustration": 4,
+    "components": "20px 0"
+  }
+}

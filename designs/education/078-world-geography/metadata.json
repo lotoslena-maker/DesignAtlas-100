@@ -1,0 +1,44 @@
+{
+  "id": "078",
+  "slug": "world-geography",
+  "name": "World Geography",
+  "nameUk": "Географія світу",
+  "category": "education",
+  "subcategory": "",
+  "country": "International",
+  "style": "Marquee",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Географія світу · Азія / Африка / Європа",
+    "en": "World Geography · Asia / Africa / Europe"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Pairing",
+    "Legend",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/education/078-world-geography/index.html",
+  "preview": "designs/education/078-world-geography/preview.svg",
+  "passport": "designs/education/078-world-geography/DESIGN.md",
+  "palette": [
+    "#f7f7f7",
+    "#181921",
+    "#252525"
+  ],
+  "uniqueness": {
+    "composition": "Marquee",
+    "typography": "monospace text-transform:uppercase",
+    "navigation": "Legend",
+    "interaction": "Pairing",
+    "illustration": 0,
+    "components": "42px"
+  }
+}

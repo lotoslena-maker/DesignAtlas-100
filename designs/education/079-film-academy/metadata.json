@@ -1,0 +1,44 @@
+{
+  "id": "079",
+  "slug": "film-academy",
+  "name": "Film Academy",
+  "nameUk": "Кіноакадемія",
+  "category": "education",
+  "subcategory": "",
+  "country": "International",
+  "style": "Ledger",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Кіноакадемія · Сценарій / Камера / Монтаж",
+    "en": "Film Academy · Script / Camera / Editing"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Breakdown",
+    "Scale",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/education/079-film-academy/index.html",
+  "preview": "designs/education/079-film-academy/preview.svg",
+  "passport": "designs/education/079-film-academy/DESIGN.md",
+  "palette": [
+    "#fff4da",
+    "#181921",
+    "#953421"
+  ],
+  "uniqueness": {
+    "composition": "Ledger",
+    "typography": "system-ui font-style:italic",
+    "navigation": "Scale",
+    "interaction": "Breakdown",
+    "illustration": 1,
+    "components": "0 32px"
+  }
+}

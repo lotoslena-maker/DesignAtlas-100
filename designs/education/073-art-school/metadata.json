@@ -1,0 +1,44 @@
+{
+  "id": "073",
+  "slug": "art-school",
+  "name": "Art School",
+  "nameUk": "Школа мистецтв",
+  "category": "education",
+  "subcategory": "",
+  "country": "International",
+  "style": "Dossier",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Школа мистецтв · Малюнок / Живопис / Скульптура",
+    "en": "Art School · Drawing / Painting / Sculpture"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Progress",
+    "Select",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/education/073-art-school/index.html",
+  "preview": "designs/education/073-art-school/preview.svg",
+  "passport": "designs/education/073-art-school/DESIGN.md",
+  "palette": [
+    "#f7f7f7",
+    "#181921",
+    "#252525"
+  ],
+  "uniqueness": {
+    "composition": "Dossier",
+    "typography": "serif font-weight:400",
+    "navigation": "Select",
+    "interaction": "Progress",
+    "illustration": 3,
+    "components": "0 32px"
+  }
+}
