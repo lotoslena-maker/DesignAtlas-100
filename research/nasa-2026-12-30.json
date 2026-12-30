@@ -1,0 +1,10 @@
+[
+  {
+    "id": "nasa-2026-12-30",
+    "category": "science",
+    "observed": "2026-12-30",
+    "url": "https://www.nasa.gov/",
+    "pattern": "Static HTML element counts: nav 1, h1 0, h2 12, article 1, details 0, figure 35, table 0, form 3, button 14",
+    "proposal": "Prototype a fictional planetarium program with exhibits grouped by observation season. Test a navigable section index."
+  }
+]

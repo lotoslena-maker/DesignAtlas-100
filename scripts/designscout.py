@@ -93,11 +93,22 @@ def review(report, decisions):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("notes", type=Path)
+    parser.add_argument("notes", type=Path, nargs="?")
+    parser.add_argument("--observe", choices=("nasa", "govuk"), nargs="+",
+                        help="Fetch public homepage structure into a notes array")
     parser.add_argument("--end", type=date.fromisoformat, default=date.today())
     parser.add_argument("--decisions", type=Path)
     args = parser.parse_args()
     try:
+        if args.observe:
+            if args.notes or args.decisions:
+                parser.error("Observe separately from review")
+            from scout_public import collect
+            notes = collect(args.observe, read(ROOT / "research/sources.json"))
+            print(json.dumps(notes, indent=2))
+            raise SystemExit(0 if len(notes) == len(set(args.observe)) else 1)
+        if not args.notes:
+            parser.error("Supply notes or --observe")
         result = scan(read(args.notes), args.end)
         if args.decisions:
             result = review(result, read(args.decisions))
