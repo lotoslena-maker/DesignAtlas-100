@@ -5,7 +5,7 @@
 | ID | Demo | Composition | Navigation | Tool |
 |---|---|---|---|---|
 | 071 | Language Club | Rail | Tabs | Quiz |
-| 072 | Maths Path | Billboard | Stepper | Allocation |
+| 072 | Maths Path | Billboard | Stepper | Practice sum |
 | 073 | Art School | Dossier | Select | Progress |
 | 074 | Study Planner | Badge | Scrubber | Notebook |
 | 075 | Music Class | Console | Index | Proportion |

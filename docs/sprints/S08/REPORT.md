@@ -5,7 +5,7 @@
 | ID | Demo | Composition | Navigation | Tool |
 |---|---|---|---|---|
 | 056 | Orbit Lab | Marquee | Extremes | Shortlist |
-| 057 | Neural Atlas | Ledger | Cycle | Share |
+| 057 | Neural Atlas | Ledger | Cycle | Recall test |
 | 058 | Mineral Desk | Panorama | Legend | Ranking |
 | 059 | Deep Ocean | Column | Scale | Threshold |
 | 060 | Stellar Survey | Rail | Alphabet | Pairing |

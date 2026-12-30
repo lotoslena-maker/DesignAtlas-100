@@ -5,16 +5,16 @@
 | ID | Demo | Composition | Navigation | Tool |
 |---|---|---|---|---|
 | 012 | Alumni Circle | Marquee | Select | Threshold |
-| 013 | Academy Press | Ledger | Scrubber | Pairing |
+| 013 | Academy Press | Ledger | History | Pairing |
 | 014 | Memory Trail | Panorama | Index | Breakdown |
 | 015 | Civic School | Column | Shuffle | Quiz |
 | 016 | Sports Union | Rail | Extremes | Allocation |
-| 017 | Restoration Lab | Billboard | Cycle | Progress |
-| 018 | Service Voices | Dossier | Legend | Notebook |
+| 017 | Restoration Lab | Billboard | Queue | Progress |
+| 018 | Service Voices | Dossier | Queue | Notebook |
 | 019 | Maritime College | Badge | Scale | Proportion |
 | 020 | Volunteer House | Console | Alphabet | Shortlist |
 | 021 | Peace Studies | Folio | Tabs | Share |
 | 022 | Academy Cinema | Poster | Select | Pairing |
 | 023 | Memorial Park | Marquee | Scrubber | Breakdown |
 | 024 | Open Lectures | Ledger | Index | Quiz |
-| 025 | Veterans Art | Panorama | Shuffle | Allocation |
+| 025 | Veterans Art | Panorama | Deck | Allocation |

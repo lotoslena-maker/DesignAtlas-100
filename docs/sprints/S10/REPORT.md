@@ -5,7 +5,7 @@
 | ID | Demo | Composition | Navigation | Tool |
 |---|---|---|---|---|
 | 081 | Folk Patterns | Column | Tabs | Allocation |
-| 082 | Dnipro Journey | Rail | Stepper | Progress |
+| 082 | Dnipro Journey | Rail | Itinerary | Progress |
 | 083 | Pottery House | Billboard | Select | Notebook |
 | 084 | Ukrainian Stage | Dossier | Scrubber | Proportion |
 | 085 | Poetry Map | Badge | Index | Shortlist |

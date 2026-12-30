@@ -4,7 +4,7 @@
 
 | ID | Demo | Composition | Navigation | Tool |
 |---|---|---|---|---|
-| 042 | City Pulse | Console | Stepper | Pairing |
+| 042 | City Pulse | Console | Itinerary | Fare calculator |
 | 043 | Energy Mix | Folio | Select | Breakdown |
 | 044 | Reading Index | Poster | Index | Progress |
 | 045 | Market Basket | Marquee | Shuffle | Notebook |
@@ -13,8 +13,8 @@
 | 048 | Budget Lens | Column | Legend | Share |
 | 049 | Climate Ledger | Rail | Scale | Ranking |
 | 050 | Orchard Yield | Billboard | Alphabet | Threshold |
-| 051 | Travel Monitor | Dossier | Tabs | Pairing |
+| 051 | Travel Monitor | Dossier | Itinerary | Pairing |
 | 052 | Waste Audit | Badge | Stepper | Breakdown |
 | 053 | Rental Board | Console | Select | Quiz |
 | 054 | Skills Survey | Folio | Scrubber | Allocation |
-| 055 | Web Metrics | Poster | Shuffle | Proportion |
+| 055 | Web Metrics | Poster | Select | Conversion estimate |

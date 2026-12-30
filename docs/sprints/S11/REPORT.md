@@ -11,6 +11,6 @@
 | 095 | Picnic Basket | Dossier | Index | Share |
 | 096 | Garden Party | Badge | Shuffle | Ranking |
 | 097 | Baby Journal | Console | Extremes | Threshold |
-| 098 | Family Kitchen | Folio | Cycle | Pairing |
+| 098 | Family Kitchen | Folio | Cycle | Recipe scaling |
 | 099 | Anniversary Trip | Poster | Scale | Allocation |
 | 100 | New Year | Marquee | Alphabet | Progress |

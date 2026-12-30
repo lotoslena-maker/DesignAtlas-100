@@ -5,12 +5,12 @@
 | ID | Demo | Composition | Navigation | Tool |
 |---|---|---|---|---|
 | 026 | Medal Cabinet | Column | Extremes | Progress |
-| 027 | Family Centre | Rail | Cycle | Notebook |
+| 027 | Family Centre | Rail | History | Notebook |
 | 028 | Museum Night | Billboard | Legend | Proportion |
 | 029 | Cadet Exchange | Dossier | Scale | Shortlist |
 | 030 | Campus Choir | Badge | Alphabet | Share |
-| 031 | Heritage Trust | Console | Tabs | Ranking |
-| 032 | Academy Radio | Folio | Stepper | Threshold |
+| 031 | Heritage Trust | Console | History | Ranking |
+| 032 | Academy Radio | Folio | Station | Threshold |
 | 033 | Public Ethics | Poster | Scrubber | Quiz |
 | 034 | Aviation History | Marquee | Index | Allocation |
 | 035 | Service Theatre | Ledger | Shuffle | Progress |
