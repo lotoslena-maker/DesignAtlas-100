@@ -1,56 +1,7 @@
 "use strict";
-const title=[
-  "Річковий огляд",
-  "River Watch"
-];
-const labels=[
-  [
-    "Глибина",
-    "Depth"
-  ],
-  [
-    "Потік",
-    "Flow"
-  ],
-  [
-    "Чистота",
-    "Purity"
-  ]
-];
-const points=[
-  78,
-  27,
-  56
-];
-const unit=[
-  " балів",
-  " pts"
-];
-function navigation(nav){
- function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-const sorted=[...points].sort((a,b)=>a-b);const move=step=>choose(points.indexOf(sorted[(sorted.indexOf(points[current])+step+3)%3]));nav.append(button(local('↓ Менше','↓ Lower'),()=>move(-1)),element('span',local('За значенням','By value')),button(local('↑ Більше','↑ Higher'),()=>move(1)))
-}
-function paintPanel(area,days,total){
-const board=element('div');board.setAttribute('aria-hidden','true');for(let i=0;i<100;i++)board.append(element(i<points[current]?'b':'i'));area.append(board,element('span',points[current]+' / 100'));
-}
-const byId = id => document.getElementById(id);
-const root = document.documentElement;
-let lang = 0, current = 0;
-const saved = new Set();
-const values = [1,1,1];
-const local = (uk,en) => lang ? en : uk;
-const item = i => labels[i][lang];
-const names = () => [0,1,2].map(item);
-function amount(n){
-  const forms={
-    ' подій':['подія','події','event'], ' балів':['бал','бали','pt'],
-    ' зразків':['зразок','зразки','sample'], ' занять':['заняття','заняття','class'],
-    ' робіт':['робота','роботи','work'], ' фото':['фото','фото','photo']
-  }[unit[0]];
-  const rule=new Intl.PluralRules(root.lang).select(n);
-  if(lang)return n+(rule==='one'?' '+forms[2]:unit[1]);
-  return n+(rule==='one'?' '+forms[0]:rule==='few'?' '+forms[1]:unit[0]);
-}
+const byId=id=>document.getElementById(id);
+const root=document.documentElement;
+const local=(uk,en)=>root.lang==="uk"?uk:en;
 function theme(value){
   root.dataset.theme = value === 'dark' ? 'dark' : 'light';
   byId('theme').textContent = root.dataset.theme === 'dark' ? local('Світла','Light') : local('Темна','Dark');
@@ -63,55 +14,34 @@ window.addEventListener('message',e=>{
   if(e.data?.type==='designatlas:theme-query')theme(root.dataset.theme);
 });
 byId('theme').onclick=()=>theme(root.dataset.theme==='dark'?'light':'dark');
-byId('language').onclick=()=>{lang=1-lang;render()};
-function button(label,fn,pressed){
-  const b=document.createElement('button');
-  b.textContent=label;
-  b.onclick=fn;
-  if(pressed!==undefined)b.setAttribute('aria-pressed',pressed);
-  return b;
-}
-function element(tag,text){
-  const node=document.createElement(tag);
-  if(text!==undefined)node.textContent=text;
-  return node;
-}
-function choose(i){
-  current=(i+3)%3;
-  byId('subject').textContent=item(current);
-  byId('score').textContent=amount(points[current]);
-  byId('art').style.transform='rotate('+current*120+'deg)';
-  byId('meter').style.width=points[current]+'%';
-  document.querySelectorAll('[data-index]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.index===current));
-  const control=byId('selector');
-  if(control)control.value=current;
-  const jump=document.querySelector('#nav input[type=number]');
-  if(jump)jump.value=current+1;
-  const area=byId('panel');
-  const active=area.contains(document.activeElement);
-  area.replaceChildren();
-  paintPanel(area,local(['Пн','Ср','Пт'],['Mon','Wed','Fri']),points.reduce((a,b)=>a+b));
-  if(active)(area.querySelector('button[aria-pressed=true]') || area.querySelector('button,input'))?.focus({preventScroll:true});
-  action();
-}
-function render(){
-  root.lang=local('uk','en');
-  document.title=byId('title').textContent=title[lang];
-  byId('language').textContent=local('EN','UA');
-  byId('note').textContent=local('Демо · умовні дані','Demo · illustrative data');
+const stops=[
+  ["Витік","Spring",0,0.8,3,7],
+  ["Луки","Meadow",45,2.4,58,13],
+  ["Дельта","Delta",112,4.1,132,16]
+];
+let station=0, high=false;
+const labels=[...document.querySelectorAll("[data-en]")];
+labels.forEach(el=>el.dataset.uk=el.textContent);
+function paint(){
+  labels.forEach(el=>el.textContent=el.dataset[root.lang]);
+  document.title=local("Річковий огляд","River Watch");
+  byId("language").textContent=local("EN","UA");
+  stops.forEach(([uk,en],i)=>{
+    const btn=byId("s"+(i+1));
+    btn.setAttribute("aria-label",btn.textContent+" "+local(uk,en));
+    btn.setAttribute("aria-pressed",i===station);
+  });
+  const [uk,en,km,depth,flow,temp]=stops[station];
+  byId("station").textContent=local(uk,en);
+  byId("distance").textContent=km+local(" км від витоку"," km downstream");
+  byId("depth").textContent=(depth+(high?0.5:0)).toLocaleString(root.lang,{minimumFractionDigits:1,maximumFractionDigits:1});
+  byId("flow").textContent=high?Math.round(flow*1.6):flow;
+  byId("temp").textContent=temp-(high?2:0);
+  byId("water").setAttribute("stroke-width",high?53:29);
+  byId("flood").setAttribute("aria-pressed",high);
   theme(root.dataset.theme);
-  const nav=byId('nav');
-  nav.replaceChildren();
-  navigation(nav);
-  choose(current);
 }
-function action(){
-  const box=byId('task'), out=byId('result');
-  const focus=[...box.querySelectorAll('button,input,summary')].indexOf(document.activeElement);
-  box.replaceChildren();
-  out.textContent='';
-  const i=current, n=points[i];
-  box.append(button(local('Частка від суми','Share of total'),()=>{values[0]*=-1;action()},values[0]<0));const sum=points.reduce((a,b)=>a+b);out.textContent=item(i)+' · '+(values[0]<0?(100*n/sum).toFixed(1)+'%':n+' / '+sum);
-  if(focus>=0)box.querySelectorAll('button,input,summary')[focus]?.focus({preventScroll:true});
-}
-render();
+stops.forEach((_,i)=>byId("s"+(i+1)).onclick=()=>{station=i;paint()});
+byId("language").onclick=()=>{root.lang=local("en","uk");paint()};
+byId("flood").onclick=()=>{high=!high;paint()};
+paint();

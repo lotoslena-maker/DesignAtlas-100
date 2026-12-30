@@ -1,117 +1,76 @@
-"use strict";
-const title=[
-  "Архів служби",
-  "Service Archive"
-];
-const labels=[
-  [
-    "Листи",
-    "Letters"
-  ],
-  [
-    "Мапи",
-    "Maps"
-  ],
-  [
-    "Щоденники",
-    "Diaries"
-  ]
-];
-const points=[
-  50,
-  79,
-  28
-];
-const unit=[
-  " подій",
-  " events"
-];
-function navigation(nav){
- function add(x,k){const b=button(x,()=>choose(k));b.dataset.index=k;nav.append(b)}
-const s=document.createElement('select');s.id='selector';s.setAttribute('aria-label',title[lang]);names().forEach((x,k)=>s.add(new Option(x,k)));s.onchange=()=>choose(+s.value);nav.append(s)
-}
-function paintPanel(area,days,total){
-names().forEach((name,k)=>{const bar=element('div');bar.append(element('span',name+' · '+points[k]));const fill=element('i');fill.style.width=points[k]+'%';bar.append(fill);area.append(bar)});
-}
-const byId = id => document.getElementById(id);
+const el = id => document.getElementById(id);
 const root = document.documentElement;
-let lang = 0, current = 0;
-const saved = new Set();
-const values = [1,1,1];
-const local = (uk,en) => lang ? en : uk;
-const item = i => labels[i][lang];
-const names = () => [0,1,2].map(item);
-function amount(n){
-  const forms={
-    ' подій':['подія','події','event'], ' балів':['бал','бали','pt'],
-    ' зразків':['зразок','зразки','sample'], ' занять':['заняття','заняття','class'],
-    ' робіт':['робота','роботи','work'], ' фото':['фото','фото','photo']
-  }[unit[0]];
-  const rule=new Intl.PluralRules(root.lang).select(n);
-  if(lang)return n+(rule==='one'?' '+forms[2]:unit[1]);
-  return n+(rule==='one'?' '+forms[0]:rule==='few'?' '+forms[1]:unit[0]);
-}
-function theme(value){
-  root.dataset.theme = value === 'dark' ? 'dark' : 'light';
-  byId('theme').textContent = root.dataset.theme === 'dark' ? local('Світла','Light') : local('Темна','Dark');
-  if(parent !== window && /^https?:/.test(location.origin))
-    parent.postMessage({type:'designatlas:theme-state',theme:root.dataset.theme},location.origin);
+let en = false;
+const t = (uk,eng) => en ? eng : uk;
+function theme(value) {
+  if (!['light','dark'].includes(value)) return;
+  root.dataset.theme = value;
+  el('theme').textContent = value === 'dark' ? t('Світла','Light') : t('Темна','Dark');
+  if (parent !== window && location.origin !== 'null')
+    parent.postMessage({type:'designatlas:theme-state',theme:value},location.origin);
 }
 window.addEventListener('message',e=>{
   if(parent===window || e.source!==parent || e.origin!==location.origin)return;
   if(e.data?.type==='designatlas:theme-set')theme(e.data.theme);
   if(e.data?.type==='designatlas:theme-query')theme(root.dataset.theme);
 });
-byId('theme').onclick=()=>theme(root.dataset.theme==='dark'?'light':'dark');
-byId('language').onclick=()=>{lang=1-lang;render()};
-function button(label,fn,pressed){
-  const b=document.createElement('button');
-  b.textContent=label;
-  b.onclick=fn;
-  if(pressed!==undefined)b.setAttribute('aria-pressed',pressed);
-  return b;
-}
-function element(tag,text){
-  const node=document.createElement(tag);
-  if(text!==undefined)node.textContent=text;
-  return node;
-}
-function choose(i){
-  current=(i+3)%3;
-  byId('subject').textContent=item(current);
-  byId('score').textContent=amount(points[current]);
-  byId('art').style.transform='rotate('+current*120+'deg)';
-  byId('meter').style.width=points[current]+'%';
-  document.querySelectorAll('[data-index]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.index===current));
-  const control=byId('selector');
-  if(control)control.value=current;
-  const jump=document.querySelector('#nav input[type=number]');
-  if(jump)jump.value=current+1;
-  const area=byId('panel');
-  const active=area.contains(document.activeElement);
-  area.replaceChildren();
-  paintPanel(area,local(['Пн','Ср','Пт'],['Mon','Wed','Fri']),points.reduce((a,b)=>a+b));
-  if(active)(area.querySelector('button[aria-pressed=true]') || area.querySelector('button,input'))?.focus({preventScroll:true});
-  action();
-}
-function render(){
-  root.lang=local('uk','en');
-  document.title=byId('title').textContent=title[lang];
-  byId('language').textContent=local('EN','UA');
-  byId('note').textContent=local('Демо · умовні дані','Demo · illustrative data');
+function translate(){
+  root.lang = t('uk','en');
+  document.querySelectorAll('[data-en]').forEach(node=>{
+    node.dataset.uk ??= node.textContent;
+    node.textContent = t(node.dataset.uk,node.dataset.en);
+  });
+  document.title = document.querySelector('h1').textContent;
+  el('language').textContent = t('EN','UA');
   theme(root.dataset.theme);
-  const nav=byId('nav');
-  nav.replaceChildren();
-  navigation(nav);
-  choose(current);
+  render();
 }
-function action(){
-  const box=byId('task'), out=byId('result');
-  const focus=[...box.querySelectorAll('button,input,summary')].indexOf(document.activeElement);
-  box.replaceChildren();
-  out.textContent='';
-  const i=current, n=points[i];
-  box.append(button(local('За спаданням','Highest first'),()=>{values[0]*=-1;action()},values[0]<0));out.textContent=[0,1,2].sort((a,b)=>values[0]*(points[a]-points[b])).map(k=>item(k)+' '+points[k]).join(' / ');
-  if(focus>=0)box.querySelectorAll('button,input,summary')[focus]?.focus({preventScroll:true});
+el('theme').onclick=()=>theme(root.dataset.theme==='dark'?'light':'dark');
+el('language').onclick=()=>{en=!en;translate()};
+const mail = [
+  [1924,'Олена Коваль','Olena Koval','Львів','Lviv','Про нову читальню','A new reading room',
+   'Любий брате, сьогодні ми відчинили двері читальні. З вікна видно липи, а на довгому столі вже чекають на курсантів перші дванадцять книжок.',
+   'Dear brother, we opened the reading room today. The windows overlook the lindens. Twelve books already await the cadets on the long table.',
+   'На звороті олівцем накреслено план залу з двома вікнами.','A pencil sketch of the hall shows two windows.'],
+  [1931,'Павло Гай','Pavlo Hai','Одеса','Odesa','Морська пошта','Sea mail',
+   'Передайте бібліотекарці мою подяку за атлас. Щовечора ми читаємо вголос назви далеких островів і вчимося креслити берегову лінію.',
+   'Please thank the librarian for the atlas. Each evening we read the names of distant islands aloud and practise drawing their coasts.',
+   'Слід від поштової марки й номер читацького квитка 17.','A missing stamp left a mark beside library card number 17.'],
+  [1958,'Ірина Ліс','Iryna Lis','Київ','Kyiv','Партитури','Sheet music',
+   'До річниці академії хор готує три нові твори. Ноти переписуємо по черзі, бо маємо лише один примірник.',
+   'The choir is preparing three pieces for the academy anniversary. We take turns copying the music from our only score.',
+   'Відбиток печатки хорового гуртка.','Imprint of the choir society seal.'],
+  [1972,'Марко Рій','Marko Rii','Львів','Lviv','Повернення','Homecoming',
+   'Повернувся до читальні вже викладачем. Тепер тут сотні видань, але довгий стіл і досі стоїть біля вікна.',
+   'I returned to the reading room as a teacher. There are hundreds of volumes now, but the long table still stands by the window.',
+   'Примітка архіваріуса про передачу до фонду 07.','An archivist notes the transfer to collection 07.']
+];
+let selected=0, reverse=false;
+function render(){
+  const q=el('search').value.trim().toLowerCase();
+  const hits=mail.map((_,i)=>i).filter(i=>mail[i].slice(0,5).join(' ').toLowerCase().includes(q));
+  if(!hits.includes(selected)){selected=hits[0];reverse=false}
+  el('count').textContent=t('Знайдено · ','Matches · ')+hits.length;
+  el('letters').replaceChildren(...hits.map(i=>{
+    const button=document.createElement('button');
+    const name=document.createElement('strong');
+    name.textContent=mail[i][1+Number(en)];
+    button.append(String(mail[i][0]),name);
+    button.setAttribute('aria-pressed',String(selected===i));
+    button.onclick=()=>{selected=i;reverse=false;render();el('letters').querySelector('[aria-pressed=true]').focus({preventScroll:true})};
+    return button;
+  }));
+  el('page').hidden=!hits.length;
+  if(!hits.length)return;
+  const row=mail[selected], k=Number(en);
+  el('ref').textContent='07 / '+String(selected+1).padStart(3,'0');
+  el('date').textContent=row[3+k]+' · '+row[0];
+  el('subject').textContent=reverse?t('Архівна примітка','Archive note'):row[5+k];
+  el('body').textContent=row[(reverse?9:7)+k];
+  el('from').textContent=row[1+k];
+  el('back').textContent=reverse?t('До листа ↻','Read letter ↻'):t('Зворот ↻','Reverse side ↻');
 }
-render();
+el('search').oninput=render;
+el('back').onclick=()=>{reverse=!reverse;render()};
+el('zoom').onclick=()=>el('zoom').setAttribute('aria-pressed',document.querySelector('.paper').classList.toggle('large'));
+translate();

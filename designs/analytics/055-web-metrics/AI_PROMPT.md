@@ -1,1 +1,1 @@
-Explore Web Metrics with Poster composition, Select navigation and a Conversion estimate tool. Use original artwork and fictional data.
+Create an original bilingual Conversion lab experience. Compare channel drop-off and model the impact of checkout completion. Include keyboard interaction and an alternate theme.

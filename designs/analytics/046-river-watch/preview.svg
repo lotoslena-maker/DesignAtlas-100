@@ -1,6 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
-<rect width="800" height="450" fill="#eef3fe"/><g fill="#181921" font-family="monospace">
-<text x="36" y="64" font-size="24">046 / Ledger</text>
-<text x="36" y="232" font-size="40">River Watch</text>
-<text x="36" y="398" font-size="22">Extremes · Proportion</text></g>
-<g transform="translate(454 55)" color="#004897"><svg width="330" height="330" viewBox="-165 -165 330 330" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4"><g transform="rotate(0) scale(1.0)"><circle cx="67" r="76"/></g><g transform="rotate(16) scale(0.954)"><circle cx="67" r="76"/></g><g transform="rotate(32) scale(0.908)"><circle cx="67" r="76"/></g><g transform="rotate(48) scale(0.862)"><circle cx="67" r="76"/></g><g transform="rotate(64) scale(0.8160000000000001)"><circle cx="67" r="76"/></g><g transform="rotate(80) scale(0.77)"><circle cx="67" r="76"/></g><g transform="rotate(96) scale(0.724)"><circle cx="67" r="76"/></g><g transform="rotate(112) scale(0.6779999999999999)"><circle cx="67" r="76"/></g><g transform="rotate(128) scale(0.632)"><circle cx="67" r="76"/></g><g transform="rotate(144) scale(0.5860000000000001)"><circle cx="67" r="76"/></g><g transform="rotate(160) scale(0.54)"><circle cx="67" r="76"/></g><g transform="rotate(176) scale(0.494)"><circle cx="67" r="76"/></g></svg></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" aria-hidden="true">
+<defs>
+<g id="fir"><path d="M0 0V-30" stroke="#40312a" stroke-width="4"/><path d="M-15-6L0-60 15-6Z" fill="#1d5345"/></g>
+<g id="forest"><use href="#fir"/><use href="#fir" x="30" y="7"/><use href="#fir" x="60" y="-3"/></g>
+<path id="course" d="M155 160Q100 200 260 218T500 185Q670 132 701 222T850 237L1010 234"/>
+</defs>
+<path fill="#ffce75" d="M0 0H1000V330H0Z"/>
+<circle cx="768" cy="94" r="65" fill="#fff4d1"/>
+<path fill="#9ba97d" d="M0 102L118 12 220 100 298 58 454 138 555 83 680 142 890 115 1000 138V330H0Z"/>
+<path fill="#507868" d="M0 105L70 59 105 90 168 33 306 167 0 206Z"/>
+<path fill="#fff4d1" d="M119 77L168 33 220 84 177 69 161 79 147 66Z"/>
+<path fill="#b5c773" d="M0 133Q183 193 423 134T1000 170V330H0Z"/>
+<path fill="#378b96" d="M1000 165L871 169 913 189 865 213 891 260 760 330H1000Z"/>
+<use href="#course" stroke="#378b96" id="water" stroke-width="29" fill="none"/>
+<use href="#course" stroke="#c7f1df" stroke-width="3" stroke-dasharray="30 26" fill="none"/>
+<path fill="none" stroke="#378b96" stroke-width="9" d="M715 245Q730 325 919 257M764 256Q819 165 940 202"/>
+<path fill="#6f974f" d="M0 256Q240 215 480 276T800 330H0Z"/>
+<use href="#forest" x="30" y="160"/><use href="#forest" x="242" y="170"/>
+<use href="#forest" x="383" y="151"/><use href="#forest" x="545" y="283"/>
+<use href="#forest" x="644" y="140"/><use href="#forest" x="108" y="287"/>
+<path stroke="#fff4d1" stroke-width="3" fill="none" d="M911 236h55m-62 44h35m-59 18h70"/>
+<path stroke="#1d5345" stroke-width="3" fill="none" d="M809 44q12-5 21 8 8-12 21-7m-74 12q9-4 15 6 6-8 15-5"/>
+</svg>

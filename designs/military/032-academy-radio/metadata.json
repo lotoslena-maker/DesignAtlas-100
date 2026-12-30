@@ -6,41 +6,41 @@
   "category": "military",
   "subcategory": "",
   "country": "International",
-  "style": "Folio",
+  "style": "Analog broadcast poster",
   "status": "candidate",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": "DesignAtlas 100",
   "license": "Original, owner approval pending",
   "description": {
-    "uk": "Радіо академії · Новини / Музика / Розмови",
-    "en": "Academy Radio · News / Music / Talks"
+    "uk": "Розклад вигаданого радіо академії на два дні з особистою добіркою передач.",
+    "en": "A fictional two-day campus radio guide with a personal show schedule."
   },
   "languages": [
     "uk",
     "en"
   ],
   "features": [
-    "Threshold",
-    "Station",
-    "theme-toggle",
-    "language-toggle"
+    "schedule",
+    "session-bookmarks",
+    "language-toggle",
+    "theme-toggle"
   ],
   "entry": "designs/military/032-academy-radio/index.html",
   "preview": "designs/military/032-academy-radio/screen.png",
   "passport": "designs/military/032-academy-radio/DESIGN.md",
   "palette": [
-    "#fff4da",
-    "#181921",
-    "#953421"
+    "#f6eee0",
+    "#171611",
+    "#ff5935"
   ],
   "uniqueness": {
-    "composition": "Folio",
-    "typography": "monospace text-transform:uppercase",
-    "navigation": "Station",
-    "interaction": "Threshold",
-    "illustration": 5,
-    "components": "Histogram",
-    "responsive": "Summary",
-    "style": "Instrument"
+    "composition": "Masthead over timetable and reel sleeve",
+    "typography": "Italic Georgia show titles with monospace time cues",
+    "navigation": "Day selector then vertical broadcast slots",
+    "interaction": "Build a chronological session schedule and recall shows",
+    "components": "Twin reels, time rows, programme sleeve and saved cue buttons",
+    "responsive": "Condensed time rows above programme sleeve",
+    "style": "Orange duotone tape poster",
+    "architecture": "Day to broadcast to personal schedule"
   }
 }

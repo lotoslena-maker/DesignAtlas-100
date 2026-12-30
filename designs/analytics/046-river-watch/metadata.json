@@ -6,22 +6,22 @@
   "category": "analytics",
   "subcategory": "",
   "country": "International",
-  "style": "Ledger",
+  "style": "River transect",
   "status": "candidate",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": "DesignAtlas 100",
   "license": "Original, owner approval pending",
   "description": {
-    "uk": "Річковий огляд · Глибина / Потік / Чистота",
-    "en": "River Watch · Depth / Flow / Purity"
+    "uk": "Перемикайте станції та порівнюйте звичайний рівень води з високим на ілюстрованій річці.",
+    "en": "Trace a fictional river from spring to sea and compare normal and high-water readings."
   },
   "languages": [
     "uk",
     "en"
   ],
   "features": [
-    "Proportion",
-    "Extremes",
+    "station-map",
+    "high-water-scenario",
     "theme-toggle",
     "language-toggle"
   ],
@@ -29,18 +29,18 @@
   "preview": "designs/analytics/046-river-watch/screen.png",
   "passport": "designs/analytics/046-river-watch/DESIGN.md",
   "palette": [
-    "#eef3fe",
-    "#181921",
-    "#004897"
+    "#fff7df",
+    "#123f38",
+    "#983919"
   ],
   "uniqueness": {
-    "composition": "Ledger",
-    "typography": "monospace text-transform:uppercase",
-    "navigation": "Extremes",
-    "interaction": "Proportion",
-    "illustration": 3,
-    "components": "Abacus",
-    "responsive": "Tool first",
-    "style": "Ribbon"
+    "composition": "River panorama above field readings",
+    "typography": "Italic Georgia headline with monospaced units",
+    "navigation": "Spatial numbered station pins",
+    "components": "Variable-width SVG watercourse and station readouts",
+    "interaction": "Switch water scenarios at any station",
+    "responsive": "Anchored pins above two-column mobile instrument grid",
+    "style": "Flat cut-paper watershed landscape",
+    "architecture": "Downstream distance organizes environmental observations"
   }
 }

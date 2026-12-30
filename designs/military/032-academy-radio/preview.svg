@@ -1,6 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
-<rect width="800" height="450" fill="#fff4da"/><g fill="#181921" font-family="monospace">
-<text x="36" y="64" font-size="24">032 / Folio</text>
-<text x="36" y="232" font-size="40">Academy Radio</text>
-<text x="36" y="398" font-size="22">Station · Threshold</text></g>
-<g transform="translate(454 55)" color="#953421"><svg width="330" height="330" viewBox="-165 -165 330 330" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4"><g transform="rotate(0) scale(1.0)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(18) scale(0.954)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(36) scale(0.908)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(54) scale(0.862)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(72) scale(0.8160000000000001)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(90) scale(0.77)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(108) scale(0.724)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(126) scale(0.6779999999999999)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(144) scale(0.632)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(162) scale(0.5860000000000001)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(180) scale(0.54)"><path d="M-135 0H135M0 -135V135"/></g><g transform="rotate(198) scale(0.494)"><path d="M-135 0H135M0 -135V135"/></g></svg></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 225">
+<defs>
+<pattern id="groove" width="9" height="9" patternUnits="userSpaceOnUse"><path stroke="#171611" stroke-width="4" d="M0 0V9"/></pattern>
+<g id="disk"><circle r="104" fill="#171611"/><circle r="81" fill="none" stroke="#f6eee0" stroke-width="28" stroke-dasharray="1 5"/><circle r="40" fill="#ff5935"/><circle r="12" fill="#171611"/></g>
+</defs>
+<rect width="600" height="225" fill="#ff5935"/><path d="M0 155L260 0H600V225H0Z" fill="#f6eee0"/>
+<circle cx="300" cy="110" r="105" fill="url(#groove)"/>
+<use href="#disk" x="130" y="110"/><use href="#disk" x="470" y="110"/>
+<path d="M130 8Q20 9 30 117Q33 178 187 218L416 218Q568 177 570 117Q580 9 470 8" fill="none" stroke="#171611" stroke-width="6"/>
+</svg>

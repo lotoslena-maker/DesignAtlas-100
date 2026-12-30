@@ -1,3 +1,5 @@
 # Web Metrics
 
-Serve index.html over local HTTP. Try Select and Conversion estimate in both languages. State resets on reload.
+Compare channel drop-off and model the impact of checkout completion.
+
+Serve over local HTTP. Select Newsletter, model 0% completion and reset to 600 orders. The simulation holds checkout volume constant.

@@ -6,41 +6,42 @@
   "category": "analytics",
   "subcategory": "",
   "country": "International",
-  "style": "Poster",
+  "style": "Conversion lab",
   "status": "candidate",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": "DesignAtlas 100",
   "license": "Original, owner approval pending",
   "description": {
-    "uk": "Вебметрики · Кліки / Перегляди / Збереження",
-    "en": "Web Metrics · Clicks / Views / Saves"
+    "uk": "Зіставляйте втрати за каналами й змінюйте частку завершених покупок.",
+    "en": "Compare channel drop-off and model the impact of checkout completion."
   },
   "languages": [
     "uk",
     "en"
   ],
   "features": [
-    "Conversion estimate",
-    "Select",
-    "theme-toggle",
-    "language-toggle"
+    "channel-filter",
+    "conversion-simulator",
+    "restore-baseline",
+    "language-toggle",
+    "theme-toggle"
   ],
   "entry": "designs/analytics/055-web-metrics/index.html",
   "preview": "designs/analytics/055-web-metrics/screen.png",
   "passport": "designs/analytics/055-web-metrics/DESIGN.md",
   "palette": [
-    "#fffaf2",
-    "#181921",
-    "#b62c00"
+    "#11111b",
+    "#f7f8ff",
+    "#ccfa62"
   ],
   "uniqueness": {
-    "composition": "Poster",
-    "typography": "serif font-weight:400",
-    "navigation": "Select",
-    "interaction": "Conversion estimate",
-    "illustration": 4,
-    "components": "Histogram",
-    "responsive": "Poster",
-    "style": "Periodical"
+    "composition": "Four-step funnel above diagnostic and scenario panes",
+    "typography": "System numerals and monospaced step captions",
+    "navigation": "Select a traffic segment and follow successive session steps",
+    "components": "Proportional ribbons, loss ratios and live order estimates",
+    "interaction": "Adjust completion and restore the channel baseline",
+    "style": "Dark instrument board with a lime scenario surface",
+    "architecture": "Acquisition, attrition and a conditional forecast",
+    "responsive": "Ribbons become horizontal bars and controls stack"
   }
 }

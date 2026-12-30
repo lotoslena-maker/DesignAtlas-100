@@ -1,14 +1,12 @@
-# 032 · Радіо академії / Academy Radio
+# 032 · Academy Radio
 
-Academy Radio · News / Music / Talks
+Candidate. Independent review and licensing pending.
 
-- composition: Folio
-- typography: monospace text-transform:uppercase
-- navigation: Station
-- interaction: Threshold
-- illustration: 5
-- components: Histogram
-- responsive: Summary
-- style: Instrument
-
-Shared collection runtime. Independent review pending.
+- composition — Masthead over timetable and reel sleeve
+- typography — Italic Georgia show titles with monospace time cues
+- navigation — Day selector then vertical broadcast slots
+- interaction — Build a chronological session schedule and recall shows
+- components — Twin reels, time rows, programme sleeve and saved cue buttons
+- responsive — Condensed time rows above programme sleeve
+- style — Orange duotone tape poster
+- architecture — Day to broadcast to personal schedule

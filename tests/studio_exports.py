@@ -45,7 +45,32 @@ async def inspect(page, url, design):
     await expect(page.locator("h1").first).to_have_css("font-family", "monospace, sans-serif")
     await page.click("#language, #lang")
     await expect(page.locator("html")).to_have_attribute("lang", "en")
-    if design == "041":
+    if design == "002":
+        await page.fill("#search", "1931")
+        await expect(page.locator("#letters button")).to_have_count(1)
+        await expect(page.locator("#subject")).to_have_text("Sea mail")
+        await page.press("#back", "Enter")
+        await expect(page.locator("#subject")).to_have_text("Archive note")
+    elif design == "032":
+        await page.press("#tomorrow", "Enter")
+        await page.press("#show-1", "Enter")
+        await expect(page.locator("#show-title")).to_have_text("Field recordings")
+        await page.press("#save", "Enter")
+        await expect(page.locator("#bookmarks")).to_contain_text("Field recordings")
+    elif design == "046":
+        await page.press("#s3", "Enter")
+        await expect(page.locator("#station")).to_have_text("Delta")
+        await page.press("#flood", "Enter")
+        await expect(page.locator("#flow")).to_have_text("211")
+        await expect(page.locator("#depth")).to_have_text("4.6")
+    elif design == "055":
+        await page.select_option("#source", "mail")
+        await expect(page.locator("#orders")).to_have_text("600")
+        await page.press("#rate", "Home")
+        await expect(page.locator("#orders")).to_have_text("0")
+        await page.press("#reset", "Enter")
+        await expect(page.locator("#orders")).to_have_text("600")
+    elif design == "041":
         await page.locator("#metrics button").nth(1).click()
         await page.locator("#month").press("Home")
         await expect(page.locator("#total")).to_have_text("475")

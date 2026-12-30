@@ -1,3 +1,5 @@
 # Service Archive
 
-Serve index.html over local HTTP. Try Select and Ranking in both languages. State resets on reload.
+A searchable collection of four fictional letters with notes on the reverse.
+
+Serve over local HTTP. Search for 1931, enlarge the letter and inspect its reverse.

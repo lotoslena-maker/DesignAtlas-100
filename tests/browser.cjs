@@ -114,7 +114,44 @@ async function inspectWidths(browser, width) {
         assert.equal(await page.locator('tbody tr:visible').count(), 12);
         await key('#language');
       }
-      if (!['catalog', '001', '011', '041'].includes(id)) {
+      if (id === '002') {
+        await page.fill('#search','unknown');
+        assert(!await page.isVisible('#page'));
+        await page.fill('#search','1931');
+        await key('#zoom');
+        await key('#language');
+        assert.equal(await page.textContent('#subject'),'Sea mail');
+        await key('#back');
+        assert.equal(await page.textContent('#subject'),'Archive note');
+        assert(await page.isVisible('.paper.large'));
+      }
+      if (id === '032') {
+        await key('#tomorrow');
+        await key('#show-1');
+        await key('#language');
+        assert.equal(await page.textContent('#show-title'),'Field recordings');
+        assert.equal(await page.textContent('#slot'),'12:30 – 13:15');
+        await key('#save');
+        assert.equal(await page.getAttribute('#save','aria-pressed'),'true');
+      }
+      if (id === '046') {
+        await key('#s3');
+        await key('#language');
+        assert.equal(await page.textContent('#station'),'Delta');
+        assert.equal(await page.textContent('#depth'),'4.1');
+        await key('#flood');
+        assert.equal(await page.textContent('#depth'),'4.6');
+      }
+      if (id === '055') {
+        assert.equal(await page.textContent('#orders'),'1320');
+        await page.selectOption('#source','mail');
+        await page.press('#rate','Home');
+        await key('#language');
+        assert.equal(await page.textContent('#orders'),'0');
+        await key('#reset');
+        assert.equal(await page.textContent('#orders'),'600');
+      }
+      if (!['catalog','001','002','011','032','041','046','055'].includes(id)) {
         const subject = await page.textContent('#subject');
         if (await page.isVisible('select#selector')) await page.selectOption('#selector', {index:1});
         else if (await page.isVisible('input#selector')) await page.press('#selector', 'End');

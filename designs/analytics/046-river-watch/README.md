@@ -1,3 +1,1 @@
-# River Watch
-
-Serve index.html over local HTTP. Try Extremes and Proportion in both languages. State resets on reload.
+Open index.html. Select 03, switch to EN and toggle High water. Delta depth changes from 4.1 to 4.6 metres.

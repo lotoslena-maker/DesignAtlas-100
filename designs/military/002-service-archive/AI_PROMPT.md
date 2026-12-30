@@ -1,1 +1,1 @@
-Explore Service Archive with Ledger composition, Select navigation and a Ranking tool. Use original artwork and fictional data.
+Create an original bilingual Reading room experience. A searchable collection of four fictional letters with notes on the reverse. Include keyboard interaction and an alternate theme.

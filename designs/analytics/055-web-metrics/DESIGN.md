@@ -1,14 +1,14 @@
-# 055 · Вебметрики / Web Metrics
+# 055 · Web Metrics
 
-Web Metrics · Clicks / Views / Saves
+Зіставляйте втрати за каналами й змінюйте частку завершених покупок.
 
-- composition: Poster
-- typography: serif font-weight:400
-- navigation: Select
-- interaction: Conversion estimate
-- illustration: 4
-- components: Histogram
-- responsive: Poster
-- style: Periodical
+- composition — Four-step funnel above diagnostic and scenario panes
+- typography — System numerals and monospaced step captions
+- navigation — Select a traffic segment and follow successive session steps
+- components — Proportional ribbons, loss ratios and live order estimates
+- interaction — Adjust completion and restore the channel baseline
+- style — Dark instrument board with a lime scenario surface
+- architecture — Acquisition, attrition and a conditional forecast
+- responsive — Ribbons become horizontal bars and controls stack
 
-Shared collection runtime. Independent review pending.
+Candidate. Independent acceptance pending.

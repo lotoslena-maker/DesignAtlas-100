@@ -1,10 +1,23 @@
 <!doctype html>
-<html lang="uk" data-theme="light"><head>
+<html lang="uk" data-theme="dark"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Вебметрики</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script></head>
-<body><header><strong>055 / WEB METRICS</strong><button id="language">EN</button><button id="theme">Темна</button></header>
-<main><h1 id="title">Вебметрики</h1><nav id="nav"></nav>
-<figure><div id="art"><svg viewBox="-165 -165 330 330" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4"><g transform="rotate(0) scale(1.0)"><path d="M-142 0Q0 -245 142 0T-142 0"/></g><g transform="rotate(17) scale(0.954)"><path d="M-142 0Q0 -245 142 0T-142 0"/></g><g transform="rotate(34) scale(0.908)"><path d="M-142 0Q0 -245 142 0T-142 0"/></g><g transform="rotate(51) scale(0.862)"><path d="M-142 0Q0 -245 142 0T-142 0"/></g><g transform="rotate(68) scale(0.8160000000000001)"><path d="M-142 0Q0 -245 142 0T-142 0"/></g><g transform="rotate(85) scale(0.77)"><path d="M-142 0Q0 -245 142 0T-142 0"/></g><g transform="rotate(102) scale(0.724)"><path d="M-142 0Q0 -245 142 0T-142 0"/></g><g transform="rotate(119) scale(0.6779999999999999)"><path d="M-142 0Q0 -245 142 0T-142 0"/></g><g transform="rotate(136) scale(0.632)"><path d="M-142 0Q0 -245 142 0T-142 0"/></g><g transform="rotate(153) scale(0.5860000000000001)"><path d="M-142 0Q0 -245 142 0T-142 0"/></g><g transform="rotate(170) scale(0.54)"><path d="M-142 0Q0 -245 142 0T-142 0"/></g><g transform="rotate(187) scale(0.494)"><path d="M-142 0Q0 -245 142 0T-142 0"/></g></svg></div><div id="panel" class="Histogram"></div></figure>
-<article aria-live="polite"><h2 id="subject"></h2><div id="score"></div><div id="meter"></div></article>
-<section><div id="task"></div><output id="result"></output></section></main>
-<footer id="note"></footer></body></html>
+<body>
+<header><strong>◩ PULSE / 55</strong><span data-en="Sample · 7 days">Приклад · 7 днів</span><button id="language">EN</button><button id="theme">Світла</button></header>
+<main>
+<div class="top"><h1 data-en="Web metrics">Вебметрики</h1>
+<label><span data-en="Source">Джерело</span> <select id="source"><option value="all" data-en="All channels">Усі канали</option><option value="search" data-en="Search">Пошук</option><option value="mail" data-en="Newsletter">Розсилка</option><option value="social" data-en="Social">Соцмережі</option></select></label></div>
+<section class="path">
+<h2 data-en="01 / Session funnel">01 / Воронка сеансів</h2>
+<div id="flow"></div>
+</section>
+<div class="lower">
+<section><h2 data-en="02 / Drop-off">02 / Втрати</h2><div id="loss"></div>
+<p class="muted" data-en="Each rate is measured against the previous step.">Частку втрат розраховано від попереднього етапу.</p></section>
+<section class="scenario"><h2 data-en="03 / What if?">03 / Сценарій</h2>
+<label for="rate" data-en="Checkout completion">Завершення оформлення</label>
+<output id="percent" for="rate"></output>
+<input type="range" min="0" max="100" id="rate">
+<div class="projection"><span data-en="Orders">Замовлення</span> <b id="orders"></b><span id="delta"></span></div>
+<button id="reset" data-en="Restore actual rate">Відновити фактичну частку</button></section>
+</div></main></body></html>

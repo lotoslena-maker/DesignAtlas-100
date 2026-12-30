@@ -1,1 +1,1 @@
-Explore Academy Radio with Folio composition, Station navigation and a Threshold tool. Use original artwork and fictional data.
+Design a bilingual fictional campus radio guide. Pair a two-day timetable with a bold orange reel-to-reel sleeve. Support reviewing and saving broadcasts during the session without playback controls.

@@ -1,4 +1,3 @@
-2 Service Archive|Архів служби|Letters Листи Maps Мапи Diaries Щоденники
 3 Veterans Forum|Форум ветеранів|Mentoring Наставництво Careers Кар’єра Sports Спорт
 4 Cadet Week|Тиждень курсанта|Ethics Етика History Історія Languages Мови
 5 Naval Museum|Морський музей|Sails Вітрила Compasses Компаси Models Макети
@@ -27,7 +26,6 @@
 29 Cadet Exchange|Обмін курсантів|Travel Подорожі Tuition Навчання Housing Житло
 30 Campus Choir|Хор академії|Folk Фольклор Opera Опера Choral Хорал
 31 Heritage Trust|Фонд спадщини|Archives Архіви Buildings Будівлі Exhibitions Виставки
-32 Academy Radio|Радіо академії|News Новини Music Музика Talks Розмови
 33 Public Ethics|Публічна етика|Integrity Доброчесність Trust Довіра Respect Повага
 34 Aviation History|Історія авіації|Balloons Аеростати Gliders Планери Airships Дирижаблі
 35 Service Theatre|Театр служби|Drama Драма Comedy Комедія Mime Пантоміма
@@ -40,7 +38,6 @@
 43 Energy Mix|Енергобаланс|Wind Вітер Solar Сонце Hydro Вода
 44 Reading Index|Індекс читання|Fiction Проза Science Наука Comics Комікси
 45 Market Basket|Кошик покупця|Fruit Фрукти Bread Хліб Dairy Молоко
-46 River Watch|Річковий огляд|Depth Глибина Flow Потік Purity Чистота
 47 Audience Lab|Аналіз аудиторії|Visitors Гості Members Учасники Authors Автори
 48 Budget Lens|Огляд бюджету|Education Освіта Health Здоров’я Roads Дороги
 49 Climate Ledger|Кліматичний журнал|Rain Дощ Snow Сніг Fog Туман
@@ -49,7 +46,6 @@
 52 Waste Audit|Аудит відходів|Glass Скло Plastic Пластик Metal Метал
 53 Rental Board|Оренда житла|Studios Студії Flats Квартири Houses Будинки
 54 Skills Survey|Опитування навичок|Writing Письмо Coding Програмування Design Дизайн
-55 Web Metrics|Вебметрики|Clicks Кліки Views Перегляди Saves Збереження
 56 Orbit Lab|Лабораторія орбіт|Mars Марс Earth Земля Venus Венера
 57 Neural Atlas|Нейроатлас|Vision Зір Speech Мова Memory Пам’ять
 58 Mineral Desk|Колекція мінералів|Quartz Кварц Topaz Топаз Opal Опал

@@ -4,43 +4,44 @@
   "name": "Service Archive",
   "nameUk": "Архів служби",
   "category": "military",
-  "subcategory": "",
+  "subcategory": "heritage",
   "country": "International",
-  "style": "Ledger",
+  "style": "Reading room",
   "status": "candidate",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": "DesignAtlas 100",
   "license": "Original, owner approval pending",
   "description": {
-    "uk": "Архів служби · Листи / Мапи / Щоденники",
-    "en": "Service Archive · Letters / Maps / Diaries"
+    "uk": "Пошук і читання чотирьох вигаданих листів з архівними примітками.",
+    "en": "A searchable collection of four fictional letters with notes on the reverse."
   },
   "languages": [
     "uk",
     "en"
   ],
   "features": [
-    "Ranking",
-    "Select",
-    "theme-toggle",
-    "language-toggle"
+    "mail-search",
+    "reverse-side",
+    "large-type",
+    "language-toggle",
+    "theme-toggle"
   ],
   "entry": "designs/military/002-service-archive/index.html",
   "preview": "designs/military/002-service-archive/screen.png",
   "passport": "designs/military/002-service-archive/DESIGN.md",
   "palette": [
-    "#e7f6ef",
-    "#181921",
-    "#065744"
+    "#29251f",
+    "#f1ecdf",
+    "#782814"
   ],
   "uniqueness": {
-    "composition": "Ledger",
-    "typography": "monospace letter-spacing:-.08em",
-    "navigation": "Select",
-    "interaction": "Ranking",
-    "illustration": 2,
-    "components": "Histogram",
-    "responsive": "Cover",
-    "style": "Museum label"
+    "composition": "Filing list beside a letter on a paper desk",
+    "typography": "Serif correspondence with monospaced shelf marks",
+    "navigation": "Filter by city, year or sender and select a record",
+    "components": "Archival sleeve, perforated postage mark, transcription",
+    "interaction": "Reveal annotations or enlarge the transcription",
+    "style": "Ivory stationery with terracotta ink",
+    "architecture": "Collection, item and reverse-side notes",
+    "responsive": "Scrollable record picker stacks above letter"
   }
 }

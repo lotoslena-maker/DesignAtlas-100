@@ -1,14 +1,14 @@
-# 002 · Архів служби / Service Archive
+# 002 · Service Archive
 
-Service Archive · Letters / Maps / Diaries
+Пошук і читання чотирьох вигаданих листів з архівними примітками.
 
-- composition: Ledger
-- typography: monospace letter-spacing:-.08em
-- navigation: Select
-- interaction: Ranking
-- illustration: 2
-- components: Histogram
-- responsive: Cover
-- style: Museum label
+- composition — Filing list beside a letter on a paper desk
+- typography — Serif correspondence with monospaced shelf marks
+- navigation — Filter by city, year or sender and select a record
+- components — Archival sleeve, perforated postage mark, transcription
+- interaction — Reveal annotations or enlarge the transcription
+- style — Ivory stationery with terracotta ink
+- architecture — Collection, item and reverse-side notes
+- responsive — Scrollable record picker stacks above letter
 
-Shared collection runtime. Independent review pending.
+Candidate. Independent acceptance pending.
