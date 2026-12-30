@@ -41,5 +41,29 @@ class CatalogTest(unittest.TestCase):
             with self.assertRaises(AssertionError):
                 validate(root)
 
+
+    def test_invalid_contribution_leaves_registry_intact(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            shutil.copytree(ROOT / "catalog", root / "catalog")
+            folder = Path("designs/military/001-ukrainian-shield")
+            shutil.copytree(ROOT / folder, root / folder)
+            build(root)
+            registry = root / "catalog/designs.json"
+            previous = registry.read_bytes()
+            path = root / folder / "metadata.json"
+            item = json.loads(path.read_text())
+            for patch in ({"passport":"../README.md"}, {"entry":"https://example.org"},
+                          {"preview":item["entry"]}, {"status":"accepted"}):
+                with self.subTest(patch=patch):
+                    path.write_text(json.dumps(dict(item, **patch)))
+                    with self.assertRaises(AssertionError):
+                        build(root)
+                    self.assertEqual(previous, registry.read_bytes())
+            path.write_text(json.dumps(item))
+            (root / folder / "alias").symlink_to(registry)
+            with self.assertRaises(AssertionError):
+                build(root)
+
 if __name__ == "__main__":
     unittest.main()
