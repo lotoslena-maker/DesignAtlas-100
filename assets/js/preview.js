@@ -159,7 +159,15 @@
     get("standalone").href = design.entry;
     const others = registry.filter(d => d.id !== design.id);
     for (const d of others) compare.add(new Option(label(d), d.id));
+    const suggestions = [];
+    const updateMatches = () => {
+      for (const [button, other] of suggestions) {
+        button.textContent = label(other);
+        button.setAttribute('aria-pressed', String(compare.value === other.id));
+      }
+    };
     paintDesigns = () => {
+      updateMatches();
       get("design-title").textContent = label(design);
       describe("first", design);
       others.forEach((d, i) => compare.options[i + 1].textContent = label(d));
@@ -178,6 +186,7 @@
         get("other").removeAttribute("src");
         params.delete("compare");
       }
+      updateMatches();
       history.replaceState(null, "", "?" + params);
     }
     compare.value = params.get("compare") || "";
@@ -191,6 +200,28 @@
     };
     editor(design);
     get("studio").hidden = false;
+    // Optional rankings must never block the primary demo or manual comparison.
+    try {
+      const ids = JSON.parse(await read("catalog/related.json"))[design.id];
+      if (!Array.isArray(ids)) return;
+      for (const id of new Set(ids.slice(0, 3))) {
+        const other = others.find(candidate => candidate.id === id);
+        if (!other) continue;
+        const button = document.createElement("button");
+        button.className = "outline";
+        button.type = "button";
+        button.onclick = () => {
+          compare.value = compare.value === id ? "" : id;
+          refresh();
+        };
+        suggestions.push([button, other]);
+        get("matches").append(button);
+      }
+      updateMatches();
+      get("related").hidden = !suggestions.length;
+    } catch {
+      get("related").hidden = true;
+    }
   }
   start().catch(() => announce(get("preview-status"), "missing"));
 })();

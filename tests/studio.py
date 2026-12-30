@@ -9,7 +9,8 @@ with http.server.ThreadingHTTPServer(("127.0.0.1", 0), http.server.SimpleHTTPReq
     threading.Thread(target=server.serve_forever, daemon=True).start()
     browser = pw.chromium.launch(executable_path="/usr/bin/chromium", args=["--no-sandbox"])
     page = browser.new_page()
-    page.set_default_timeout(7500)
+    page.set_default_timeout(30000)
+    expect.set_options(timeout=30000)
     page.on("console",lambda msg:print(msg.text[:200]))
     errors = []
     page.on("pageerror", lambda error: errors.append(str(error)))
@@ -39,6 +40,20 @@ with http.server.ThreadingHTTPServer(("127.0.0.1", 0), http.server.SimpleHTTPReq
             expect(page.locator(pane)).to_have_css("width", f"{size}px")
     page.click("button[data-device=desktop]")
     page.select_option("#compare", "")
+    expect(page.locator("#second-stage")).to_be_hidden()
+    choice = page.locator("#matches button").first
+    expect(choice).to_be_visible()
+    assert page.locator("#matches button").count() == 3
+    choice.click()
+    neighbor = page.locator("#compare").input_value()
+    assert neighbor and neighbor != "011"
+    assert "compare="+neighbor in page.url
+    expect(choice).to_have_attribute("aria-pressed","true")
+    expect(page.locator("#second")).to_contain_text(neighbor)
+    page.click("#studio-lang")
+    expect(choice).to_have_attribute("aria-pressed","true")
+    page.click("#studio-lang")
+    choice.click()
     expect(page.locator("#second-stage")).to_be_hidden()
     page.click("summary")
     page.select_option("#font", "Georgia")

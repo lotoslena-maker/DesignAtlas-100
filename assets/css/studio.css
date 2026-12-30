@@ -11,3 +11,8 @@ form{display:flex;align-items:center;flex-wrap:wrap;gap:.75rem;margin:1rem 0}
 .preview-shell select,input[type=color]{max-width:100%;padding:.5rem;border-radius:6px;background:var(--bg);color:var(--text);border:1px solid var(--border)}
 input[type=color]{height:44px}
 @media(prefers-reduced-motion:reduce){.preview-stage iframe{transition:none}}
+#related{padding:.75rem 0 1.25rem}
+#related strong{font-size:.9rem;color:var(--muted)}
+#matches{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}
+#matches button{max-width:100%;overflow-wrap:anywhere}
+#matches button[aria-pressed=true]{color:var(--bg);background:var(--accent)}

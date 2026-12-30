@@ -8,3 +8,11 @@ Chromium smoke test passed for the 011/001 pair via the command above.
 Bilingual Chromium regression passed with `python tests/studio.py`. The test confirmed language persistence from Studio to catalog and back, localized labels and editor messages, preserved comparison choice and in-demo programs panel after a language switch. The catalog requested a missing optional favicon during this run.
 
 `python tests/studio_axe.py /tmp/atlasqa/node_modules/axe-core/axe.min.js` passed all 12 shell cases (uk/en, light/dark, 390/768/1440) with the editor open and 041 compared with 007. The shell had no detected axe violations or horizontal overflow. This scan excludes iframe content.
+
+## Similar desktop layouts
+
+Run `python3 scripts/visual_neighbors.py` after refreshing previews. This optional maintenance command uses Pillow. Only validated 800 × 450 raster previews participate. For each image it compares two 16 × 9 grids derived from luminance, measuring spatial contrast against the left margin and the density of fine detail. Both vectors are normalized to reduce palette effects. Their average cosine similarity selects up to three neighbors. `--check` verifies that the committed suggestions match the available images.
+
+The static Studio loads catalog/related.json opportunistically. Selecting a suggestion updates the comparison pane and URL. Selecting it again clears the second pane. Unknown and self IDs are discarded. A missing index leaves manual selection available.
+
+These suggestions represent only the initial desktop view. They can miss interactions, reading order, distinctions below the fold and alternate languages. Similarity does not grant or preclude acceptance. The first 4,950 comparisons highlighted 013/035 and 054/065 and motivated rewriting 035 and 065 as independent applications.
