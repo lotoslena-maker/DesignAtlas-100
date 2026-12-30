@@ -12,8 +12,22 @@
   }
 
   // Bundle local assets as data URLs. Never insert demo markup into the studio DOM.
-  async function bundle(design) {
+  function newNonce() {
+    return Array.from(crypto.getRandomValues(new Uint8Array(16)),
+      byte => byte.toString(16).padStart(2, "0")).join("");
+  }
+  async function bundle(design, nonce = newNonce()) {
     let html = await read(design.entry);
+    // Require a predictable policy insertion point, including demos with an implicit head.
+    const start = /^(\s*<!doctype\s+html>\s*<html(?:\s[^>]*)?>\s*)(?:<head\s*>|(?=<meta\s))/i;
+    if (!start.test(html) || /<meta\b[^>]*\bhttp-equiv\s*=|<(?:base|object|embed|iframe)\b/i.test(html))
+      throw Error("Unsupported document");
+    // Only the reviewed sibling JS format receives script execution permission.
+    // The CSP also rejects inline handlers and unapproved scripts in the downloaded file.
+    const localScript = /<script\s+(defer\s+)?src\s*=\s*(["'])([\w-]+\.js)\2(\s+defer)?\s*>\s*<\/script\s*>/gi;
+    if (/<script\b/i.test(html.replace(localScript, ""))) throw Error("Unsupported script");
+    html = html.replace(localScript, (_, before, quote, file, after) =>
+      `<script nonce="${nonce}"${before || after ? " defer" : ""} src="${file}"></script>`);
     const base = design.entry.slice(0, -"index.html".length);
     const mime = {css:"text/css", js:"text/javascript", svg:"image/svg+xml"};
     const references = /\b(src|href)=(["'])([\w.-]+\.(css|js|svg))\2/gi;
@@ -24,10 +38,9 @@
     }
     if (/<(?:img|script)\b[^>]*\bsrc=["'](?!data:)|<link\b[^>]*href=["'](?!data:)/i.test(html))
       throw Error("Unsupported dependency");
-    const policy = "default-src 'none'; style-src data: 'unsafe-inline'; script-src data: 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'";
+    const policy = `default-src 'none'; style-src data: 'unsafe-inline'; script-src 'nonce-${nonce}'; img-src data:; base-uri 'none'; form-action 'none'`;
     const notice = [design.name, design.author, design.license].join(" · ").replaceAll("&","&amp;").replaceAll('"',"&quot;").replaceAll("<","&lt;");
-    if (!/<head>/i.test(html)) html = html.replace(/<html[^>]*>/i, "$&<head>");
-    return html.replace(/<head>/i, () => `<head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="${policy}"><meta name="author" content="${notice}">`);
+    return html.replace(start, (_, root) => `${root}<head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="${policy}"><meta name="author" content="${notice}">`);
   }
 
   function edited(source) {
@@ -39,18 +52,19 @@
     let css = size === "100%" ? "" : `html{font-size:${size}!important}`;
     if (font) css += `h1,h2,h3{font-family:${font},sans-serif!important}`;
     if (get("custom").checked) css += `:root{--accent:${color}!important}h1{color:${color}!important}`;
-    return source.replace(/<head>/i, `<head><style>${css}</style>`);
+    return source.replace('<meta name="author"', `<style>${css}</style><meta name="author"`);
   }
 
   function editor(design) {
     let source, preview;
+    const nonce = newNonce();
     const form = get("editor");
     const result = get("result");
     async function apply(download) {
       const buttons = form.querySelectorAll("button");
       buttons.forEach(button => button.disabled = true);
       try {
-        source ??= await bundle(design);
+        source ??= await bundle(design, nonce);
         const output = edited(source);
         if (download) {
           const link = document.createElement("a");
@@ -62,7 +76,7 @@
         } else {
           if (preview) URL.revokeObjectURL(preview);
           // Sandboxed Blob documents cannot reload their own URL for a fragment.
-          const route = `<script>document.addEventListener("click", event => {
+          const route = `<script nonce="${nonce}">document.addEventListener("click", event => {
             const link = event.target.closest('a[href^="#"]');
             if (!link || event.defaultPrevented) return;
             event.preventDefault();
@@ -70,7 +84,7 @@
             dispatchEvent(new HashChangeEvent("hashchange"));
             document.getElementById(link.hash.slice(1))?.scrollIntoView();
           });</script>`;
-          preview = URL.createObjectURL(new Blob([output.replace("<head>", "<head>" + route)], {type:"text/html;charset=utf-8"}));
+          preview = URL.createObjectURL(new Blob([output.replace('<meta name="author"', () => route + '<meta name="author"')], {type:"text/html;charset=utf-8"}));
           frame.src = preview;
           announce(result, "applied");
         }
