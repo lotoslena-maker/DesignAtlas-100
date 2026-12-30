@@ -1,0 +1,44 @@
+{
+  "id": "044",
+  "slug": "reading-index",
+  "name": "Reading Index",
+  "nameUk": "Індекс читання",
+  "category": "analytics",
+  "subcategory": "",
+  "country": "International",
+  "style": "Poster",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Індекс читання · Проза / Наука / Комікси",
+    "en": "Reading Index · Fiction / Science / Comics"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Progress",
+    "Index",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/analytics/044-reading-index/index.html",
+  "preview": "designs/analytics/044-reading-index/preview.svg",
+  "passport": "designs/analytics/044-reading-index/DESIGN.md",
+  "palette": [
+    "#e7f6ef",
+    "#181921",
+    "#065744"
+  ],
+  "uniqueness": {
+    "composition": "Poster",
+    "typography": "Arial font-weight:400",
+    "navigation": "Index",
+    "interaction": "Progress",
+    "illustration": 1,
+    "components": "15%"
+  }
+}

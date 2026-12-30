@@ -1,0 +1,44 @@
+{
+  "id": "042",
+  "slug": "city-pulse",
+  "name": "City Pulse",
+  "nameUk": "Пульс міста",
+  "category": "analytics",
+  "subcategory": "",
+  "country": "International",
+  "style": "Console",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Пульс міста · Трамваї / Автобуси / Метро",
+    "en": "City Pulse · Trams / Buses / Metro"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Pairing",
+    "Stepper",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/analytics/042-city-pulse/index.html",
+  "preview": "designs/analytics/042-city-pulse/preview.svg",
+  "passport": "designs/analytics/042-city-pulse/DESIGN.md",
+  "palette": [
+    "#faf4eb",
+    "#181921",
+    "#684221"
+  ],
+  "uniqueness": {
+    "composition": "Console",
+    "typography": "Arial text-transform:uppercase",
+    "navigation": "Stepper",
+    "interaction": "Pairing",
+    "illustration": 7,
+    "components": "18px"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "050",
+  "slug": "orchard-yield",
+  "name": "Orchard Yield",
+  "nameUk": "Врожай саду",
+  "category": "analytics",
+  "subcategory": "",
+  "country": "International",
+  "style": "Billboard",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Врожай саду · Яблука / Груші / Сливи",
+    "en": "Orchard Yield · Apples / Pears / Plums"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Threshold",
+    "Alphabet",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/analytics/050-orchard-yield/index.html",
+  "preview": "designs/analytics/050-orchard-yield/preview.svg",
+  "passport": "designs/analytics/050-orchard-yield/DESIGN.md",
+  "palette": [
+    "#fffaf2",
+    "#181921",
+    "#b62c00"
+  ],
+  "uniqueness": {
+    "composition": "Billboard",
+    "typography": "Georgia font-style:italic",
+    "navigation": "Alphabet",
+    "interaction": "Threshold",
+    "illustration": 7,
+    "components": "0 32px"
+  }
+}

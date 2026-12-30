@@ -1,0 +1,44 @@
+{
+  "id": "047",
+  "slug": "audience-lab",
+  "name": "Audience Lab",
+  "nameUk": "Аналіз аудиторії",
+  "category": "analytics",
+  "subcategory": "",
+  "country": "International",
+  "style": "Panorama",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Аналіз аудиторії · Гості / Учасники / Автори",
+    "en": "Audience Lab · Visitors / Members / Authors"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Shortlist",
+    "Cycle",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/analytics/047-audience-lab/index.html",
+  "preview": "designs/analytics/047-audience-lab/preview.svg",
+  "passport": "designs/analytics/047-audience-lab/DESIGN.md",
+  "palette": [
+    "#faf4eb",
+    "#181921",
+    "#684221"
+  ],
+  "uniqueness": {
+    "composition": "Panorama",
+    "typography": "system-ui font-style:italic",
+    "navigation": "Cycle",
+    "interaction": "Shortlist",
+    "illustration": 4,
+    "components": "6px"
+  }
+}

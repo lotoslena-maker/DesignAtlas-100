@@ -1,0 +1,44 @@
+{
+  "id": "049",
+  "slug": "climate-ledger",
+  "name": "Climate Ledger",
+  "nameUk": "Кліматичний журнал",
+  "category": "analytics",
+  "subcategory": "",
+  "country": "International",
+  "style": "Rail",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Кліматичний журнал · Дощ / Сніг / Туман",
+    "en": "Climate Ledger · Rain / Snow / Fog"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Ranking",
+    "Scale",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/analytics/049-climate-ledger/index.html",
+  "preview": "designs/analytics/049-climate-ledger/preview.svg",
+  "passport": "designs/analytics/049-climate-ledger/DESIGN.md",
+  "palette": [
+    "#f6ffcd",
+    "#181921",
+    "#364908"
+  ],
+  "uniqueness": {
+    "composition": "Rail",
+    "typography": "Arial text-transform:uppercase",
+    "navigation": "Scale",
+    "interaction": "Ranking",
+    "illustration": 6,
+    "components": "42px"
+  }
+}

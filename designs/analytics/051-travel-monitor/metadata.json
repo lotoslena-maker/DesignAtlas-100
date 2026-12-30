@@ -1,0 +1,44 @@
+{
+  "id": "051",
+  "slug": "travel-monitor",
+  "name": "Travel Monitor",
+  "nameUk": "Огляд подорожей",
+  "category": "analytics",
+  "subcategory": "",
+  "country": "International",
+  "style": "Dossier",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Огляд подорожей · Залізниця / Авіація / Море",
+    "en": "Travel Monitor · Rail / Air / Sea"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Pairing",
+    "Tabs",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/analytics/051-travel-monitor/index.html",
+  "preview": "designs/analytics/051-travel-monitor/preview.svg",
+  "passport": "designs/analytics/051-travel-monitor/DESIGN.md",
+  "palette": [
+    "#def9fa",
+    "#181921",
+    "#035464"
+  ],
+  "uniqueness": {
+    "composition": "Dossier",
+    "typography": "Arial font-weight:900",
+    "navigation": "Tabs",
+    "interaction": "Pairing",
+    "illustration": 8,
+    "components": "20px 0"
+  }
+}

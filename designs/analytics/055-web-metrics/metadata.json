@@ -1,0 +1,44 @@
+{
+  "id": "055",
+  "slug": "web-metrics",
+  "name": "Web Metrics",
+  "nameUk": "Вебметрики",
+  "category": "analytics",
+  "subcategory": "",
+  "country": "International",
+  "style": "Poster",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Вебметрики · Кліки / Перегляди / Збереження",
+    "en": "Web Metrics · Clicks / Views / Saves"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Proportion",
+    "Shuffle",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/analytics/055-web-metrics/index.html",
+  "preview": "designs/analytics/055-web-metrics/preview.svg",
+  "passport": "designs/analytics/055-web-metrics/DESIGN.md",
+  "palette": [
+    "#fffaf2",
+    "#181921",
+    "#b62c00"
+  ],
+  "uniqueness": {
+    "composition": "Poster",
+    "typography": "serif font-weight:400",
+    "navigation": "Shuffle",
+    "interaction": "Proportion",
+    "illustration": 4,
+    "components": "42px"
+  }
+}

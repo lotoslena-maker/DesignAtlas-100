@@ -1,0 +1,44 @@
+{
+  "id": "046",
+  "slug": "river-watch",
+  "name": "River Watch",
+  "nameUk": "Річковий огляд",
+  "category": "analytics",
+  "subcategory": "",
+  "country": "International",
+  "style": "Ledger",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Річковий огляд · Глибина / Потік / Чистота",
+    "en": "River Watch · Depth / Flow / Purity"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Proportion",
+    "Extremes",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/analytics/046-river-watch/index.html",
+  "preview": "designs/analytics/046-river-watch/preview.svg",
+  "passport": "designs/analytics/046-river-watch/DESIGN.md",
+  "palette": [
+    "#eef3fe",
+    "#181921",
+    "#004897"
+  ],
+  "uniqueness": {
+    "composition": "Ledger",
+    "typography": "monospace text-transform:uppercase",
+    "navigation": "Extremes",
+    "interaction": "Proportion",
+    "illustration": 3,
+    "components": "0"
+  }
+}

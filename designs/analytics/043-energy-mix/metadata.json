@@ -1,0 +1,44 @@
+{
+  "id": "043",
+  "slug": "energy-mix",
+  "name": "Energy Mix",
+  "nameUk": "Енергобаланс",
+  "category": "analytics",
+  "subcategory": "",
+  "country": "International",
+  "style": "Folio",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Енергобаланс · Вітер / Сонце / Вода",
+    "en": "Energy Mix · Wind / Solar / Hydro"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Breakdown",
+    "Select",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/analytics/043-energy-mix/index.html",
+  "preview": "designs/analytics/043-energy-mix/preview.svg",
+  "passport": "designs/analytics/043-energy-mix/DESIGN.md",
+  "palette": [
+    "#f2edfc",
+    "#181921",
+    "#5f2186"
+  ],
+  "uniqueness": {
+    "composition": "Folio",
+    "typography": "Georgia font-style:italic",
+    "navigation": "Select",
+    "interaction": "Breakdown",
+    "illustration": 8,
+    "components": "42px"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "052",
+  "slug": "waste-audit",
+  "name": "Waste Audit",
+  "nameUk": "Аудит відходів",
+  "category": "analytics",
+  "subcategory": "",
+  "country": "International",
+  "style": "Badge",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Аудит відходів · Скло / Пластик / Метал",
+    "en": "Waste Audit · Glass / Plastic / Metal"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Breakdown",
+    "Stepper",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/analytics/052-waste-audit/index.html",
+  "preview": "designs/analytics/052-waste-audit/preview.svg",
+  "passport": "designs/analytics/052-waste-audit/DESIGN.md",
+  "palette": [
+    "#f7f7f7",
+    "#181921",
+    "#252525"
+  ],
+  "uniqueness": {
+    "composition": "Badge",
+    "typography": "monospace letter-spacing:-.08em",
+    "navigation": "Stepper",
+    "interaction": "Breakdown",
+    "illustration": 9,
+    "components": "3px"
+  }
+}

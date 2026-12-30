@@ -1,0 +1,44 @@
+{
+  "id": "048",
+  "slug": "budget-lens",
+  "name": "Budget Lens",
+  "nameUk": "Огляд бюджету",
+  "category": "analytics",
+  "subcategory": "",
+  "country": "International",
+  "style": "Column",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Огляд бюджету · Освіта / Здоров’я / Дороги",
+    "en": "Budget Lens · Education / Health / Roads"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Share",
+    "Legend",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/analytics/048-budget-lens/index.html",
+  "preview": "designs/analytics/048-budget-lens/preview.svg",
+  "passport": "designs/analytics/048-budget-lens/DESIGN.md",
+  "palette": [
+    "#f2edfc",
+    "#181921",
+    "#5f2186"
+  ],
+  "uniqueness": {
+    "composition": "Column",
+    "typography": "serif font-weight:400",
+    "navigation": "Legend",
+    "interaction": "Share",
+    "illustration": 5,
+    "components": "18px"
+  }
+}

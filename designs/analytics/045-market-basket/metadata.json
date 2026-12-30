@@ -1,0 +1,44 @@
+{
+  "id": "045",
+  "slug": "market-basket",
+  "name": "Market Basket",
+  "nameUk": "Кошик покупця",
+  "category": "analytics",
+  "subcategory": "",
+  "country": "International",
+  "style": "Marquee",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Кошик покупця · Фрукти / Хліб / Молоко",
+    "en": "Market Basket · Fruit / Bread / Dairy"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Notebook",
+    "Shuffle",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/analytics/045-market-basket/index.html",
+  "preview": "designs/analytics/045-market-basket/preview.svg",
+  "passport": "designs/analytics/045-market-basket/DESIGN.md",
+  "palette": [
+    "#ffecec",
+    "#181921",
+    "#941449"
+  ],
+  "uniqueness": {
+    "composition": "Marquee",
+    "typography": "Georgia letter-spacing:.02em",
+    "navigation": "Shuffle",
+    "interaction": "Notebook",
+    "illustration": 2,
+    "components": "12px"
+  }
+}

@@ -1812,5 +1812,621 @@
       "interaction": "Scrub the year to inspect relative changes",
       "responsive": "Annual totals become a stacked ledger below the current value"
     }
+  },
+  {
+    "id": "042",
+    "slug": "city-pulse",
+    "name": "City Pulse",
+    "nameUk": "Пульс міста",
+    "category": "analytics",
+    "subcategory": "",
+    "country": "International",
+    "style": "Console",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Пульс міста · Трамваї / Автобуси / Метро",
+      "en": "City Pulse · Trams / Buses / Metro"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Pairing",
+      "Stepper",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/analytics/042-city-pulse/index.html",
+    "preview": "designs/analytics/042-city-pulse/preview.svg",
+    "passport": "designs/analytics/042-city-pulse/DESIGN.md",
+    "palette": [
+      "#faf4eb",
+      "#181921",
+      "#684221"
+    ],
+    "uniqueness": {
+      "composition": "Console",
+      "typography": "Arial text-transform:uppercase",
+      "navigation": "Stepper",
+      "interaction": "Pairing",
+      "illustration": 7,
+      "components": "18px"
+    }
+  },
+  {
+    "id": "043",
+    "slug": "energy-mix",
+    "name": "Energy Mix",
+    "nameUk": "Енергобаланс",
+    "category": "analytics",
+    "subcategory": "",
+    "country": "International",
+    "style": "Folio",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Енергобаланс · Вітер / Сонце / Вода",
+      "en": "Energy Mix · Wind / Solar / Hydro"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Breakdown",
+      "Select",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/analytics/043-energy-mix/index.html",
+    "preview": "designs/analytics/043-energy-mix/preview.svg",
+    "passport": "designs/analytics/043-energy-mix/DESIGN.md",
+    "palette": [
+      "#f2edfc",
+      "#181921",
+      "#5f2186"
+    ],
+    "uniqueness": {
+      "composition": "Folio",
+      "typography": "Georgia font-style:italic",
+      "navigation": "Select",
+      "interaction": "Breakdown",
+      "illustration": 8,
+      "components": "42px"
+    }
+  },
+  {
+    "id": "044",
+    "slug": "reading-index",
+    "name": "Reading Index",
+    "nameUk": "Індекс читання",
+    "category": "analytics",
+    "subcategory": "",
+    "country": "International",
+    "style": "Poster",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Індекс читання · Проза / Наука / Комікси",
+      "en": "Reading Index · Fiction / Science / Comics"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Progress",
+      "Index",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/analytics/044-reading-index/index.html",
+    "preview": "designs/analytics/044-reading-index/preview.svg",
+    "passport": "designs/analytics/044-reading-index/DESIGN.md",
+    "palette": [
+      "#e7f6ef",
+      "#181921",
+      "#065744"
+    ],
+    "uniqueness": {
+      "composition": "Poster",
+      "typography": "Arial font-weight:400",
+      "navigation": "Index",
+      "interaction": "Progress",
+      "illustration": 1,
+      "components": "15%"
+    }
+  },
+  {
+    "id": "045",
+    "slug": "market-basket",
+    "name": "Market Basket",
+    "nameUk": "Кошик покупця",
+    "category": "analytics",
+    "subcategory": "",
+    "country": "International",
+    "style": "Marquee",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Кошик покупця · Фрукти / Хліб / Молоко",
+      "en": "Market Basket · Fruit / Bread / Dairy"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Notebook",
+      "Shuffle",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/analytics/045-market-basket/index.html",
+    "preview": "designs/analytics/045-market-basket/preview.svg",
+    "passport": "designs/analytics/045-market-basket/DESIGN.md",
+    "palette": [
+      "#ffecec",
+      "#181921",
+      "#941449"
+    ],
+    "uniqueness": {
+      "composition": "Marquee",
+      "typography": "Georgia letter-spacing:.02em",
+      "navigation": "Shuffle",
+      "interaction": "Notebook",
+      "illustration": 2,
+      "components": "12px"
+    }
+  },
+  {
+    "id": "046",
+    "slug": "river-watch",
+    "name": "River Watch",
+    "nameUk": "Річковий огляд",
+    "category": "analytics",
+    "subcategory": "",
+    "country": "International",
+    "style": "Ledger",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Річковий огляд · Глибина / Потік / Чистота",
+      "en": "River Watch · Depth / Flow / Purity"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Proportion",
+      "Extremes",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/analytics/046-river-watch/index.html",
+    "preview": "designs/analytics/046-river-watch/preview.svg",
+    "passport": "designs/analytics/046-river-watch/DESIGN.md",
+    "palette": [
+      "#eef3fe",
+      "#181921",
+      "#004897"
+    ],
+    "uniqueness": {
+      "composition": "Ledger",
+      "typography": "monospace text-transform:uppercase",
+      "navigation": "Extremes",
+      "interaction": "Proportion",
+      "illustration": 3,
+      "components": "0"
+    }
+  },
+  {
+    "id": "047",
+    "slug": "audience-lab",
+    "name": "Audience Lab",
+    "nameUk": "Аналіз аудиторії",
+    "category": "analytics",
+    "subcategory": "",
+    "country": "International",
+    "style": "Panorama",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Аналіз аудиторії · Гості / Учасники / Автори",
+      "en": "Audience Lab · Visitors / Members / Authors"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Shortlist",
+      "Cycle",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/analytics/047-audience-lab/index.html",
+    "preview": "designs/analytics/047-audience-lab/preview.svg",
+    "passport": "designs/analytics/047-audience-lab/DESIGN.md",
+    "palette": [
+      "#faf4eb",
+      "#181921",
+      "#684221"
+    ],
+    "uniqueness": {
+      "composition": "Panorama",
+      "typography": "system-ui font-style:italic",
+      "navigation": "Cycle",
+      "interaction": "Shortlist",
+      "illustration": 4,
+      "components": "6px"
+    }
+  },
+  {
+    "id": "048",
+    "slug": "budget-lens",
+    "name": "Budget Lens",
+    "nameUk": "Огляд бюджету",
+    "category": "analytics",
+    "subcategory": "",
+    "country": "International",
+    "style": "Column",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Огляд бюджету · Освіта / Здоров’я / Дороги",
+      "en": "Budget Lens · Education / Health / Roads"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Share",
+      "Legend",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/analytics/048-budget-lens/index.html",
+    "preview": "designs/analytics/048-budget-lens/preview.svg",
+    "passport": "designs/analytics/048-budget-lens/DESIGN.md",
+    "palette": [
+      "#f2edfc",
+      "#181921",
+      "#5f2186"
+    ],
+    "uniqueness": {
+      "composition": "Column",
+      "typography": "serif font-weight:400",
+      "navigation": "Legend",
+      "interaction": "Share",
+      "illustration": 5,
+      "components": "18px"
+    }
+  },
+  {
+    "id": "049",
+    "slug": "climate-ledger",
+    "name": "Climate Ledger",
+    "nameUk": "Кліматичний журнал",
+    "category": "analytics",
+    "subcategory": "",
+    "country": "International",
+    "style": "Rail",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Кліматичний журнал · Дощ / Сніг / Туман",
+      "en": "Climate Ledger · Rain / Snow / Fog"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Ranking",
+      "Scale",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/analytics/049-climate-ledger/index.html",
+    "preview": "designs/analytics/049-climate-ledger/preview.svg",
+    "passport": "designs/analytics/049-climate-ledger/DESIGN.md",
+    "palette": [
+      "#f6ffcd",
+      "#181921",
+      "#364908"
+    ],
+    "uniqueness": {
+      "composition": "Rail",
+      "typography": "Arial text-transform:uppercase",
+      "navigation": "Scale",
+      "interaction": "Ranking",
+      "illustration": 6,
+      "components": "42px"
+    }
+  },
+  {
+    "id": "050",
+    "slug": "orchard-yield",
+    "name": "Orchard Yield",
+    "nameUk": "Врожай саду",
+    "category": "analytics",
+    "subcategory": "",
+    "country": "International",
+    "style": "Billboard",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Врожай саду · Яблука / Груші / Сливи",
+      "en": "Orchard Yield · Apples / Pears / Plums"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Threshold",
+      "Alphabet",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/analytics/050-orchard-yield/index.html",
+    "preview": "designs/analytics/050-orchard-yield/preview.svg",
+    "passport": "designs/analytics/050-orchard-yield/DESIGN.md",
+    "palette": [
+      "#fffaf2",
+      "#181921",
+      "#b62c00"
+    ],
+    "uniqueness": {
+      "composition": "Billboard",
+      "typography": "Georgia font-style:italic",
+      "navigation": "Alphabet",
+      "interaction": "Threshold",
+      "illustration": 7,
+      "components": "0 32px"
+    }
+  },
+  {
+    "id": "051",
+    "slug": "travel-monitor",
+    "name": "Travel Monitor",
+    "nameUk": "Огляд подорожей",
+    "category": "analytics",
+    "subcategory": "",
+    "country": "International",
+    "style": "Dossier",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Огляд подорожей · Залізниця / Авіація / Море",
+      "en": "Travel Monitor · Rail / Air / Sea"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Pairing",
+      "Tabs",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/analytics/051-travel-monitor/index.html",
+    "preview": "designs/analytics/051-travel-monitor/preview.svg",
+    "passport": "designs/analytics/051-travel-monitor/DESIGN.md",
+    "palette": [
+      "#def9fa",
+      "#181921",
+      "#035464"
+    ],
+    "uniqueness": {
+      "composition": "Dossier",
+      "typography": "Arial font-weight:900",
+      "navigation": "Tabs",
+      "interaction": "Pairing",
+      "illustration": 8,
+      "components": "20px 0"
+    }
+  },
+  {
+    "id": "052",
+    "slug": "waste-audit",
+    "name": "Waste Audit",
+    "nameUk": "Аудит відходів",
+    "category": "analytics",
+    "subcategory": "",
+    "country": "International",
+    "style": "Badge",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Аудит відходів · Скло / Пластик / Метал",
+      "en": "Waste Audit · Glass / Plastic / Metal"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Breakdown",
+      "Stepper",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/analytics/052-waste-audit/index.html",
+    "preview": "designs/analytics/052-waste-audit/preview.svg",
+    "passport": "designs/analytics/052-waste-audit/DESIGN.md",
+    "palette": [
+      "#f7f7f7",
+      "#181921",
+      "#252525"
+    ],
+    "uniqueness": {
+      "composition": "Badge",
+      "typography": "monospace letter-spacing:-.08em",
+      "navigation": "Stepper",
+      "interaction": "Breakdown",
+      "illustration": 9,
+      "components": "3px"
+    }
+  },
+  {
+    "id": "053",
+    "slug": "rental-board",
+    "name": "Rental Board",
+    "nameUk": "Оренда житла",
+    "category": "analytics",
+    "subcategory": "",
+    "country": "International",
+    "style": "Console",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Оренда житла · Студії / Квартири / Будинки",
+      "en": "Rental Board · Studios / Flats / Houses"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Quiz",
+      "Select",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/analytics/053-rental-board/index.html",
+    "preview": "designs/analytics/053-rental-board/preview.svg",
+    "passport": "designs/analytics/053-rental-board/DESIGN.md",
+    "palette": [
+      "#fff4da",
+      "#181921",
+      "#953421"
+    ],
+    "uniqueness": {
+      "composition": "Console",
+      "typography": "system-ui font-weight:300",
+      "navigation": "Select",
+      "interaction": "Quiz",
+      "illustration": 10,
+      "components": "10px 30px"
+    }
+  },
+  {
+    "id": "054",
+    "slug": "skills-survey",
+    "name": "Skills Survey",
+    "nameUk": "Опитування навичок",
+    "category": "analytics",
+    "subcategory": "",
+    "country": "International",
+    "style": "Folio",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Опитування навичок · Письмо / Програмування / Дизайн",
+      "en": "Skills Survey · Writing / Coding / Design"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Allocation",
+      "Scrubber",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/analytics/054-skills-survey/index.html",
+    "preview": "designs/analytics/054-skills-survey/preview.svg",
+    "passport": "designs/analytics/054-skills-survey/DESIGN.md",
+    "palette": [
+      "#f4f4ff",
+      "#181921",
+      "#3838ab"
+    ],
+    "uniqueness": {
+      "composition": "Folio",
+      "typography": "serif text-transform:uppercase",
+      "navigation": "Scrubber",
+      "interaction": "Allocation",
+      "illustration": 0,
+      "components": "40px 5px"
+    }
+  },
+  {
+    "id": "055",
+    "slug": "web-metrics",
+    "name": "Web Metrics",
+    "nameUk": "Вебметрики",
+    "category": "analytics",
+    "subcategory": "",
+    "country": "International",
+    "style": "Poster",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Вебметрики · Кліки / Перегляди / Збереження",
+      "en": "Web Metrics · Clicks / Views / Saves"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Proportion",
+      "Shuffle",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/analytics/055-web-metrics/index.html",
+    "preview": "designs/analytics/055-web-metrics/preview.svg",
+    "passport": "designs/analytics/055-web-metrics/DESIGN.md",
+    "palette": [
+      "#fffaf2",
+      "#181921",
+      "#b62c00"
+    ],
+    "uniqueness": {
+      "composition": "Poster",
+      "typography": "serif font-weight:400",
+      "navigation": "Shuffle",
+      "interaction": "Proportion",
+      "illustration": 4,
+      "components": "42px"
+    }
   }
 ]

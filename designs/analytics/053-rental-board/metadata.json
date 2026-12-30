@@ -1,0 +1,44 @@
+{
+  "id": "053",
+  "slug": "rental-board",
+  "name": "Rental Board",
+  "nameUk": "Оренда житла",
+  "category": "analytics",
+  "subcategory": "",
+  "country": "International",
+  "style": "Console",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Оренда житла · Студії / Квартири / Будинки",
+    "en": "Rental Board · Studios / Flats / Houses"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Quiz",
+    "Select",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/analytics/053-rental-board/index.html",
+  "preview": "designs/analytics/053-rental-board/preview.svg",
+  "passport": "designs/analytics/053-rental-board/DESIGN.md",
+  "palette": [
+    "#fff4da",
+    "#181921",
+    "#953421"
+  ],
+  "uniqueness": {
+    "composition": "Console",
+    "typography": "system-ui font-weight:300",
+    "navigation": "Select",
+    "interaction": "Quiz",
+    "illustration": 10,
+    "components": "10px 30px"
+  }
+}

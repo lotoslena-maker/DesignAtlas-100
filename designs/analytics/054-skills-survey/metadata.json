@@ -1,0 +1,44 @@
+{
+  "id": "054",
+  "slug": "skills-survey",
+  "name": "Skills Survey",
+  "nameUk": "Опитування навичок",
+  "category": "analytics",
+  "subcategory": "",
+  "country": "International",
+  "style": "Folio",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Опитування навичок · Письмо / Програмування / Дизайн",
+    "en": "Skills Survey · Writing / Coding / Design"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Allocation",
+    "Scrubber",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/analytics/054-skills-survey/index.html",
+  "preview": "designs/analytics/054-skills-survey/preview.svg",
+  "passport": "designs/analytics/054-skills-survey/DESIGN.md",
+  "palette": [
+    "#f4f4ff",
+    "#181921",
+    "#3838ab"
+  ],
+  "uniqueness": {
+    "composition": "Folio",
+    "typography": "serif text-transform:uppercase",
+    "navigation": "Scrubber",
+    "interaction": "Allocation",
+    "illustration": 0,
+    "components": "40px 5px"
+  }
+}
