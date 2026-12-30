@@ -1,0 +1,87 @@
+"""Run from repository root. Optional numeric IDs select a subset of the registry."""
+import asyncio
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+import json
+from pathlib import Path
+import sys
+from threading import Thread
+
+from playwright.async_api import async_playwright, expect
+
+
+class Handler(SimpleHTTPRequestHandler):
+    def log_message(self, *args):
+        pass
+
+
+async def inspect(page, url, design):
+    errors = []
+    page.on("pageerror", lambda err: errors.append(str(err)))
+    page.on("console", lambda msg: errors.append(msg.text) if msg.type == "error" else None)
+    page.set_default_timeout(8000)
+    partner = "001" if design == "041" else "041"
+    await page.goto(f"{url}/demo.html?id={design}&compare={partner}")
+    await expect(page.locator("#second")).to_contain_text(partner)
+    await expect(page.frame_locator("#other").locator("h1").first).to_be_visible()
+    await page.click("summary")
+    await page.select_option("#font", "monospace")
+    await page.select_option("#size", "110%")
+    await page.check("#custom")
+    await page.click("#editor .primary")
+    demo = page.frame_locator("#frame")
+    await expect(demo.locator("h1").first).to_have_css("color", "rgb(68, 136, 204)")
+    await expect(demo.locator("html")).to_have_css("font-size", "17.6px")
+    old_theme = await demo.locator("html").get_attribute("data-theme")
+    await page.click("#design-theme")
+    await expect(demo.locator("html")).not_to_have_attribute("data-theme", old_theme)
+    async with page.expect_download() as transfer:
+        await page.click("#export")
+    download = await transfer.value
+    assert download.suggested_filename == f"DesignAtlas-{design}.html"
+    source = (await download.path()).read_text(encoding="utf-8")
+    assert "Content-Security-Policy" in source
+    await page.context.set_offline(True)
+    await page.set_content(source)
+    await expect(page.locator("h1").first).to_have_css("font-family", "monospace, sans-serif")
+    await page.click("#language, #lang")
+    await expect(page.locator("html")).to_have_attribute("lang", "en")
+    if design == "041":
+        await page.locator("#metrics button").nth(1).click()
+        await page.locator("#month").press("Home")
+        await expect(page.locator("#total")).to_have_text("475")
+        await expect(page.locator("#period")).to_have_text("Loans / January")
+    elif design not in ("001", "011"):
+        await expect(page.locator("#subject")).not_to_be_empty()
+        await expect(page.locator("#task")).not_to_be_empty()
+    assert not errors, errors
+
+
+async def main(server, ids):
+    limit = asyncio.Semaphore(3)
+    async with async_playwright() as pw:
+        browser = await pw.chromium.launch(executable_path="/usr/bin/chromium")
+        async def check(design):
+            async with limit:
+                page = await browser.new_page(reduced_motion="reduce")
+                try:
+                    await inspect(page, f"http://127.0.0.1:{server.server_port}", design)
+                    print("PASS", design, flush=True)
+                except Exception as err:
+                    print("FAIL", design, str(err)[:500], flush=True)
+                    return design
+                finally:
+                    await page.context.close()
+        failed = list(filter(None, await asyncio.gather(*(check(d) for d in ids))))
+        await browser.close()
+        assert not failed, failed
+
+
+if __name__ == "__main__":
+    registry = json.loads(Path("catalog/designs.json").read_text(encoding="utf-8"))
+    selected = sys.argv[1:] or [d["id"] for d in registry]
+    with ThreadingHTTPServer(("127.0.0.1", 0), Handler) as server:
+        Thread(target=server.serve_forever, daemon=True).start()
+        try:
+            asyncio.run(main(server, selected))
+        finally:
+            server.shutdown()
