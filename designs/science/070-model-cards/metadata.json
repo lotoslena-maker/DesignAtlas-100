@@ -1,0 +1,44 @@
+{
+  "id": "070",
+  "slug": "model-cards",
+  "name": "Model Cards",
+  "nameUk": "Картки моделей",
+  "category": "science",
+  "subcategory": "",
+  "country": "International",
+  "style": "Column",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Картки моделей · Текст / Зображення / Аудіо",
+    "en": "Model Cards · Text / Image / Audio"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Breakdown",
+    "Alphabet",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/science/070-model-cards/index.html",
+  "preview": "designs/science/070-model-cards/preview.svg",
+  "passport": "designs/science/070-model-cards/DESIGN.md",
+  "palette": [
+    "#f6ffcd",
+    "#181921",
+    "#364908"
+  ],
+  "uniqueness": {
+    "composition": "Column",
+    "typography": "Georgia letter-spacing:.02em",
+    "navigation": "Alphabet",
+    "interaction": "Breakdown",
+    "illustration": 0,
+    "components": "6px"
+  }
+}

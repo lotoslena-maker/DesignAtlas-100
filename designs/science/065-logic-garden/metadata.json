@@ -1,0 +1,44 @@
+{
+  "id": "065",
+  "slug": "logic-garden",
+  "name": "Logic Garden",
+  "nameUk": "Сад логіки",
+  "category": "science",
+  "subcategory": "",
+  "country": "International",
+  "style": "Folio",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Сад логіки · Множини / Графи / Дерева",
+    "en": "Logic Garden · Sets / Graphs / Trees"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Notebook",
+    "Index",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/science/065-logic-garden/index.html",
+  "preview": "designs/science/065-logic-garden/preview.svg",
+  "passport": "designs/science/065-logic-garden/DESIGN.md",
+  "palette": [
+    "#f6ffcd",
+    "#181921",
+    "#364908"
+  ],
+  "uniqueness": {
+    "composition": "Folio",
+    "typography": "system-ui font-style:italic",
+    "navigation": "Index",
+    "interaction": "Notebook",
+    "illustration": 3,
+    "components": "18px"
+  }
+}

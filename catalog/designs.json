@@ -2428,5 +2428,665 @@
       "illustration": 4,
       "components": "42px"
     }
+  },
+  {
+    "id": "056",
+    "slug": "orbit-lab",
+    "name": "Orbit Lab",
+    "nameUk": "Лабораторія орбіт",
+    "category": "science",
+    "subcategory": "",
+    "country": "International",
+    "style": "Marquee",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Лабораторія орбіт · Марс / Земля / Венера",
+      "en": "Orbit Lab · Mars / Earth / Venus"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Shortlist",
+      "Extremes",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/science/056-orbit-lab/index.html",
+    "preview": "designs/science/056-orbit-lab/preview.svg",
+    "passport": "designs/science/056-orbit-lab/DESIGN.md",
+    "palette": [
+      "#def9fa",
+      "#181921",
+      "#035464"
+    ],
+    "uniqueness": {
+      "composition": "Marquee",
+      "typography": "Arial text-transform:uppercase",
+      "navigation": "Extremes",
+      "interaction": "Shortlist",
+      "illustration": 5,
+      "components": "0 32px"
+    }
+  },
+  {
+    "id": "057",
+    "slug": "neural-atlas",
+    "name": "Neural Atlas",
+    "nameUk": "Нейроатлас",
+    "category": "science",
+    "subcategory": "",
+    "country": "International",
+    "style": "Ledger",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Нейроатлас · Зір / Мова / Пам’ять",
+      "en": "Neural Atlas · Vision / Speech / Memory"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Share",
+      "Cycle",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/science/057-neural-atlas/index.html",
+    "preview": "designs/science/057-neural-atlas/preview.svg",
+    "passport": "designs/science/057-neural-atlas/DESIGN.md",
+    "palette": [
+      "#f7f7f7",
+      "#181921",
+      "#252525"
+    ],
+    "uniqueness": {
+      "composition": "Ledger",
+      "typography": "Georgia font-style:italic",
+      "navigation": "Cycle",
+      "interaction": "Share",
+      "illustration": 6,
+      "components": "20px 0"
+    }
+  },
+  {
+    "id": "058",
+    "slug": "mineral-desk",
+    "name": "Mineral Desk",
+    "nameUk": "Колекція мінералів",
+    "category": "science",
+    "subcategory": "",
+    "country": "International",
+    "style": "Panorama",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Колекція мінералів · Кварц / Топаз / Опал",
+      "en": "Mineral Desk · Quartz / Topaz / Opal"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Ranking",
+      "Legend",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/science/058-mineral-desk/index.html",
+    "preview": "designs/science/058-mineral-desk/preview.svg",
+    "passport": "designs/science/058-mineral-desk/DESIGN.md",
+    "palette": [
+      "#fff4da",
+      "#181921",
+      "#953421"
+    ],
+    "uniqueness": {
+      "composition": "Panorama",
+      "typography": "Arial font-weight:900",
+      "navigation": "Legend",
+      "interaction": "Ranking",
+      "illustration": 7,
+      "components": "3px"
+    }
+  },
+  {
+    "id": "059",
+    "slug": "deep-ocean",
+    "name": "Deep Ocean",
+    "nameUk": "Глибини океану",
+    "category": "science",
+    "subcategory": "",
+    "country": "International",
+    "style": "Column",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Глибини океану · Рифи / Западини / Острови",
+      "en": "Deep Ocean · Reefs / Trenches / Islands"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Threshold",
+      "Scale",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/science/059-deep-ocean/index.html",
+    "preview": "designs/science/059-deep-ocean/preview.svg",
+    "passport": "designs/science/059-deep-ocean/DESIGN.md",
+    "palette": [
+      "#f4f4ff",
+      "#181921",
+      "#3838ab"
+    ],
+    "uniqueness": {
+      "composition": "Column",
+      "typography": "monospace letter-spacing:-.08em",
+      "navigation": "Scale",
+      "interaction": "Threshold",
+      "illustration": 8,
+      "components": "10px 30px"
+    }
+  },
+  {
+    "id": "060",
+    "slug": "stellar-survey",
+    "name": "Stellar Survey",
+    "nameUk": "Огляд зір",
+    "category": "science",
+    "subcategory": "",
+    "country": "International",
+    "style": "Rail",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Огляд зір · Гіганти / Карлики / Пульсари",
+      "en": "Stellar Survey · Giants / Dwarfs / Pulsars"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Pairing",
+      "Alphabet",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/science/060-stellar-survey/index.html",
+    "preview": "designs/science/060-stellar-survey/preview.svg",
+    "passport": "designs/science/060-stellar-survey/DESIGN.md",
+    "palette": [
+      "#e7f6ef",
+      "#181921",
+      "#065744"
+    ],
+    "uniqueness": {
+      "composition": "Rail",
+      "typography": "system-ui font-weight:300",
+      "navigation": "Alphabet",
+      "interaction": "Pairing",
+      "illustration": 9,
+      "components": "40px 5px"
+    }
+  },
+  {
+    "id": "061",
+    "slug": "light-spectrum",
+    "name": "Light Spectrum",
+    "nameUk": "Спектр світла",
+    "category": "science",
+    "subcategory": "",
+    "country": "International",
+    "style": "Billboard",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Спектр світла · Червоний / Зелений / Синій",
+      "en": "Light Spectrum · Red / Green / Blue"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Breakdown",
+      "Tabs",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/science/061-light-spectrum/index.html",
+    "preview": "designs/science/061-light-spectrum/preview.svg",
+    "passport": "designs/science/061-light-spectrum/DESIGN.md",
+    "palette": [
+      "#ffecec",
+      "#181921",
+      "#941449"
+    ],
+    "uniqueness": {
+      "composition": "Billboard",
+      "typography": "serif text-transform:uppercase",
+      "navigation": "Tabs",
+      "interaction": "Breakdown",
+      "illustration": 10,
+      "components": "15%"
+    }
+  },
+  {
+    "id": "062",
+    "slug": "ai-bench",
+    "name": "AI Bench",
+    "nameUk": "Тести ШІ",
+    "category": "science",
+    "subcategory": "",
+    "country": "International",
+    "style": "Dossier",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Тести ШІ · Точність / Швидкість / Вартість",
+      "en": "AI Bench · Accuracy / Speed / Cost"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Quiz",
+      "Stepper",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/science/062-ai-bench/index.html",
+    "preview": "designs/science/062-ai-bench/preview.svg",
+    "passport": "designs/science/062-ai-bench/DESIGN.md",
+    "palette": [
+      "#eef3fe",
+      "#181921",
+      "#004897"
+    ],
+    "uniqueness": {
+      "composition": "Dossier",
+      "typography": "Arial font-weight:400",
+      "navigation": "Stepper",
+      "interaction": "Quiz",
+      "illustration": 0,
+      "components": "12px"
+    }
+  },
+  {
+    "id": "063",
+    "slug": "cloud-types",
+    "name": "Cloud Types",
+    "nameUk": "Типи хмар",
+    "category": "science",
+    "subcategory": "",
+    "country": "International",
+    "style": "Badge",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Типи хмар · Перисті / Купчасті / Шаруваті",
+      "en": "Cloud Types · Cirrus / Cumulus / Stratus"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Allocation",
+      "Select",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/science/063-cloud-types/index.html",
+    "preview": "designs/science/063-cloud-types/preview.svg",
+    "passport": "designs/science/063-cloud-types/DESIGN.md",
+    "palette": [
+      "#faf4eb",
+      "#181921",
+      "#684221"
+    ],
+    "uniqueness": {
+      "composition": "Badge",
+      "typography": "Georgia letter-spacing:.02em",
+      "navigation": "Select",
+      "interaction": "Allocation",
+      "illustration": 1,
+      "components": "0"
+    }
+  },
+  {
+    "id": "064",
+    "slug": "sound-lab",
+    "name": "Sound Lab",
+    "nameUk": "Лабораторія звуку",
+    "category": "science",
+    "subcategory": "",
+    "country": "International",
+    "style": "Console",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Лабораторія звуку · Висота / Ритм / Тембр",
+      "en": "Sound Lab · Pitch / Rhythm / Timbre"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Progress",
+      "Scrubber",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/science/064-sound-lab/index.html",
+    "preview": "designs/science/064-sound-lab/preview.svg",
+    "passport": "designs/science/064-sound-lab/DESIGN.md",
+    "palette": [
+      "#f2edfc",
+      "#181921",
+      "#5f2186"
+    ],
+    "uniqueness": {
+      "composition": "Console",
+      "typography": "monospace text-transform:uppercase",
+      "navigation": "Scrubber",
+      "interaction": "Progress",
+      "illustration": 2,
+      "components": "6px"
+    }
+  },
+  {
+    "id": "065",
+    "slug": "logic-garden",
+    "name": "Logic Garden",
+    "nameUk": "Сад логіки",
+    "category": "science",
+    "subcategory": "",
+    "country": "International",
+    "style": "Folio",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Сад логіки · Множини / Графи / Дерева",
+      "en": "Logic Garden · Sets / Graphs / Trees"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Notebook",
+      "Index",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/science/065-logic-garden/index.html",
+    "preview": "designs/science/065-logic-garden/preview.svg",
+    "passport": "designs/science/065-logic-garden/DESIGN.md",
+    "palette": [
+      "#f6ffcd",
+      "#181921",
+      "#364908"
+    ],
+    "uniqueness": {
+      "composition": "Folio",
+      "typography": "system-ui font-style:italic",
+      "navigation": "Index",
+      "interaction": "Notebook",
+      "illustration": 3,
+      "components": "18px"
+    }
+  },
+  {
+    "id": "066",
+    "slug": "glacier-log",
+    "name": "Glacier Log",
+    "nameUk": "Журнал льодовиків",
+    "category": "science",
+    "subcategory": "",
+    "country": "International",
+    "style": "Poster",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Журнал льодовиків · Лід / Вода / Скелі",
+      "en": "Glacier Log · Ice / Water / Rock"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Share",
+      "Extremes",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/science/066-glacier-log/index.html",
+    "preview": "designs/science/066-glacier-log/preview.svg",
+    "passport": "designs/science/066-glacier-log/DESIGN.md",
+    "palette": [
+      "#ffecec",
+      "#181921",
+      "#941449"
+    ],
+    "uniqueness": {
+      "composition": "Poster",
+      "typography": "monospace letter-spacing:-.08em",
+      "navigation": "Extremes",
+      "interaction": "Share",
+      "illustration": 7,
+      "components": "40px 5px"
+    }
+  },
+  {
+    "id": "067",
+    "slug": "robot-studio",
+    "name": "Robot Studio",
+    "nameUk": "Студія роботів",
+    "category": "science",
+    "subcategory": "",
+    "country": "International",
+    "style": "Marquee",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Студія роботів · Сенсори / Двигуни / Каркаси",
+      "en": "Robot Studio · Sensors / Motors / Frames"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Ranking",
+      "Cycle",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/science/067-robot-studio/index.html",
+    "preview": "designs/science/067-robot-studio/preview.svg",
+    "passport": "designs/science/067-robot-studio/DESIGN.md",
+    "palette": [
+      "#eef3fe",
+      "#181921",
+      "#004897"
+    ],
+    "uniqueness": {
+      "composition": "Marquee",
+      "typography": "system-ui font-weight:300",
+      "navigation": "Cycle",
+      "interaction": "Ranking",
+      "illustration": 8,
+      "components": "15%"
+    }
+  },
+  {
+    "id": "068",
+    "slug": "lunar-notes",
+    "name": "Lunar Notes",
+    "nameUk": "Місячні нотатки",
+    "category": "science",
+    "subcategory": "",
+    "country": "International",
+    "style": "Ledger",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Місячні нотатки · Кратери / Рівнини / Вершини",
+      "en": "Lunar Notes · Craters / Plains / Peaks"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Threshold",
+      "Legend",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/science/068-lunar-notes/index.html",
+    "preview": "designs/science/068-lunar-notes/preview.svg",
+    "passport": "designs/science/068-lunar-notes/DESIGN.md",
+    "palette": [
+      "#faf4eb",
+      "#181921",
+      "#684221"
+    ],
+    "uniqueness": {
+      "composition": "Ledger",
+      "typography": "serif text-transform:uppercase",
+      "navigation": "Legend",
+      "interaction": "Threshold",
+      "illustration": 9,
+      "components": "12px"
+    }
+  },
+  {
+    "id": "069",
+    "slug": "fossil-cabinet",
+    "name": "Fossil Cabinet",
+    "nameUk": "Збірка скам’янілостей",
+    "category": "science",
+    "subcategory": "",
+    "country": "International",
+    "style": "Panorama",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Збірка скам’янілостей · Мушлі / Кістки / Листя",
+      "en": "Fossil Cabinet · Shells / Bones / Leaves"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Pairing",
+      "Scale",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/science/069-fossil-cabinet/index.html",
+    "preview": "designs/science/069-fossil-cabinet/preview.svg",
+    "passport": "designs/science/069-fossil-cabinet/DESIGN.md",
+    "palette": [
+      "#f2edfc",
+      "#181921",
+      "#5f2186"
+    ],
+    "uniqueness": {
+      "composition": "Panorama",
+      "typography": "Arial font-weight:400",
+      "navigation": "Scale",
+      "interaction": "Pairing",
+      "illustration": 10,
+      "components": "0"
+    }
+  },
+  {
+    "id": "070",
+    "slug": "model-cards",
+    "name": "Model Cards",
+    "nameUk": "Картки моделей",
+    "category": "science",
+    "subcategory": "",
+    "country": "International",
+    "style": "Column",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Картки моделей · Текст / Зображення / Аудіо",
+      "en": "Model Cards · Text / Image / Audio"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Breakdown",
+      "Alphabet",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/science/070-model-cards/index.html",
+    "preview": "designs/science/070-model-cards/preview.svg",
+    "passport": "designs/science/070-model-cards/DESIGN.md",
+    "palette": [
+      "#f6ffcd",
+      "#181921",
+      "#364908"
+    ],
+    "uniqueness": {
+      "composition": "Column",
+      "typography": "Georgia letter-spacing:.02em",
+      "navigation": "Alphabet",
+      "interaction": "Breakdown",
+      "illustration": 0,
+      "components": "6px"
+    }
   }
 ]

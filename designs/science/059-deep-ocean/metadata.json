@@ -1,0 +1,44 @@
+{
+  "id": "059",
+  "slug": "deep-ocean",
+  "name": "Deep Ocean",
+  "nameUk": "Глибини океану",
+  "category": "science",
+  "subcategory": "",
+  "country": "International",
+  "style": "Column",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Глибини океану · Рифи / Западини / Острови",
+    "en": "Deep Ocean · Reefs / Trenches / Islands"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Threshold",
+    "Scale",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/science/059-deep-ocean/index.html",
+  "preview": "designs/science/059-deep-ocean/preview.svg",
+  "passport": "designs/science/059-deep-ocean/DESIGN.md",
+  "palette": [
+    "#f4f4ff",
+    "#181921",
+    "#3838ab"
+  ],
+  "uniqueness": {
+    "composition": "Column",
+    "typography": "monospace letter-spacing:-.08em",
+    "navigation": "Scale",
+    "interaction": "Threshold",
+    "illustration": 8,
+    "components": "10px 30px"
+  }
+}

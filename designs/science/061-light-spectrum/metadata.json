@@ -1,0 +1,44 @@
+{
+  "id": "061",
+  "slug": "light-spectrum",
+  "name": "Light Spectrum",
+  "nameUk": "Спектр світла",
+  "category": "science",
+  "subcategory": "",
+  "country": "International",
+  "style": "Billboard",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Спектр світла · Червоний / Зелений / Синій",
+    "en": "Light Spectrum · Red / Green / Blue"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Breakdown",
+    "Tabs",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/science/061-light-spectrum/index.html",
+  "preview": "designs/science/061-light-spectrum/preview.svg",
+  "passport": "designs/science/061-light-spectrum/DESIGN.md",
+  "palette": [
+    "#ffecec",
+    "#181921",
+    "#941449"
+  ],
+  "uniqueness": {
+    "composition": "Billboard",
+    "typography": "serif text-transform:uppercase",
+    "navigation": "Tabs",
+    "interaction": "Breakdown",
+    "illustration": 10,
+    "components": "15%"
+  }
+}

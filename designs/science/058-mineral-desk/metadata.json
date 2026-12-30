@@ -1,0 +1,44 @@
+{
+  "id": "058",
+  "slug": "mineral-desk",
+  "name": "Mineral Desk",
+  "nameUk": "Колекція мінералів",
+  "category": "science",
+  "subcategory": "",
+  "country": "International",
+  "style": "Panorama",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Колекція мінералів · Кварц / Топаз / Опал",
+    "en": "Mineral Desk · Quartz / Topaz / Opal"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Ranking",
+    "Legend",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/science/058-mineral-desk/index.html",
+  "preview": "designs/science/058-mineral-desk/preview.svg",
+  "passport": "designs/science/058-mineral-desk/DESIGN.md",
+  "palette": [
+    "#fff4da",
+    "#181921",
+    "#953421"
+  ],
+  "uniqueness": {
+    "composition": "Panorama",
+    "typography": "Arial font-weight:900",
+    "navigation": "Legend",
+    "interaction": "Ranking",
+    "illustration": 7,
+    "components": "3px"
+  }
+}

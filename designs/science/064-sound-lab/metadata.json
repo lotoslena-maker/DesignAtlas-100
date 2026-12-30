@@ -1,0 +1,44 @@
+{
+  "id": "064",
+  "slug": "sound-lab",
+  "name": "Sound Lab",
+  "nameUk": "Лабораторія звуку",
+  "category": "science",
+  "subcategory": "",
+  "country": "International",
+  "style": "Console",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Лабораторія звуку · Висота / Ритм / Тембр",
+    "en": "Sound Lab · Pitch / Rhythm / Timbre"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Progress",
+    "Scrubber",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/science/064-sound-lab/index.html",
+  "preview": "designs/science/064-sound-lab/preview.svg",
+  "passport": "designs/science/064-sound-lab/DESIGN.md",
+  "palette": [
+    "#f2edfc",
+    "#181921",
+    "#5f2186"
+  ],
+  "uniqueness": {
+    "composition": "Console",
+    "typography": "monospace text-transform:uppercase",
+    "navigation": "Scrubber",
+    "interaction": "Progress",
+    "illustration": 2,
+    "components": "6px"
+  }
+}

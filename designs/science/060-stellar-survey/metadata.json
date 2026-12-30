@@ -1,0 +1,44 @@
+{
+  "id": "060",
+  "slug": "stellar-survey",
+  "name": "Stellar Survey",
+  "nameUk": "Огляд зір",
+  "category": "science",
+  "subcategory": "",
+  "country": "International",
+  "style": "Rail",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Огляд зір · Гіганти / Карлики / Пульсари",
+    "en": "Stellar Survey · Giants / Dwarfs / Pulsars"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Pairing",
+    "Alphabet",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/science/060-stellar-survey/index.html",
+  "preview": "designs/science/060-stellar-survey/preview.svg",
+  "passport": "designs/science/060-stellar-survey/DESIGN.md",
+  "palette": [
+    "#e7f6ef",
+    "#181921",
+    "#065744"
+  ],
+  "uniqueness": {
+    "composition": "Rail",
+    "typography": "system-ui font-weight:300",
+    "navigation": "Alphabet",
+    "interaction": "Pairing",
+    "illustration": 9,
+    "components": "40px 5px"
+  }
+}

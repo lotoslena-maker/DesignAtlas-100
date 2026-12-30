@@ -1,0 +1,44 @@
+{
+  "id": "062",
+  "slug": "ai-bench",
+  "name": "AI Bench",
+  "nameUk": "Тести ШІ",
+  "category": "science",
+  "subcategory": "",
+  "country": "International",
+  "style": "Dossier",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Тести ШІ · Точність / Швидкість / Вартість",
+    "en": "AI Bench · Accuracy / Speed / Cost"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Quiz",
+    "Stepper",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/science/062-ai-bench/index.html",
+  "preview": "designs/science/062-ai-bench/preview.svg",
+  "passport": "designs/science/062-ai-bench/DESIGN.md",
+  "palette": [
+    "#eef3fe",
+    "#181921",
+    "#004897"
+  ],
+  "uniqueness": {
+    "composition": "Dossier",
+    "typography": "Arial font-weight:400",
+    "navigation": "Stepper",
+    "interaction": "Quiz",
+    "illustration": 0,
+    "components": "12px"
+  }
+}

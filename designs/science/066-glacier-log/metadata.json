@@ -1,0 +1,44 @@
+{
+  "id": "066",
+  "slug": "glacier-log",
+  "name": "Glacier Log",
+  "nameUk": "Журнал льодовиків",
+  "category": "science",
+  "subcategory": "",
+  "country": "International",
+  "style": "Poster",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Журнал льодовиків · Лід / Вода / Скелі",
+    "en": "Glacier Log · Ice / Water / Rock"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Share",
+    "Extremes",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/science/066-glacier-log/index.html",
+  "preview": "designs/science/066-glacier-log/preview.svg",
+  "passport": "designs/science/066-glacier-log/DESIGN.md",
+  "palette": [
+    "#ffecec",
+    "#181921",
+    "#941449"
+  ],
+  "uniqueness": {
+    "composition": "Poster",
+    "typography": "monospace letter-spacing:-.08em",
+    "navigation": "Extremes",
+    "interaction": "Share",
+    "illustration": 7,
+    "components": "40px 5px"
+  }
+}

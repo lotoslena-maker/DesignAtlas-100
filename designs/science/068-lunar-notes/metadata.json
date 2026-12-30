@@ -1,0 +1,44 @@
+{
+  "id": "068",
+  "slug": "lunar-notes",
+  "name": "Lunar Notes",
+  "nameUk": "Місячні нотатки",
+  "category": "science",
+  "subcategory": "",
+  "country": "International",
+  "style": "Ledger",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Місячні нотатки · Кратери / Рівнини / Вершини",
+    "en": "Lunar Notes · Craters / Plains / Peaks"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Threshold",
+    "Legend",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/science/068-lunar-notes/index.html",
+  "preview": "designs/science/068-lunar-notes/preview.svg",
+  "passport": "designs/science/068-lunar-notes/DESIGN.md",
+  "palette": [
+    "#faf4eb",
+    "#181921",
+    "#684221"
+  ],
+  "uniqueness": {
+    "composition": "Ledger",
+    "typography": "serif text-transform:uppercase",
+    "navigation": "Legend",
+    "interaction": "Threshold",
+    "illustration": 9,
+    "components": "12px"
+  }
+}

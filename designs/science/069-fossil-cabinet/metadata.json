@@ -1,0 +1,44 @@
+{
+  "id": "069",
+  "slug": "fossil-cabinet",
+  "name": "Fossil Cabinet",
+  "nameUk": "Збірка скам’янілостей",
+  "category": "science",
+  "subcategory": "",
+  "country": "International",
+  "style": "Panorama",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Збірка скам’янілостей · Мушлі / Кістки / Листя",
+    "en": "Fossil Cabinet · Shells / Bones / Leaves"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Pairing",
+    "Scale",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/science/069-fossil-cabinet/index.html",
+  "preview": "designs/science/069-fossil-cabinet/preview.svg",
+  "passport": "designs/science/069-fossil-cabinet/DESIGN.md",
+  "palette": [
+    "#f2edfc",
+    "#181921",
+    "#5f2186"
+  ],
+  "uniqueness": {
+    "composition": "Panorama",
+    "typography": "Arial font-weight:400",
+    "navigation": "Scale",
+    "interaction": "Pairing",
+    "illustration": 10,
+    "components": "0"
+  }
+}

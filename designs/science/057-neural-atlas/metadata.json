@@ -1,0 +1,44 @@
+{
+  "id": "057",
+  "slug": "neural-atlas",
+  "name": "Neural Atlas",
+  "nameUk": "Нейроатлас",
+  "category": "science",
+  "subcategory": "",
+  "country": "International",
+  "style": "Ledger",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Нейроатлас · Зір / Мова / Пам’ять",
+    "en": "Neural Atlas · Vision / Speech / Memory"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Share",
+    "Cycle",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/science/057-neural-atlas/index.html",
+  "preview": "designs/science/057-neural-atlas/preview.svg",
+  "passport": "designs/science/057-neural-atlas/DESIGN.md",
+  "palette": [
+    "#f7f7f7",
+    "#181921",
+    "#252525"
+  ],
+  "uniqueness": {
+    "composition": "Ledger",
+    "typography": "Georgia font-style:italic",
+    "navigation": "Cycle",
+    "interaction": "Share",
+    "illustration": 6,
+    "components": "20px 0"
+  }
+}

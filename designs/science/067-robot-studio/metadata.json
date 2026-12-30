@@ -1,0 +1,44 @@
+{
+  "id": "067",
+  "slug": "robot-studio",
+  "name": "Robot Studio",
+  "nameUk": "Студія роботів",
+  "category": "science",
+  "subcategory": "",
+  "country": "International",
+  "style": "Marquee",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Студія роботів · Сенсори / Двигуни / Каркаси",
+    "en": "Robot Studio · Sensors / Motors / Frames"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Ranking",
+    "Cycle",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/science/067-robot-studio/index.html",
+  "preview": "designs/science/067-robot-studio/preview.svg",
+  "passport": "designs/science/067-robot-studio/DESIGN.md",
+  "palette": [
+    "#eef3fe",
+    "#181921",
+    "#004897"
+  ],
+  "uniqueness": {
+    "composition": "Marquee",
+    "typography": "system-ui font-weight:300",
+    "navigation": "Cycle",
+    "interaction": "Ranking",
+    "illustration": 8,
+    "components": "15%"
+  }
+}

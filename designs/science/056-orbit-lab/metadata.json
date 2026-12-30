@@ -1,0 +1,44 @@
+{
+  "id": "056",
+  "slug": "orbit-lab",
+  "name": "Orbit Lab",
+  "nameUk": "Лабораторія орбіт",
+  "category": "science",
+  "subcategory": "",
+  "country": "International",
+  "style": "Marquee",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Лабораторія орбіт · Марс / Земля / Венера",
+    "en": "Orbit Lab · Mars / Earth / Venus"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Shortlist",
+    "Extremes",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/science/056-orbit-lab/index.html",
+  "preview": "designs/science/056-orbit-lab/preview.svg",
+  "passport": "designs/science/056-orbit-lab/DESIGN.md",
+  "palette": [
+    "#def9fa",
+    "#181921",
+    "#035464"
+  ],
+  "uniqueness": {
+    "composition": "Marquee",
+    "typography": "Arial text-transform:uppercase",
+    "navigation": "Extremes",
+    "interaction": "Shortlist",
+    "illustration": 5,
+    "components": "0 32px"
+  }
+}
