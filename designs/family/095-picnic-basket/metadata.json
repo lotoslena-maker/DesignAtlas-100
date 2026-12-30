@@ -1,0 +1,44 @@
+{
+  "id": "095",
+  "slug": "picnic-basket",
+  "name": "Picnic Basket",
+  "nameUk": "Кошик для пікніка",
+  "category": "family",
+  "subcategory": "",
+  "country": "International",
+  "style": "Dossier",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Кошик для пікніка · Закуски / Напої / Десерти",
+    "en": "Picnic Basket · Snacks / Drinks / Desserts"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Share",
+    "Index",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/family/095-picnic-basket/index.html",
+  "preview": "designs/family/095-picnic-basket/preview.svg",
+  "passport": "designs/family/095-picnic-basket/DESIGN.md",
+  "palette": [
+    "#fff4da",
+    "#181921",
+    "#953421"
+  ],
+  "uniqueness": {
+    "composition": "Dossier",
+    "typography": "Georgia letter-spacing:.02em",
+    "navigation": "Index",
+    "interaction": "Share",
+    "illustration": 9,
+    "components": "42px"
+  }
+}

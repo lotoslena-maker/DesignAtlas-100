@@ -1,0 +1,44 @@
+{
+  "id": "092",
+  "slug": "birthday-box",
+  "name": "Birthday Box",
+  "nameUk": "Скринька іменин",
+  "category": "family",
+  "subcategory": "",
+  "country": "International",
+  "style": "Column",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Скринька іменин · Торт / Ігри / Дарунки",
+    "en": "Birthday Box · Cake / Games / Gifts"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Notebook",
+    "Stepper",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/family/092-birthday-box/index.html",
+  "preview": "designs/family/092-birthday-box/preview.svg",
+  "passport": "designs/family/092-birthday-box/DESIGN.md",
+  "palette": [
+    "#fffaf2",
+    "#181921",
+    "#b62c00"
+  ],
+  "uniqueness": {
+    "composition": "Column",
+    "typography": "system-ui font-weight:300",
+    "navigation": "Stepper",
+    "interaction": "Notebook",
+    "illustration": 6,
+    "components": "0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "093",
+  "slug": "family-album",
+  "name": "Family Album",
+  "nameUk": "Сімейний альбом",
+  "category": "family",
+  "subcategory": "",
+  "country": "International",
+  "style": "Rail",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Сімейний альбом · Дитинство / Школа / Канікули",
+    "en": "Family Album · Childhood / School / Holidays"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Proportion",
+    "Select",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/family/093-family-album/index.html",
+  "preview": "designs/family/093-family-album/preview.svg",
+  "passport": "designs/family/093-family-album/DESIGN.md",
+  "palette": [
+    "#def9fa",
+    "#181921",
+    "#035464"
+  ],
+  "uniqueness": {
+    "composition": "Rail",
+    "typography": "serif text-transform:uppercase",
+    "navigation": "Select",
+    "interaction": "Proportion",
+    "illustration": 7,
+    "components": "6px"
+  }
+}

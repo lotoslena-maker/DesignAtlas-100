@@ -1,0 +1,44 @@
+{
+  "id": "097",
+  "slug": "baby-journal",
+  "name": "Baby Journal",
+  "nameUk": "Щоденник малюка",
+  "category": "family",
+  "subcategory": "",
+  "country": "International",
+  "style": "Console",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Щоденник малюка · Кроки / Слова / Усмішки",
+    "en": "Baby Journal · Steps / Words / Smiles"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Threshold",
+    "Extremes",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/family/097-baby-journal/index.html",
+  "preview": "designs/family/097-baby-journal/preview.svg",
+  "passport": "designs/family/097-baby-journal/DESIGN.md",
+  "palette": [
+    "#e7f6ef",
+    "#181921",
+    "#065744"
+  ],
+  "uniqueness": {
+    "composition": "Console",
+    "typography": "system-ui font-style:italic",
+    "navigation": "Extremes",
+    "interaction": "Threshold",
+    "illustration": 0,
+    "components": "20px 0"
+  }
+}

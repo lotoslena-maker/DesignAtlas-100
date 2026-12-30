@@ -1,0 +1,44 @@
+{
+  "id": "096",
+  "slug": "garden-party",
+  "name": "Garden Party",
+  "nameUk": "Садове свято",
+  "category": "family",
+  "subcategory": "",
+  "country": "International",
+  "style": "Badge",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Садове свято · Троянди / Тюльпани / Лілії",
+    "en": "Garden Party · Roses / Tulips / Lilies"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Ranking",
+    "Shuffle",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/family/096-garden-party/index.html",
+  "preview": "designs/family/096-garden-party/preview.svg",
+  "passport": "designs/family/096-garden-party/DESIGN.md",
+  "palette": [
+    "#f4f4ff",
+    "#181921",
+    "#3838ab"
+  ],
+  "uniqueness": {
+    "composition": "Badge",
+    "typography": "monospace text-transform:uppercase",
+    "navigation": "Shuffle",
+    "interaction": "Ranking",
+    "illustration": 10,
+    "components": "0 32px"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "099",
+  "slug": "anniversary-trip",
+  "name": "Anniversary Trip",
+  "nameUk": "Ювілейна подорож",
+  "category": "family",
+  "subcategory": "",
+  "country": "International",
+  "style": "Poster",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Ювілейна подорож · Готель / Пляж / Музей",
+    "en": "Anniversary Trip · Hotel / Beach / Museum"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Allocation",
+    "Scale",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/family/099-anniversary-trip/index.html",
+  "preview": "designs/family/099-anniversary-trip/preview.svg",
+  "passport": "designs/family/099-anniversary-trip/DESIGN.md",
+  "palette": [
+    "#f7f7f7",
+    "#181921",
+    "#252525"
+  ],
+  "uniqueness": {
+    "composition": "Poster",
+    "typography": "system-ui font-weight:300",
+    "navigation": "Scale",
+    "interaction": "Allocation",
+    "illustration": 5,
+    "components": "6px"
+  }
+}

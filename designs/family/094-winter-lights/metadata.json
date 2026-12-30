@@ -1,0 +1,44 @@
+{
+  "id": "094",
+  "slug": "winter-lights",
+  "name": "Winter Lights",
+  "nameUk": "Зимові вогні",
+  "category": "family",
+  "subcategory": "",
+  "country": "International",
+  "style": "Billboard",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Зимові вогні · Свічки / Ліхтарі / Гірлянди",
+    "en": "Winter Lights · Candles / Lanterns / Garlands"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Shortlist",
+    "Scrubber",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/family/094-winter-lights/index.html",
+  "preview": "designs/family/094-winter-lights/preview.svg",
+  "passport": "designs/family/094-winter-lights/DESIGN.md",
+  "palette": [
+    "#f7f7f7",
+    "#181921",
+    "#252525"
+  ],
+  "uniqueness": {
+    "composition": "Billboard",
+    "typography": "Arial font-weight:400",
+    "navigation": "Scrubber",
+    "interaction": "Shortlist",
+    "illustration": 8,
+    "components": "18px"
+  }
+}

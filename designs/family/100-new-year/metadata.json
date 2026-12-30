@@ -1,0 +1,44 @@
+{
+  "id": "100",
+  "slug": "new-year",
+  "name": "New Year",
+  "nameUk": "Новий рік",
+  "category": "family",
+  "subcategory": "",
+  "country": "International",
+  "style": "Marquee",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Новий рік · Побажання / Плани / Мрії",
+    "en": "New Year · Wishes / Plans / Dreams"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Progress",
+    "Alphabet",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/family/100-new-year/index.html",
+  "preview": "designs/family/100-new-year/preview.svg",
+  "passport": "designs/family/100-new-year/DESIGN.md",
+  "palette": [
+    "#fff4da",
+    "#181921",
+    "#953421"
+  ],
+  "uniqueness": {
+    "composition": "Marquee",
+    "typography": "serif text-transform:uppercase",
+    "navigation": "Alphabet",
+    "interaction": "Progress",
+    "illustration": 6,
+    "components": "18px"
+  }
+}

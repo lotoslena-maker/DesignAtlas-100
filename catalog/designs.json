@@ -3968,5 +3968,445 @@
       "illustration": 4,
       "components": "15%"
     }
+  },
+  {
+    "id": "091",
+    "slug": "wedding-day",
+    "name": "Wedding Day",
+    "nameUk": "День весілля",
+    "category": "family",
+    "subcategory": "",
+    "country": "International",
+    "style": "Panorama",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "День весілля · Церемонія / Вечеря / Танці",
+      "en": "Wedding Day · Ceremony / Dinner / Dancing"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Progress",
+      "Tabs",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/family/091-wedding-day/index.html",
+    "preview": "designs/family/091-wedding-day/preview.svg",
+    "passport": "designs/family/091-wedding-day/DESIGN.md",
+    "palette": [
+      "#f6ffcd",
+      "#181921",
+      "#364908"
+    ],
+    "uniqueness": {
+      "composition": "Panorama",
+      "typography": "monospace letter-spacing:-.08em",
+      "navigation": "Tabs",
+      "interaction": "Progress",
+      "illustration": 5,
+      "components": "12px"
+    }
+  },
+  {
+    "id": "092",
+    "slug": "birthday-box",
+    "name": "Birthday Box",
+    "nameUk": "Скринька іменин",
+    "category": "family",
+    "subcategory": "",
+    "country": "International",
+    "style": "Column",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Скринька іменин · Торт / Ігри / Дарунки",
+      "en": "Birthday Box · Cake / Games / Gifts"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Notebook",
+      "Stepper",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/family/092-birthday-box/index.html",
+    "preview": "designs/family/092-birthday-box/preview.svg",
+    "passport": "designs/family/092-birthday-box/DESIGN.md",
+    "palette": [
+      "#fffaf2",
+      "#181921",
+      "#b62c00"
+    ],
+    "uniqueness": {
+      "composition": "Column",
+      "typography": "system-ui font-weight:300",
+      "navigation": "Stepper",
+      "interaction": "Notebook",
+      "illustration": 6,
+      "components": "0"
+    }
+  },
+  {
+    "id": "093",
+    "slug": "family-album",
+    "name": "Family Album",
+    "nameUk": "Сімейний альбом",
+    "category": "family",
+    "subcategory": "",
+    "country": "International",
+    "style": "Rail",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Сімейний альбом · Дитинство / Школа / Канікули",
+      "en": "Family Album · Childhood / School / Holidays"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Proportion",
+      "Select",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/family/093-family-album/index.html",
+    "preview": "designs/family/093-family-album/preview.svg",
+    "passport": "designs/family/093-family-album/DESIGN.md",
+    "palette": [
+      "#def9fa",
+      "#181921",
+      "#035464"
+    ],
+    "uniqueness": {
+      "composition": "Rail",
+      "typography": "serif text-transform:uppercase",
+      "navigation": "Select",
+      "interaction": "Proportion",
+      "illustration": 7,
+      "components": "6px"
+    }
+  },
+  {
+    "id": "094",
+    "slug": "winter-lights",
+    "name": "Winter Lights",
+    "nameUk": "Зимові вогні",
+    "category": "family",
+    "subcategory": "",
+    "country": "International",
+    "style": "Billboard",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Зимові вогні · Свічки / Ліхтарі / Гірлянди",
+      "en": "Winter Lights · Candles / Lanterns / Garlands"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Shortlist",
+      "Scrubber",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/family/094-winter-lights/index.html",
+    "preview": "designs/family/094-winter-lights/preview.svg",
+    "passport": "designs/family/094-winter-lights/DESIGN.md",
+    "palette": [
+      "#f7f7f7",
+      "#181921",
+      "#252525"
+    ],
+    "uniqueness": {
+      "composition": "Billboard",
+      "typography": "Arial font-weight:400",
+      "navigation": "Scrubber",
+      "interaction": "Shortlist",
+      "illustration": 8,
+      "components": "18px"
+    }
+  },
+  {
+    "id": "095",
+    "slug": "picnic-basket",
+    "name": "Picnic Basket",
+    "nameUk": "Кошик для пікніка",
+    "category": "family",
+    "subcategory": "",
+    "country": "International",
+    "style": "Dossier",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Кошик для пікніка · Закуски / Напої / Десерти",
+      "en": "Picnic Basket · Snacks / Drinks / Desserts"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Share",
+      "Index",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/family/095-picnic-basket/index.html",
+    "preview": "designs/family/095-picnic-basket/preview.svg",
+    "passport": "designs/family/095-picnic-basket/DESIGN.md",
+    "palette": [
+      "#fff4da",
+      "#181921",
+      "#953421"
+    ],
+    "uniqueness": {
+      "composition": "Dossier",
+      "typography": "Georgia letter-spacing:.02em",
+      "navigation": "Index",
+      "interaction": "Share",
+      "illustration": 9,
+      "components": "42px"
+    }
+  },
+  {
+    "id": "096",
+    "slug": "garden-party",
+    "name": "Garden Party",
+    "nameUk": "Садове свято",
+    "category": "family",
+    "subcategory": "",
+    "country": "International",
+    "style": "Badge",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Садове свято · Троянди / Тюльпани / Лілії",
+      "en": "Garden Party · Roses / Tulips / Lilies"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Ranking",
+      "Shuffle",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/family/096-garden-party/index.html",
+    "preview": "designs/family/096-garden-party/preview.svg",
+    "passport": "designs/family/096-garden-party/DESIGN.md",
+    "palette": [
+      "#f4f4ff",
+      "#181921",
+      "#3838ab"
+    ],
+    "uniqueness": {
+      "composition": "Badge",
+      "typography": "monospace text-transform:uppercase",
+      "navigation": "Shuffle",
+      "interaction": "Ranking",
+      "illustration": 10,
+      "components": "0 32px"
+    }
+  },
+  {
+    "id": "097",
+    "slug": "baby-journal",
+    "name": "Baby Journal",
+    "nameUk": "Щоденник малюка",
+    "category": "family",
+    "subcategory": "",
+    "country": "International",
+    "style": "Console",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Щоденник малюка · Кроки / Слова / Усмішки",
+      "en": "Baby Journal · Steps / Words / Smiles"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Threshold",
+      "Extremes",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/family/097-baby-journal/index.html",
+    "preview": "designs/family/097-baby-journal/preview.svg",
+    "passport": "designs/family/097-baby-journal/DESIGN.md",
+    "palette": [
+      "#e7f6ef",
+      "#181921",
+      "#065744"
+    ],
+    "uniqueness": {
+      "composition": "Console",
+      "typography": "system-ui font-style:italic",
+      "navigation": "Extremes",
+      "interaction": "Threshold",
+      "illustration": 0,
+      "components": "20px 0"
+    }
+  },
+  {
+    "id": "098",
+    "slug": "family-kitchen",
+    "name": "Family Kitchen",
+    "nameUk": "Родинна кухня",
+    "category": "family",
+    "subcategory": "",
+    "country": "International",
+    "style": "Folio",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Родинна кухня · Суп / Салат / Пиріг",
+      "en": "Family Kitchen · Soup / Salad / Pie"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Pairing",
+      "Cycle",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/family/098-family-kitchen/index.html",
+    "preview": "designs/family/098-family-kitchen/preview.svg",
+    "passport": "designs/family/098-family-kitchen/DESIGN.md",
+    "palette": [
+      "#ffecec",
+      "#181921",
+      "#941449"
+    ],
+    "uniqueness": {
+      "composition": "Folio",
+      "typography": "serif font-weight:400",
+      "navigation": "Cycle",
+      "interaction": "Pairing",
+      "illustration": 1,
+      "components": "3px"
+    }
+  },
+  {
+    "id": "099",
+    "slug": "anniversary-trip",
+    "name": "Anniversary Trip",
+    "nameUk": "Ювілейна подорож",
+    "category": "family",
+    "subcategory": "",
+    "country": "International",
+    "style": "Poster",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Ювілейна подорож · Готель / Пляж / Музей",
+      "en": "Anniversary Trip · Hotel / Beach / Museum"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Allocation",
+      "Scale",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/family/099-anniversary-trip/index.html",
+    "preview": "designs/family/099-anniversary-trip/preview.svg",
+    "passport": "designs/family/099-anniversary-trip/DESIGN.md",
+    "palette": [
+      "#f7f7f7",
+      "#181921",
+      "#252525"
+    ],
+    "uniqueness": {
+      "composition": "Poster",
+      "typography": "system-ui font-weight:300",
+      "navigation": "Scale",
+      "interaction": "Allocation",
+      "illustration": 5,
+      "components": "6px"
+    }
+  },
+  {
+    "id": "100",
+    "slug": "new-year",
+    "name": "New Year",
+    "nameUk": "Новий рік",
+    "category": "family",
+    "subcategory": "",
+    "country": "International",
+    "style": "Marquee",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Новий рік · Побажання / Плани / Мрії",
+      "en": "New Year · Wishes / Plans / Dreams"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Progress",
+      "Alphabet",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/family/100-new-year/index.html",
+    "preview": "designs/family/100-new-year/preview.svg",
+    "passport": "designs/family/100-new-year/DESIGN.md",
+    "palette": [
+      "#fff4da",
+      "#181921",
+      "#953421"
+    ],
+    "uniqueness": {
+      "composition": "Marquee",
+      "typography": "serif text-transform:uppercase",
+      "navigation": "Alphabet",
+      "interaction": "Progress",
+      "illustration": 6,
+      "components": "18px"
+    }
   }
 ]

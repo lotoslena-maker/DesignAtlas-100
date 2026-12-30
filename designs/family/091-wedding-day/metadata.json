@@ -1,0 +1,44 @@
+{
+  "id": "091",
+  "slug": "wedding-day",
+  "name": "Wedding Day",
+  "nameUk": "День весілля",
+  "category": "family",
+  "subcategory": "",
+  "country": "International",
+  "style": "Panorama",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "День весілля · Церемонія / Вечеря / Танці",
+    "en": "Wedding Day · Ceremony / Dinner / Dancing"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Progress",
+    "Tabs",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/family/091-wedding-day/index.html",
+  "preview": "designs/family/091-wedding-day/preview.svg",
+  "passport": "designs/family/091-wedding-day/DESIGN.md",
+  "palette": [
+    "#f6ffcd",
+    "#181921",
+    "#364908"
+  ],
+  "uniqueness": {
+    "composition": "Panorama",
+    "typography": "monospace letter-spacing:-.08em",
+    "navigation": "Tabs",
+    "interaction": "Progress",
+    "illustration": 5,
+    "components": "12px"
+  }
+}
