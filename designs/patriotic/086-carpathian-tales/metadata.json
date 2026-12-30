@@ -1,0 +1,44 @@
+{
+  "id": "086",
+  "slug": "carpathian-tales",
+  "name": "Carpathian Tales",
+  "nameUk": "Карпатські оповіді",
+  "category": "patriotic",
+  "subcategory": "",
+  "country": "International",
+  "style": "Console",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Карпатські оповіді · Гори / Ріки / Ліси",
+    "en": "Carpathian Tales · Mountains / Rivers / Forests"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Share",
+    "Shuffle",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/patriotic/086-carpathian-tales/index.html",
+  "preview": "designs/patriotic/086-carpathian-tales/preview.svg",
+  "passport": "designs/patriotic/086-carpathian-tales/DESIGN.md",
+  "palette": [
+    "#f6ffcd",
+    "#181921",
+    "#364908"
+  ],
+  "uniqueness": {
+    "composition": "Console",
+    "typography": "serif text-transform:uppercase",
+    "navigation": "Shuffle",
+    "interaction": "Share",
+    "illustration": 8,
+    "components": "0"
+  }
+}

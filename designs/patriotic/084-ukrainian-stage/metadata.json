@@ -1,0 +1,44 @@
+{
+  "id": "084",
+  "slug": "ukrainian-stage",
+  "name": "Ukrainian Stage",
+  "nameUk": "Українська сцена",
+  "category": "patriotic",
+  "subcategory": "",
+  "country": "International",
+  "style": "Dossier",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Українська сцена · Танець / Пісня / Театр",
+    "en": "Ukrainian Stage · Dance / Song / Theatre"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Proportion",
+    "Scrubber",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/patriotic/084-ukrainian-stage/index.html",
+  "preview": "designs/patriotic/084-ukrainian-stage/preview.svg",
+  "passport": "designs/patriotic/084-ukrainian-stage/DESIGN.md",
+  "palette": [
+    "#faf4eb",
+    "#181921",
+    "#684221"
+  ],
+  "uniqueness": {
+    "composition": "Dossier",
+    "typography": "monospace letter-spacing:-.08em",
+    "navigation": "Scrubber",
+    "interaction": "Proportion",
+    "illustration": 6,
+    "components": "15%"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "089",
+  "slug": "harvest-feast",
+  "name": "Harvest Feast",
+  "nameUk": "Свято врожаю",
+  "category": "patriotic",
+  "subcategory": "",
+  "country": "International",
+  "style": "Marquee",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Свято врожаю · Пшениця / Жито / Ячмінь",
+    "en": "Harvest Feast · Wheat / Rye / Barley"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Quiz",
+    "Scale",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/patriotic/089-harvest-feast/index.html",
+  "preview": "designs/patriotic/089-harvest-feast/preview.svg",
+  "passport": "designs/patriotic/089-harvest-feast/DESIGN.md",
+  "palette": [
+    "#faf4eb",
+    "#181921",
+    "#684221"
+  ],
+  "uniqueness": {
+    "composition": "Marquee",
+    "typography": "Georgia font-style:italic",
+    "navigation": "Scale",
+    "interaction": "Quiz",
+    "illustration": 3,
+    "components": "40px 5px"
+  }
+}

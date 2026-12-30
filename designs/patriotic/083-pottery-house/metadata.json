@@ -1,0 +1,44 @@
+{
+  "id": "083",
+  "slug": "pottery-house",
+  "name": "Pottery House",
+  "nameUk": "Дім гончарства",
+  "category": "patriotic",
+  "subcategory": "",
+  "country": "International",
+  "style": "Billboard",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Дім гончарства · Миски / Глечики / Кахлі",
+    "en": "Pottery House · Bowls / Jugs / Tiles"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Notebook",
+    "Select",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/patriotic/083-pottery-house/index.html",
+  "preview": "designs/patriotic/083-pottery-house/preview.svg",
+  "passport": "designs/patriotic/083-pottery-house/DESIGN.md",
+  "palette": [
+    "#eef3fe",
+    "#181921",
+    "#004897"
+  ],
+  "uniqueness": {
+    "composition": "Billboard",
+    "typography": "Arial font-weight:900",
+    "navigation": "Select",
+    "interaction": "Notebook",
+    "illustration": 5,
+    "components": "40px 5px"
+  }
+}

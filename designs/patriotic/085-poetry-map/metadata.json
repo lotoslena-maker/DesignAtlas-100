@@ -1,0 +1,44 @@
+{
+  "id": "085",
+  "slug": "poetry-map",
+  "name": "Poetry Map",
+  "nameUk": "Поетична мапа",
+  "category": "patriotic",
+  "subcategory": "",
+  "country": "International",
+  "style": "Badge",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Поетична мапа · Львів / Харків / Одеса",
+    "en": "Poetry Map · Lviv / Kharkiv / Odesa"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Shortlist",
+    "Index",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/patriotic/085-poetry-map/index.html",
+  "preview": "designs/patriotic/085-poetry-map/preview.svg",
+  "passport": "designs/patriotic/085-poetry-map/DESIGN.md",
+  "palette": [
+    "#f2edfc",
+    "#181921",
+    "#5f2186"
+  ],
+  "uniqueness": {
+    "composition": "Badge",
+    "typography": "system-ui font-weight:300",
+    "navigation": "Index",
+    "interaction": "Shortlist",
+    "illustration": 7,
+    "components": "12px"
+  }
+}

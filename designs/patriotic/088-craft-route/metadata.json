@@ -1,0 +1,44 @@
+{
+  "id": "088",
+  "slug": "craft-route",
+  "name": "Craft Route",
+  "nameUk": "Шлях ремесел",
+  "category": "patriotic",
+  "subcategory": "",
+  "country": "International",
+  "style": "Poster",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Шлях ремесел · Ткацтво / Різьблення / Вишивка",
+    "en": "Craft Route · Weaving / Carving / Embroidery"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Breakdown",
+    "Legend",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/patriotic/088-craft-route/index.html",
+  "preview": "designs/patriotic/088-craft-route/preview.svg",
+  "passport": "designs/patriotic/088-craft-route/DESIGN.md",
+  "palette": [
+    "#eef3fe",
+    "#181921",
+    "#004897"
+  ],
+  "uniqueness": {
+    "composition": "Poster",
+    "typography": "Arial text-transform:uppercase",
+    "navigation": "Legend",
+    "interaction": "Breakdown",
+    "illustration": 2,
+    "components": "10px 30px"
+  }
+}

@@ -3528,5 +3528,445 @@
       "illustration": 2,
       "components": "20px 0"
     }
+  },
+  {
+    "id": "081",
+    "slug": "folk-patterns",
+    "name": "Folk Patterns",
+    "nameUk": "Народні візерунки",
+    "category": "patriotic",
+    "subcategory": "",
+    "country": "International",
+    "style": "Column",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Народні візерунки · Зірки / Квіти / Птахи",
+      "en": "Folk Patterns · Stars / Flowers / Birds"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Allocation",
+      "Tabs",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/patriotic/081-folk-patterns/index.html",
+    "preview": "designs/patriotic/081-folk-patterns/preview.svg",
+    "passport": "designs/patriotic/081-folk-patterns/DESIGN.md",
+    "palette": [
+      "#e7f6ef",
+      "#181921",
+      "#065744"
+    ],
+    "uniqueness": {
+      "composition": "Column",
+      "typography": "Arial text-transform:uppercase",
+      "navigation": "Tabs",
+      "interaction": "Allocation",
+      "illustration": 3,
+      "components": "3px"
+    }
+  },
+  {
+    "id": "082",
+    "slug": "dnipro-journey",
+    "name": "Dnipro Journey",
+    "nameUk": "Подорож Дніпром",
+    "category": "patriotic",
+    "subcategory": "",
+    "country": "International",
+    "style": "Rail",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Подорож Дніпром · Київ / Канів / Черкаси",
+      "en": "Dnipro Journey · Kyiv / Kaniv / Cherkasy"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Progress",
+      "Stepper",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/patriotic/082-dnipro-journey/index.html",
+    "preview": "designs/patriotic/082-dnipro-journey/preview.svg",
+    "passport": "designs/patriotic/082-dnipro-journey/DESIGN.md",
+    "palette": [
+      "#ffecec",
+      "#181921",
+      "#941449"
+    ],
+    "uniqueness": {
+      "composition": "Rail",
+      "typography": "Georgia font-style:italic",
+      "navigation": "Stepper",
+      "interaction": "Progress",
+      "illustration": 4,
+      "components": "10px 30px"
+    }
+  },
+  {
+    "id": "083",
+    "slug": "pottery-house",
+    "name": "Pottery House",
+    "nameUk": "Дім гончарства",
+    "category": "patriotic",
+    "subcategory": "",
+    "country": "International",
+    "style": "Billboard",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Дім гончарства · Миски / Глечики / Кахлі",
+      "en": "Pottery House · Bowls / Jugs / Tiles"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Notebook",
+      "Select",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/patriotic/083-pottery-house/index.html",
+    "preview": "designs/patriotic/083-pottery-house/preview.svg",
+    "passport": "designs/patriotic/083-pottery-house/DESIGN.md",
+    "palette": [
+      "#eef3fe",
+      "#181921",
+      "#004897"
+    ],
+    "uniqueness": {
+      "composition": "Billboard",
+      "typography": "Arial font-weight:900",
+      "navigation": "Select",
+      "interaction": "Notebook",
+      "illustration": 5,
+      "components": "40px 5px"
+    }
+  },
+  {
+    "id": "084",
+    "slug": "ukrainian-stage",
+    "name": "Ukrainian Stage",
+    "nameUk": "Українська сцена",
+    "category": "patriotic",
+    "subcategory": "",
+    "country": "International",
+    "style": "Dossier",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Українська сцена · Танець / Пісня / Театр",
+      "en": "Ukrainian Stage · Dance / Song / Theatre"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Proportion",
+      "Scrubber",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/patriotic/084-ukrainian-stage/index.html",
+    "preview": "designs/patriotic/084-ukrainian-stage/preview.svg",
+    "passport": "designs/patriotic/084-ukrainian-stage/DESIGN.md",
+    "palette": [
+      "#faf4eb",
+      "#181921",
+      "#684221"
+    ],
+    "uniqueness": {
+      "composition": "Dossier",
+      "typography": "monospace letter-spacing:-.08em",
+      "navigation": "Scrubber",
+      "interaction": "Proportion",
+      "illustration": 6,
+      "components": "15%"
+    }
+  },
+  {
+    "id": "085",
+    "slug": "poetry-map",
+    "name": "Poetry Map",
+    "nameUk": "Поетична мапа",
+    "category": "patriotic",
+    "subcategory": "",
+    "country": "International",
+    "style": "Badge",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Поетична мапа · Львів / Харків / Одеса",
+      "en": "Poetry Map · Lviv / Kharkiv / Odesa"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Shortlist",
+      "Index",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/patriotic/085-poetry-map/index.html",
+    "preview": "designs/patriotic/085-poetry-map/preview.svg",
+    "passport": "designs/patriotic/085-poetry-map/DESIGN.md",
+    "palette": [
+      "#f2edfc",
+      "#181921",
+      "#5f2186"
+    ],
+    "uniqueness": {
+      "composition": "Badge",
+      "typography": "system-ui font-weight:300",
+      "navigation": "Index",
+      "interaction": "Shortlist",
+      "illustration": 7,
+      "components": "12px"
+    }
+  },
+  {
+    "id": "086",
+    "slug": "carpathian-tales",
+    "name": "Carpathian Tales",
+    "nameUk": "Карпатські оповіді",
+    "category": "patriotic",
+    "subcategory": "",
+    "country": "International",
+    "style": "Console",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Карпатські оповіді · Гори / Ріки / Ліси",
+      "en": "Carpathian Tales · Mountains / Rivers / Forests"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Share",
+      "Shuffle",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/patriotic/086-carpathian-tales/index.html",
+    "preview": "designs/patriotic/086-carpathian-tales/preview.svg",
+    "passport": "designs/patriotic/086-carpathian-tales/DESIGN.md",
+    "palette": [
+      "#f6ffcd",
+      "#181921",
+      "#364908"
+    ],
+    "uniqueness": {
+      "composition": "Console",
+      "typography": "serif text-transform:uppercase",
+      "navigation": "Shuffle",
+      "interaction": "Share",
+      "illustration": 8,
+      "components": "0"
+    }
+  },
+  {
+    "id": "087",
+    "slug": "city-heritage",
+    "name": "City Heritage",
+    "nameUk": "Спадщина міст",
+    "category": "patriotic",
+    "subcategory": "",
+    "country": "International",
+    "style": "Folio",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Спадщина міст · Площі / Вулиці / Мости",
+      "en": "City Heritage · Squares / Streets / Bridges"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Ranking",
+      "Extremes",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/patriotic/087-city-heritage/index.html",
+    "preview": "designs/patriotic/087-city-heritage/preview.svg",
+    "passport": "designs/patriotic/087-city-heritage/DESIGN.md",
+    "palette": [
+      "#fffaf2",
+      "#181921",
+      "#b62c00"
+    ],
+    "uniqueness": {
+      "composition": "Folio",
+      "typography": "Arial font-weight:400",
+      "navigation": "Extremes",
+      "interaction": "Ranking",
+      "illustration": 9,
+      "components": "6px"
+    }
+  },
+  {
+    "id": "088",
+    "slug": "craft-route",
+    "name": "Craft Route",
+    "nameUk": "Шлях ремесел",
+    "category": "patriotic",
+    "subcategory": "",
+    "country": "International",
+    "style": "Poster",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Шлях ремесел · Ткацтво / Різьблення / Вишивка",
+      "en": "Craft Route · Weaving / Carving / Embroidery"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Breakdown",
+      "Legend",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/patriotic/088-craft-route/index.html",
+    "preview": "designs/patriotic/088-craft-route/preview.svg",
+    "passport": "designs/patriotic/088-craft-route/DESIGN.md",
+    "palette": [
+      "#eef3fe",
+      "#181921",
+      "#004897"
+    ],
+    "uniqueness": {
+      "composition": "Poster",
+      "typography": "Arial text-transform:uppercase",
+      "navigation": "Legend",
+      "interaction": "Breakdown",
+      "illustration": 2,
+      "components": "10px 30px"
+    }
+  },
+  {
+    "id": "089",
+    "slug": "harvest-feast",
+    "name": "Harvest Feast",
+    "nameUk": "Свято врожаю",
+    "category": "patriotic",
+    "subcategory": "",
+    "country": "International",
+    "style": "Marquee",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Свято врожаю · Пшениця / Жито / Ячмінь",
+      "en": "Harvest Feast · Wheat / Rye / Barley"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Quiz",
+      "Scale",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/patriotic/089-harvest-feast/index.html",
+    "preview": "designs/patriotic/089-harvest-feast/preview.svg",
+    "passport": "designs/patriotic/089-harvest-feast/DESIGN.md",
+    "palette": [
+      "#faf4eb",
+      "#181921",
+      "#684221"
+    ],
+    "uniqueness": {
+      "composition": "Marquee",
+      "typography": "Georgia font-style:italic",
+      "navigation": "Scale",
+      "interaction": "Quiz",
+      "illustration": 3,
+      "components": "40px 5px"
+    }
+  },
+  {
+    "id": "090",
+    "slug": "freedom-gallery",
+    "name": "Freedom Gallery",
+    "nameUk": "Галерея свободи",
+    "category": "patriotic",
+    "subcategory": "",
+    "country": "International",
+    "style": "Ledger",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Галерея свободи · Плакати / Мурали / Портрети",
+      "en": "Freedom Gallery · Posters / Murals / Portraits"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Allocation",
+      "Alphabet",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/patriotic/090-freedom-gallery/index.html",
+    "preview": "designs/patriotic/090-freedom-gallery/preview.svg",
+    "passport": "designs/patriotic/090-freedom-gallery/DESIGN.md",
+    "palette": [
+      "#f2edfc",
+      "#181921",
+      "#5f2186"
+    ],
+    "uniqueness": {
+      "composition": "Ledger",
+      "typography": "Arial font-weight:900",
+      "navigation": "Alphabet",
+      "interaction": "Allocation",
+      "illustration": 4,
+      "components": "15%"
+    }
   }
 ]

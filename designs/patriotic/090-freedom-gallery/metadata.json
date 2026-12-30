@@ -1,0 +1,44 @@
+{
+  "id": "090",
+  "slug": "freedom-gallery",
+  "name": "Freedom Gallery",
+  "nameUk": "Галерея свободи",
+  "category": "patriotic",
+  "subcategory": "",
+  "country": "International",
+  "style": "Ledger",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Галерея свободи · Плакати / Мурали / Портрети",
+    "en": "Freedom Gallery · Posters / Murals / Portraits"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Allocation",
+    "Alphabet",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/patriotic/090-freedom-gallery/index.html",
+  "preview": "designs/patriotic/090-freedom-gallery/preview.svg",
+  "passport": "designs/patriotic/090-freedom-gallery/DESIGN.md",
+  "palette": [
+    "#f2edfc",
+    "#181921",
+    "#5f2186"
+  ],
+  "uniqueness": {
+    "composition": "Ledger",
+    "typography": "Arial font-weight:900",
+    "navigation": "Alphabet",
+    "interaction": "Allocation",
+    "illustration": 4,
+    "components": "15%"
+  }
+}

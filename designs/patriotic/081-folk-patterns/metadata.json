@@ -1,0 +1,44 @@
+{
+  "id": "081",
+  "slug": "folk-patterns",
+  "name": "Folk Patterns",
+  "nameUk": "Народні візерунки",
+  "category": "patriotic",
+  "subcategory": "",
+  "country": "International",
+  "style": "Column",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Народні візерунки · Зірки / Квіти / Птахи",
+    "en": "Folk Patterns · Stars / Flowers / Birds"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Allocation",
+    "Tabs",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/patriotic/081-folk-patterns/index.html",
+  "preview": "designs/patriotic/081-folk-patterns/preview.svg",
+  "passport": "designs/patriotic/081-folk-patterns/DESIGN.md",
+  "palette": [
+    "#e7f6ef",
+    "#181921",
+    "#065744"
+  ],
+  "uniqueness": {
+    "composition": "Column",
+    "typography": "Arial text-transform:uppercase",
+    "navigation": "Tabs",
+    "interaction": "Allocation",
+    "illustration": 3,
+    "components": "3px"
+  }
+}

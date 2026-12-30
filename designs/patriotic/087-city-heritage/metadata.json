@@ -1,0 +1,44 @@
+{
+  "id": "087",
+  "slug": "city-heritage",
+  "name": "City Heritage",
+  "nameUk": "Спадщина міст",
+  "category": "patriotic",
+  "subcategory": "",
+  "country": "International",
+  "style": "Folio",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Спадщина міст · Площі / Вулиці / Мости",
+    "en": "City Heritage · Squares / Streets / Bridges"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Ranking",
+    "Extremes",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/patriotic/087-city-heritage/index.html",
+  "preview": "designs/patriotic/087-city-heritage/preview.svg",
+  "passport": "designs/patriotic/087-city-heritage/DESIGN.md",
+  "palette": [
+    "#fffaf2",
+    "#181921",
+    "#b62c00"
+  ],
+  "uniqueness": {
+    "composition": "Folio",
+    "typography": "Arial font-weight:400",
+    "navigation": "Extremes",
+    "interaction": "Ranking",
+    "illustration": 9,
+    "components": "6px"
+  }
+}

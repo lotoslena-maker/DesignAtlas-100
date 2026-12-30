@@ -1,0 +1,44 @@
+{
+  "id": "082",
+  "slug": "dnipro-journey",
+  "name": "Dnipro Journey",
+  "nameUk": "Подорож Дніпром",
+  "category": "patriotic",
+  "subcategory": "",
+  "country": "International",
+  "style": "Rail",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Подорож Дніпром · Київ / Канів / Черкаси",
+    "en": "Dnipro Journey · Kyiv / Kaniv / Cherkasy"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Progress",
+    "Stepper",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/patriotic/082-dnipro-journey/index.html",
+  "preview": "designs/patriotic/082-dnipro-journey/preview.svg",
+  "passport": "designs/patriotic/082-dnipro-journey/DESIGN.md",
+  "palette": [
+    "#ffecec",
+    "#181921",
+    "#941449"
+  ],
+  "uniqueness": {
+    "composition": "Rail",
+    "typography": "Georgia font-style:italic",
+    "navigation": "Stepper",
+    "interaction": "Progress",
+    "illustration": 4,
+    "components": "10px 30px"
+  }
+}
