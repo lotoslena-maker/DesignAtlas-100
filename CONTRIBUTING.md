@@ -14,3 +14,7 @@ Before changing status to accepted, resolve the license and supply review.json i
 Use nonblank strings for both uk and en in every category name and design description. Include a languages array with uk and en. Optional palette and features must be nonempty arrays of text when supplied. Use a JSON object for tokens. Document original differences as text in uniqueness.
 
 Each acceptance review must include top-level id and version matching metadata exactly, plus nearestNeighbor as the exact string ID of another registered design. Keep differences as an object keyed by the review axes above. Increment the design version when revising the implementation and return it to candidate status until fresh review.
+
+## Optional layout suggestions
+
+After recapturing reviewed designs, run python3 scripts/visual_neighbors.py with Pillow installed. Commit catalog/related.json together with the updated screenshots. Run the command with --check to verify freshness. Compare Studio still supports manual selection for entries without an eligible desktop screenshot.

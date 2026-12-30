@@ -78,6 +78,12 @@ with http.server.ThreadingHTTPServer(("127.0.0.1", 0), http.server.SimpleHTTPReq
     assert page.locator("img").first.evaluate("img=>img.naturalWidth>0")
     page.click("#language")
     expect(page.locator("html")).to_have_attribute("lang","en")
+    page.context.set_offline(False)
+    page.route("**/catalog/related.json",lambda route: route.fulfill(status=200,body="{}"))
+    page.goto(url+"?id=002")
+    expect(page.locator("#related")).to_be_hidden()
+    page.select_option("#compare","032")
+    expect(page.locator("#second")).to_contain_text("032")
     assert not errors, errors
     browser.close()
     server.shutdown()

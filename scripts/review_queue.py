@@ -13,7 +13,7 @@ WEIGHTS = dict(originality=25, composition=15, typography=10, ux=15, interaction
                responsive=10, accessibility=10, code=5)
 
 
-def queue(designs):
+def queue(designs, visual=None):
     candidates = [d for d in designs if d["status"] == "candidate"]
     # Only generated modules share the annotation vocabulary.
     profiles = {d["id"]: current_profile(d) for d in designs
@@ -34,7 +34,10 @@ def queue(designs):
         else:
             distance = None
             ids = [j for j,other in by_id.items() if j!=key and other['category']==d['category']]
-        yield dict(id=key, name=d['name'], version=d['version'], min_proxy_distance=distance,
+        suggested = (visual or {}).get(key, [])
+        preview_links = [f'demo.html?id={key}&compare={j}' for j in suggested
+                         if j in by_id and j != key]
+        yield dict(visual_compare=preview_links, id=key, name=d['name'], version=d['version'], min_proxy_distance=distance,
                    passport=d['passport'], compare=[f'demo.html?id={key}&compare={j}' for j in ids])
 
 
@@ -51,7 +54,9 @@ if __name__ == '__main__':
     parser.add_argument('--draft',help='Return an empty review record for this candidate')
     args = parser.parse_args()
     designs = json.loads((ROOT/'catalog/designs.json').read_text(encoding='utf8'))
-    items = list(queue(designs))
+    index = ROOT/'catalog/related.json'
+    visual = json.loads(index.read_text(encoding='utf8')) if index.is_file() else {}
+    items = list(queue(designs, visual))
     if args.draft:
         entry = next((row for row in items if row['id']==args.draft),None)
         if not entry:

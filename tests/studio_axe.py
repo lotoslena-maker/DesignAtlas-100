@@ -9,6 +9,7 @@ with http.server.ThreadingHTTPServer(("127.0.0.1", 0), http.server.SimpleHTTPReq
     browser = pw.chromium.launch(executable_path="/usr/bin/chromium")
     page = browser.new_page(reduced_motion="reduce")
     page.goto(f"http://127.0.0.1:{server.server_port}/demo.html?id=041&compare=007")
+    page.locator("#matches button").first.wait_for()
     page.click("summary")
     page.add_script_tag(path=sys.argv[1])
     for language in ["uk", "en"]:

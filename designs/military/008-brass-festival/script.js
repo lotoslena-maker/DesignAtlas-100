@@ -61,7 +61,7 @@ function render(){
    row.hidden=genre!=="all"&&genre!==entry[3];
    info.textContent=name+" · "+entry[4]+local(" хв"," min");
    button.textContent=chosen.has(i)?"−":"+";
-   button.setAttribute("aria-label",button.textContent+" "+name);
+   button.setAttribute("aria-label",button.textContent+" "+(chosen.has(i)?local("Прибрати","Remove"):local("Додати","Add"))+" · "+name);
    button.setAttribute("aria-pressed",chosen.has(i));
    if(chosen.has(i)){
      total+=entry[4];
