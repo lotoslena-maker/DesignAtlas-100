@@ -1,0 +1,44 @@
+{
+  "id": "015",
+  "slug": "civic-school",
+  "name": "Civic School",
+  "nameUk": "Школа громадянства",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Column",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Школа громадянства · Право / Дебати / Медіа",
+    "en": "Civic School · Law / Debate / Media"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Quiz",
+    "Shuffle",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/015-civic-school/index.html",
+  "preview": "designs/military/015-civic-school/preview.svg",
+  "passport": "designs/military/015-civic-school/DESIGN.md",
+  "palette": [
+    "#f7f7f7",
+    "#181921",
+    "#252525"
+  ],
+  "uniqueness": {
+    "composition": "Column",
+    "typography": "system-ui font-style:italic",
+    "navigation": "Shuffle",
+    "interaction": "Quiz",
+    "illustration": 7,
+    "components": "15%"
+  }
+}

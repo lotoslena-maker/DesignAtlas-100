@@ -1,0 +1,44 @@
+{
+  "id": "016",
+  "slug": "sports-union",
+  "name": "Sports Union",
+  "nameUk": "Спортивна спілка",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Rail",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Спортивна спілка · Веслування / Біг / Плавання",
+    "en": "Sports Union · Rowing / Running / Swimming"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Allocation",
+    "Extremes",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/016-sports-union/index.html",
+  "preview": "designs/military/016-sports-union/preview.svg",
+  "passport": "designs/military/016-sports-union/DESIGN.md",
+  "palette": [
+    "#fff4da",
+    "#181921",
+    "#953421"
+  ],
+  "uniqueness": {
+    "composition": "Rail",
+    "typography": "serif font-weight:400",
+    "navigation": "Extremes",
+    "interaction": "Allocation",
+    "illustration": 8,
+    "components": "12px"
+  }
+}

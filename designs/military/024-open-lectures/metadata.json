@@ -1,0 +1,44 @@
+{
+  "id": "024",
+  "slug": "open-lectures",
+  "name": "Open Lectures",
+  "nameUk": "Відкриті лекції",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Ledger",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Відкриті лекції · Культура / Філософія / Суспільство",
+    "en": "Open Lectures · Culture / Philosophy / Society"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Quiz",
+    "Index",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/024-open-lectures/index.html",
+  "preview": "designs/military/024-open-lectures/preview.svg",
+  "passport": "designs/military/024-open-lectures/DESIGN.md",
+  "palette": [
+    "#ffecec",
+    "#181921",
+    "#941449"
+  ],
+  "uniqueness": {
+    "composition": "Ledger",
+    "typography": "Arial text-transform:uppercase",
+    "navigation": "Index",
+    "interaction": "Quiz",
+    "illustration": 8,
+    "components": "6px"
+  }
+}

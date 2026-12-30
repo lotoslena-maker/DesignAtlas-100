@@ -1,0 +1,44 @@
+{
+  "id": "017",
+  "slug": "restoration-lab",
+  "name": "Restoration Lab",
+  "nameUk": "Реставраційна майстерня",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Billboard",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Реставраційна майстерня · Папір / Бронза / Дерево",
+    "en": "Restoration Lab · Paper / Bronze / Wood"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Progress",
+    "Cycle",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/017-restoration-lab/index.html",
+  "preview": "designs/military/017-restoration-lab/preview.svg",
+  "passport": "designs/military/017-restoration-lab/DESIGN.md",
+  "palette": [
+    "#f4f4ff",
+    "#181921",
+    "#3838ab"
+  ],
+  "uniqueness": {
+    "composition": "Billboard",
+    "typography": "Arial text-transform:uppercase",
+    "navigation": "Cycle",
+    "interaction": "Progress",
+    "illustration": 9,
+    "components": "0"
+  }
+}

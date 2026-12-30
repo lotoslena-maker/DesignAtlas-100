@@ -1,0 +1,44 @@
+{
+  "id": "012",
+  "slug": "alumni-circle",
+  "name": "Alumni Circle",
+  "nameUk": "Коло випускників",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Marquee",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Коло випускників · Зустрічі / Клуби / Проєкти",
+    "en": "Alumni Circle · Reunions / Clubs / Projects"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Threshold",
+    "Select",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/012-alumni-circle/index.html",
+  "preview": "designs/military/012-alumni-circle/preview.svg",
+  "passport": "designs/military/012-alumni-circle/DESIGN.md",
+  "palette": [
+    "#f6ffcd",
+    "#181921",
+    "#364908"
+  ],
+  "uniqueness": {
+    "composition": "Marquee",
+    "typography": "Arial font-weight:400",
+    "navigation": "Select",
+    "interaction": "Threshold",
+    "illustration": 4,
+    "components": "3px"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "025",
+  "slug": "veterans-art",
+  "name": "Veterans Art",
+  "nameUk": "Мистецтво ветеранів",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Panorama",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Мистецтво ветеранів · Естампи / Кераміка / Світлини",
+    "en": "Veterans Art · Prints / Ceramics / Photos"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Allocation",
+    "Shuffle",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/025-veterans-art/index.html",
+  "preview": "designs/military/025-veterans-art/preview.svg",
+  "passport": "designs/military/025-veterans-art/DESIGN.md",
+  "palette": [
+    "#eef3fe",
+    "#181921",
+    "#004897"
+  ],
+  "uniqueness": {
+    "composition": "Panorama",
+    "typography": "Georgia font-style:italic",
+    "navigation": "Shuffle",
+    "interaction": "Allocation",
+    "illustration": 9,
+    "components": "18px"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "013",
+  "slug": "academy-press",
+  "name": "Academy Press",
+  "nameUk": "Вісник академії",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Ledger",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Вісник академії · Кампус / Дослідження / Думки",
+    "en": "Academy Press · Campus / Research / Opinion"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Pairing",
+    "Scrubber",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/013-academy-press/index.html",
+  "preview": "designs/military/013-academy-press/preview.svg",
+  "passport": "designs/military/013-academy-press/DESIGN.md",
+  "palette": [
+    "#fffaf2",
+    "#181921",
+    "#b62c00"
+  ],
+  "uniqueness": {
+    "composition": "Ledger",
+    "typography": "Georgia letter-spacing:.02em",
+    "navigation": "Scrubber",
+    "interaction": "Pairing",
+    "illustration": 5,
+    "components": "10px 30px"
+  }
+}

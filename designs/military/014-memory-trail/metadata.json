@@ -1,0 +1,44 @@
+{
+  "id": "014",
+  "slug": "memory-trail",
+  "name": "Memory Trail",
+  "nameUk": "Стежка пам’яті",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Panorama",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Стежка пам’яті · Каплиця / Пам’ятник / Гай",
+    "en": "Memory Trail · Chapel / Monument / Grove"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Breakdown",
+    "Index",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/014-memory-trail/index.html",
+  "preview": "designs/military/014-memory-trail/preview.svg",
+  "passport": "designs/military/014-memory-trail/DESIGN.md",
+  "palette": [
+    "#def9fa",
+    "#181921",
+    "#035464"
+  ],
+  "uniqueness": {
+    "composition": "Panorama",
+    "typography": "monospace text-transform:uppercase",
+    "navigation": "Index",
+    "interaction": "Breakdown",
+    "illustration": 6,
+    "components": "40px 5px"
+  }
+}

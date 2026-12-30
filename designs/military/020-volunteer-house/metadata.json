@@ -1,0 +1,44 @@
+{
+  "id": "020",
+  "slug": "volunteer-house",
+  "name": "Volunteer House",
+  "nameUk": "Дім волонтерів",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Console",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Дім волонтерів · Книжки / Події / Переклад",
+    "en": "Volunteer House · Books / Events / Translation"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Shortlist",
+    "Alphabet",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/020-volunteer-house/index.html",
+  "preview": "designs/military/020-volunteer-house/preview.svg",
+  "passport": "designs/military/020-volunteer-house/DESIGN.md",
+  "palette": [
+    "#eef3fe",
+    "#181921",
+    "#004897"
+  ],
+  "uniqueness": {
+    "composition": "Console",
+    "typography": "monospace letter-spacing:-.08em",
+    "navigation": "Alphabet",
+    "interaction": "Shortlist",
+    "illustration": 1,
+    "components": "42px"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "022",
+  "slug": "academy-cinema",
+  "name": "Academy Cinema",
+  "nameUk": "Кіно академії",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Poster",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Кіно академії · Короткометражки / Класика / Анімація",
+    "en": "Academy Cinema · Shorts / Classics / Animation"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Pairing",
+    "Select",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/022-academy-cinema/index.html",
+  "preview": "designs/military/022-academy-cinema/preview.svg",
+  "passport": "designs/military/022-academy-cinema/DESIGN.md",
+  "palette": [
+    "#f4f4ff",
+    "#181921",
+    "#3838ab"
+  ],
+  "uniqueness": {
+    "composition": "Poster",
+    "typography": "system-ui font-style:italic",
+    "navigation": "Select",
+    "interaction": "Pairing",
+    "illustration": 6,
+    "components": "12px"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "019",
+  "slug": "maritime-college",
+  "name": "Maritime College",
+  "nameUk": "Морський коледж",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Badge",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Морський коледж · Екологія / Фізика / Астрономія",
+    "en": "Maritime College · Ecology / Physics / Astronomy"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Proportion",
+    "Scale",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/019-maritime-college/index.html",
+  "preview": "designs/military/019-maritime-college/preview.svg",
+  "passport": "designs/military/019-maritime-college/DESIGN.md",
+  "palette": [
+    "#ffecec",
+    "#181921",
+    "#941449"
+  ],
+  "uniqueness": {
+    "composition": "Badge",
+    "typography": "Arial font-weight:900",
+    "navigation": "Scale",
+    "interaction": "Proportion",
+    "illustration": 0,
+    "components": "18px"
+  }
+}

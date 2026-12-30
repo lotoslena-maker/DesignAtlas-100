@@ -490,6 +490,622 @@
     }
   },
   {
+    "id": "012",
+    "slug": "alumni-circle",
+    "name": "Alumni Circle",
+    "nameUk": "Коло випускників",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Marquee",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Коло випускників · Зустрічі / Клуби / Проєкти",
+      "en": "Alumni Circle · Reunions / Clubs / Projects"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Threshold",
+      "Select",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/012-alumni-circle/index.html",
+    "preview": "designs/military/012-alumni-circle/preview.svg",
+    "passport": "designs/military/012-alumni-circle/DESIGN.md",
+    "palette": [
+      "#f6ffcd",
+      "#181921",
+      "#364908"
+    ],
+    "uniqueness": {
+      "composition": "Marquee",
+      "typography": "Arial font-weight:400",
+      "navigation": "Select",
+      "interaction": "Threshold",
+      "illustration": 4,
+      "components": "3px"
+    }
+  },
+  {
+    "id": "013",
+    "slug": "academy-press",
+    "name": "Academy Press",
+    "nameUk": "Вісник академії",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Ledger",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Вісник академії · Кампус / Дослідження / Думки",
+      "en": "Academy Press · Campus / Research / Opinion"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Pairing",
+      "Scrubber",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/013-academy-press/index.html",
+    "preview": "designs/military/013-academy-press/preview.svg",
+    "passport": "designs/military/013-academy-press/DESIGN.md",
+    "palette": [
+      "#fffaf2",
+      "#181921",
+      "#b62c00"
+    ],
+    "uniqueness": {
+      "composition": "Ledger",
+      "typography": "Georgia letter-spacing:.02em",
+      "navigation": "Scrubber",
+      "interaction": "Pairing",
+      "illustration": 5,
+      "components": "10px 30px"
+    }
+  },
+  {
+    "id": "014",
+    "slug": "memory-trail",
+    "name": "Memory Trail",
+    "nameUk": "Стежка пам’яті",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Panorama",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Стежка пам’яті · Каплиця / Пам’ятник / Гай",
+      "en": "Memory Trail · Chapel / Monument / Grove"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Breakdown",
+      "Index",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/014-memory-trail/index.html",
+    "preview": "designs/military/014-memory-trail/preview.svg",
+    "passport": "designs/military/014-memory-trail/DESIGN.md",
+    "palette": [
+      "#def9fa",
+      "#181921",
+      "#035464"
+    ],
+    "uniqueness": {
+      "composition": "Panorama",
+      "typography": "monospace text-transform:uppercase",
+      "navigation": "Index",
+      "interaction": "Breakdown",
+      "illustration": 6,
+      "components": "40px 5px"
+    }
+  },
+  {
+    "id": "015",
+    "slug": "civic-school",
+    "name": "Civic School",
+    "nameUk": "Школа громадянства",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Column",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Школа громадянства · Право / Дебати / Медіа",
+      "en": "Civic School · Law / Debate / Media"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Quiz",
+      "Shuffle",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/015-civic-school/index.html",
+    "preview": "designs/military/015-civic-school/preview.svg",
+    "passport": "designs/military/015-civic-school/DESIGN.md",
+    "palette": [
+      "#f7f7f7",
+      "#181921",
+      "#252525"
+    ],
+    "uniqueness": {
+      "composition": "Column",
+      "typography": "system-ui font-style:italic",
+      "navigation": "Shuffle",
+      "interaction": "Quiz",
+      "illustration": 7,
+      "components": "15%"
+    }
+  },
+  {
+    "id": "016",
+    "slug": "sports-union",
+    "name": "Sports Union",
+    "nameUk": "Спортивна спілка",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Rail",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Спортивна спілка · Веслування / Біг / Плавання",
+      "en": "Sports Union · Rowing / Running / Swimming"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Allocation",
+      "Extremes",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/016-sports-union/index.html",
+    "preview": "designs/military/016-sports-union/preview.svg",
+    "passport": "designs/military/016-sports-union/DESIGN.md",
+    "palette": [
+      "#fff4da",
+      "#181921",
+      "#953421"
+    ],
+    "uniqueness": {
+      "composition": "Rail",
+      "typography": "serif font-weight:400",
+      "navigation": "Extremes",
+      "interaction": "Allocation",
+      "illustration": 8,
+      "components": "12px"
+    }
+  },
+  {
+    "id": "017",
+    "slug": "restoration-lab",
+    "name": "Restoration Lab",
+    "nameUk": "Реставраційна майстерня",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Billboard",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Реставраційна майстерня · Папір / Бронза / Дерево",
+      "en": "Restoration Lab · Paper / Bronze / Wood"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Progress",
+      "Cycle",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/017-restoration-lab/index.html",
+    "preview": "designs/military/017-restoration-lab/preview.svg",
+    "passport": "designs/military/017-restoration-lab/DESIGN.md",
+    "palette": [
+      "#f4f4ff",
+      "#181921",
+      "#3838ab"
+    ],
+    "uniqueness": {
+      "composition": "Billboard",
+      "typography": "Arial text-transform:uppercase",
+      "navigation": "Cycle",
+      "interaction": "Progress",
+      "illustration": 9,
+      "components": "0"
+    }
+  },
+  {
+    "id": "018",
+    "slug": "service-voices",
+    "name": "Service Voices",
+    "nameUk": "Голоси служби",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Dossier",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Голоси служби · Інтерв’ю / Подкасти / Читання",
+      "en": "Service Voices · Interviews / Podcasts / Readings"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Notebook",
+      "Legend",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/018-service-voices/index.html",
+    "preview": "designs/military/018-service-voices/preview.svg",
+    "passport": "designs/military/018-service-voices/DESIGN.md",
+    "palette": [
+      "#e7f6ef",
+      "#181921",
+      "#065744"
+    ],
+    "uniqueness": {
+      "composition": "Dossier",
+      "typography": "Georgia font-style:italic",
+      "navigation": "Legend",
+      "interaction": "Notebook",
+      "illustration": 10,
+      "components": "6px"
+    }
+  },
+  {
+    "id": "019",
+    "slug": "maritime-college",
+    "name": "Maritime College",
+    "nameUk": "Морський коледж",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Badge",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Морський коледж · Екологія / Фізика / Астрономія",
+      "en": "Maritime College · Ecology / Physics / Astronomy"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Proportion",
+      "Scale",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/019-maritime-college/index.html",
+    "preview": "designs/military/019-maritime-college/preview.svg",
+    "passport": "designs/military/019-maritime-college/DESIGN.md",
+    "palette": [
+      "#ffecec",
+      "#181921",
+      "#941449"
+    ],
+    "uniqueness": {
+      "composition": "Badge",
+      "typography": "Arial font-weight:900",
+      "navigation": "Scale",
+      "interaction": "Proportion",
+      "illustration": 0,
+      "components": "18px"
+    }
+  },
+  {
+    "id": "020",
+    "slug": "volunteer-house",
+    "name": "Volunteer House",
+    "nameUk": "Дім волонтерів",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Console",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Дім волонтерів · Книжки / Події / Переклад",
+      "en": "Volunteer House · Books / Events / Translation"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Shortlist",
+      "Alphabet",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/020-volunteer-house/index.html",
+    "preview": "designs/military/020-volunteer-house/preview.svg",
+    "passport": "designs/military/020-volunteer-house/DESIGN.md",
+    "palette": [
+      "#eef3fe",
+      "#181921",
+      "#004897"
+    ],
+    "uniqueness": {
+      "composition": "Console",
+      "typography": "monospace letter-spacing:-.08em",
+      "navigation": "Alphabet",
+      "interaction": "Shortlist",
+      "illustration": 1,
+      "components": "42px"
+    }
+  },
+  {
+    "id": "021",
+    "slug": "peace-studies",
+    "name": "Peace Studies",
+    "nameUk": "Студії миру",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Folio",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Студії миру · Діалог / Дипломатія / Медіація",
+      "en": "Peace Studies · Dialogue / Diplomacy / Mediation"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Share",
+      "Tabs",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/021-peace-studies/index.html",
+    "preview": "designs/military/021-peace-studies/preview.svg",
+    "passport": "designs/military/021-peace-studies/DESIGN.md",
+    "palette": [
+      "#faf4eb",
+      "#181921",
+      "#684221"
+    ],
+    "uniqueness": {
+      "composition": "Folio",
+      "typography": "system-ui font-weight:300",
+      "navigation": "Tabs",
+      "interaction": "Share",
+      "illustration": 2,
+      "components": "0 32px"
+    }
+  },
+  {
+    "id": "022",
+    "slug": "academy-cinema",
+    "name": "Academy Cinema",
+    "nameUk": "Кіно академії",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Poster",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Кіно академії · Короткометражки / Класика / Анімація",
+      "en": "Academy Cinema · Shorts / Classics / Animation"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Pairing",
+      "Select",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/022-academy-cinema/index.html",
+    "preview": "designs/military/022-academy-cinema/preview.svg",
+    "passport": "designs/military/022-academy-cinema/DESIGN.md",
+    "palette": [
+      "#f4f4ff",
+      "#181921",
+      "#3838ab"
+    ],
+    "uniqueness": {
+      "composition": "Poster",
+      "typography": "system-ui font-style:italic",
+      "navigation": "Select",
+      "interaction": "Pairing",
+      "illustration": 6,
+      "components": "12px"
+    }
+  },
+  {
+    "id": "023",
+    "slug": "memorial-park",
+    "name": "Memorial Park",
+    "nameUk": "Парк пам’яті",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Marquee",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Парк пам’яті · Дуби / Фонтани / Арки",
+      "en": "Memorial Park · Oaks / Fountains / Arches"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Breakdown",
+      "Scrubber",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/023-memorial-park/index.html",
+    "preview": "designs/military/023-memorial-park/preview.svg",
+    "passport": "designs/military/023-memorial-park/DESIGN.md",
+    "palette": [
+      "#e7f6ef",
+      "#181921",
+      "#065744"
+    ],
+    "uniqueness": {
+      "composition": "Marquee",
+      "typography": "serif font-weight:400",
+      "navigation": "Scrubber",
+      "interaction": "Breakdown",
+      "illustration": 7,
+      "components": "0"
+    }
+  },
+  {
+    "id": "024",
+    "slug": "open-lectures",
+    "name": "Open Lectures",
+    "nameUk": "Відкриті лекції",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Ledger",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Відкриті лекції · Культура / Філософія / Суспільство",
+      "en": "Open Lectures · Culture / Philosophy / Society"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Quiz",
+      "Index",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/024-open-lectures/index.html",
+    "preview": "designs/military/024-open-lectures/preview.svg",
+    "passport": "designs/military/024-open-lectures/DESIGN.md",
+    "palette": [
+      "#ffecec",
+      "#181921",
+      "#941449"
+    ],
+    "uniqueness": {
+      "composition": "Ledger",
+      "typography": "Arial text-transform:uppercase",
+      "navigation": "Index",
+      "interaction": "Quiz",
+      "illustration": 8,
+      "components": "6px"
+    }
+  },
+  {
+    "id": "025",
+    "slug": "veterans-art",
+    "name": "Veterans Art",
+    "nameUk": "Мистецтво ветеранів",
+    "category": "military",
+    "subcategory": "",
+    "country": "International",
+    "style": "Panorama",
+    "status": "candidate",
+    "version": "0.1.0",
+    "author": "DesignAtlas 100",
+    "license": "Original, owner approval pending",
+    "description": {
+      "uk": "Мистецтво ветеранів · Естампи / Кераміка / Світлини",
+      "en": "Veterans Art · Prints / Ceramics / Photos"
+    },
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "features": [
+      "Allocation",
+      "Shuffle",
+      "theme-toggle",
+      "language-toggle"
+    ],
+    "entry": "designs/military/025-veterans-art/index.html",
+    "preview": "designs/military/025-veterans-art/preview.svg",
+    "passport": "designs/military/025-veterans-art/DESIGN.md",
+    "palette": [
+      "#eef3fe",
+      "#181921",
+      "#004897"
+    ],
+    "uniqueness": {
+      "composition": "Panorama",
+      "typography": "Georgia font-style:italic",
+      "navigation": "Shuffle",
+      "interaction": "Allocation",
+      "illustration": 9,
+      "components": "18px"
+    }
+  },
+  {
     "id": "041",
     "slug": "intelligence-dashboard",
     "name": "Intelligence Dashboard",

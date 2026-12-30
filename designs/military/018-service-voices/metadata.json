@@ -1,0 +1,44 @@
+{
+  "id": "018",
+  "slug": "service-voices",
+  "name": "Service Voices",
+  "nameUk": "Голоси служби",
+  "category": "military",
+  "subcategory": "",
+  "country": "International",
+  "style": "Dossier",
+  "status": "candidate",
+  "version": "0.1.0",
+  "author": "DesignAtlas 100",
+  "license": "Original, owner approval pending",
+  "description": {
+    "uk": "Голоси служби · Інтерв’ю / Подкасти / Читання",
+    "en": "Service Voices · Interviews / Podcasts / Readings"
+  },
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "features": [
+    "Notebook",
+    "Legend",
+    "theme-toggle",
+    "language-toggle"
+  ],
+  "entry": "designs/military/018-service-voices/index.html",
+  "preview": "designs/military/018-service-voices/preview.svg",
+  "passport": "designs/military/018-service-voices/DESIGN.md",
+  "palette": [
+    "#e7f6ef",
+    "#181921",
+    "#065744"
+  ],
+  "uniqueness": {
+    "composition": "Dossier",
+    "typography": "Georgia font-style:italic",
+    "navigation": "Legend",
+    "interaction": "Notebook",
+    "illustration": 10,
+    "components": "6px"
+  }
+}
