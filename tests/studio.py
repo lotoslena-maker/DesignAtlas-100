@@ -16,6 +16,20 @@ with http.server.ThreadingHTTPServer(("127.0.0.1", 0), http.server.SimpleHTTPReq
     url = f"http://127.0.0.1:{server.server_port}/demo.html"
     page.goto(url + "?id=011&compare=001")
     expect(page.locator("#second")).to_contain_text("001")
+    page.click("#studio-lang")
+    expect(page.locator("html")).to_have_attribute("lang", "en")
+    expect(page.locator("#design-title")).to_contain_text("Swedish Nordic")
+    expect(page.locator("#second")).to_contain_text("Ukrainian Shield")
+    expect(page.locator("#design-theme")).to_contain_text("design theme")
+    expect(page.locator("#export")).to_have_text("Download HTML")
+    expect(page.locator("#compare")).to_have_value("001")
+    page.goto(url.replace("demo.html", "index.html"))
+    expect(page.locator("html")).to_have_attribute("lang", "en")
+    page.click("#language")
+    page.goto(url + "?id=011&compare=001")
+    expect(page.locator("html")).to_have_attribute("lang", "uk")
+    expect(page.locator("#export")).to_have_text("Завантажити HTML")
+    expect(page.locator("#compare")).to_have_value("001")
     for width in [390, 768, 1440]:
         page.set_viewport_size({"width": width, "height": 900})
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
@@ -33,6 +47,10 @@ with http.server.ThreadingHTTPServer(("127.0.0.1", 0), http.server.SimpleHTTPReq
     expect(demo.locator("h1").first).to_have_css("font-family", "Georgia, sans-serif")
     demo.locator('nav [href="#programs"]').click()
     expect(demo.locator("#programs")).to_be_visible()
+    page.click("#studio-lang")
+    expect(page.locator("#result")).to_have_text("Changes applied.")
+    expect(demo.locator("#programs")).to_be_visible()
+    expect(page.locator("#font")).to_have_value("Georgia")
     with page.expect_download() as download:
         page.click("#export")
     path = Path(tmp) / "demo.html"

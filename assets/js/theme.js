@@ -26,6 +26,7 @@
   let current = "dark", ready = false;
   function paintDesign() { control.textContent = action(current, true); control.disabled = !ready; }
   paintDesign();
+  new MutationObserver(paintDesign).observe(root, {attributes:true, attributeFilter:["lang"]});
   window.addEventListener("message", event => {
     if (event.source !== frame.contentWindow || event.origin !== "null" || event.data?.type !== "designatlas:theme-state" || !valid(event.data.theme)) return;
     current = event.data.theme;

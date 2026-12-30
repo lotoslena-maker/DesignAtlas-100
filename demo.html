@@ -13,34 +13,34 @@
 <body>
 <header class="top">
   <a class="brand" href="index.html#gallery">← DesignAtlas<span class="accent">100</span></a>
-  <div class="header-actions"><span>COMPARE STUDIO</span><button id="atlas-theme" class="outline theme-switch">Світла тема</button></div>
+  <div class="header-actions"><span>COMPARE STUDIO</span><button id="studio-lang" class="outline" lang="en">EN</button><button id="atlas-theme" class="outline theme-switch">Світла тема</button></div>
 </header>
 <main class="preview-shell">
 <h1 id="design-title">Демонстрація дизайну</h1>
 <p id="preview-status" role="status">Завантаження…</p>
 <section hidden id="studio" aria-label="Студія">
   <div class="preview-toolbar">
-    <button class="outline" data-device="desktop" aria-pressed="true">Авто</button>
-    <button class="outline" data-device="tablet" aria-pressed="false">Планшет 768</button>
-    <button class="outline" data-device="mobile" aria-pressed="false">Телефон 390</button>
+    <button class="outline" data-device="desktop" aria-pressed="true" data-en="Auto">Авто</button>
+    <button class="outline" data-device="tablet" aria-pressed="false" data-en="Tablet 768">Планшет 768</button>
+    <button class="outline" data-device="mobile" aria-pressed="false" data-en="Phone 390">Телефон 390</button>
     <button id="design-theme" class="outline theme-switch" disabled>Світла тема дизайну</button>
-    <label>Порівняти з <select id="compare"><option value="">Без порівняння</option></select></label>
-    <a id="standalone" class="outline">Оригінал ↗</a>
+    <label><span data-en="Compare with">Порівняти з</span> <select id="compare"><option value="" data-en="No comparison">Без порівняння</option></select></label>
+    <a id="standalone" class="outline" data-en="Original ↗">Оригінал ↗</a>
   </div>
   <details>
-    <summary>Редагувати перший дизайн та експортувати код</summary>
+    <summary data-en="Edit the first design and export code">Редагувати перший дизайн та експортувати код</summary>
     <form id="editor">
-      <label>Шрифт заголовків
-        <select id="font"><option value="">Оригінал</option><option>Georgia</option><option>Arial</option><option>monospace</option></select>
+      <label><span data-en="Heading font">Шрифт заголовків</span>
+        <select id="font"><option value="" data-en="Original">Оригінал</option><option>Georgia</option><option>Arial</option><option>monospace</option></select>
       </label>
-      <label>Масштаб тексту <select id="size"><option>100%</option><option>110%</option><option>125%</option></select></label>
-      <label><input type="checkbox" id="custom"> Свій акцент</label>
+      <label><span data-en="Text size">Масштаб тексту</span> <select id="size"><option>100%</option><option>110%</option><option>125%</option></select></label>
+      <label><input type="checkbox" id="custom"> <span data-en="Custom accent">Свій акцент</span></label>
       <input aria-label="Колір акценту" type="color" id="color" value="#4488cc">
-      <button class="primary">Застосувати</button>
-      <button type="reset" class="outline">Скинути</button>
-      <button type="button" id="export" class="outline">Завантажити HTML</button>
+      <button class="primary" data-en="Apply">Застосувати</button>
+      <button type="reset" class="outline" data-en="Reset">Скинути</button>
+      <button type="button" id="export" class="outline" data-en="Download HTML">Завантажити HTML</button>
     </form>
-    <p>Застосування перезапускає демо. Файл містить поточні налаштування редактора. Перевірте контраст і права на використання перед публікацією.</p>
+    <p data-en="Applying changes restarts the demo. The download includes your current editor settings. Check contrast and usage rights before publishing.">Застосування перезапускає демо. Файл містить поточні налаштування редактора. Перевірте контраст і права на використання перед публікацією.</p>
     <p id="license"></p><p role="status" id="result"></p>
   </details>
   <div id="stages">
@@ -51,7 +51,7 @@
       <div class="preview-stage"><iframe title="Демо для порівняння" id="other" sandbox="allow-scripts" data-device="desktop"></iframe></div>
     </section>
   </div>
-  <p>Фіксовані розміри доступні з горизонтальною прокруткою. Кнопка теми дизайну керує першим демо, якщо воно підтримує перемикання.</p>
+  <p data-en="Scroll horizontally for fixed widths. The design theme button controls the first demo if supported.">Фіксовані розміри доступні з горизонтальною прокруткою. Кнопка теми дизайну керує першим демо, якщо воно підтримує перемикання.</p>
 </section>
 </main>
 </body>
